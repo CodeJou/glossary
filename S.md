@@ -1,5 +1,28 @@
 # S
 
+## Software
+
+**Full name:** N/A
+
+**German translation:** Software *(Programme und zugehörige Daten)*
+
+**Category:** Operating Systems
+
+**English definition:**
+
+Software consists of programs and instructions that enable a computer system to perform specific tasks. Unlike hardware, software is not a physical component. It includes operating systems, applications and other types of programs.
+
+**German definition:**
+
+Software besteht aus Programmen und Anweisungen, die einem Computersystem bestimmte Aufgaben ermöglicht. Im Gegensatz zur Hardware ist Software kein physischer Bestandteil. Sie umfasst Betriebssysteme, Anwendungen und weitere Arten von Programmen.
+
+### Source
+
+<sub>IBM - Firmware vs. software: What's the difference and why does it matter?</sub>
+<sub>[Original IBM article](https://www.ibm.com/think/insights/firmware-vs-software)</sub>
+
+---
+
 ## SSD
 
 **Full name:** Solid State Drive
