@@ -11,5 +11,5 @@ understanding and the development of technical English skills.
 
 ## Alphabetical Index
 A &middot; B &middot; C &middot; D &middot; E &middot; F &middot; G &middot; H &middot; I &middot; J &middot; K &middot; 
-L &middot; M &middot; N &middot; O &middot; P &middot; Q &middot; [R](R.md) &middot; S &middot; T &middot;  [U](U.md) &middot; V &middot;
+L &middot; M &middot; N &middot; O &middot; P &middot; Q &middot; [R](R.md) &middot; [S](S.md) &middot; T &middot;  [U](U.md) &middot; V &middot;
 W &middot; X &middot; Y &middot; Z 
