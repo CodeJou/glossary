@@ -1,5 +1,42 @@
 # I
 
+## initramfs
+
+**Full name:** &nbsp; Initial RAM File System
+
+**German<br>translation:** &nbsp; Initiales RAM-Dateisystem
+
+**Category:** &nbsp; Linux & Boot Process
+
+---
+
+### English definition
+
+*The initramfs provides a temporary file system in memory during the Linux boot process. It contains programs, drivers and configuration files required to prepare the system, unlock encrypted storage and mount the actual root file system, depending on the system configuration.*
+
+### German definition
+
+*Die initramfs stellt während des Linux-Startvorgangs ein temporäres Dateisystem im Arbeitsspeicher bereit. Sie enthält Programme, Treiber und Konfigurationsdateien, die abhängig von der Systemkonfiguration zur Vorbereitung des Systems, zum Entsperren verschlüsselter Datenträger und zum Einbinden des eigentlichen Wurzeldateisystems benötigt werden.*
+
+---
+
+### Source
+
+<sub>Linux Kernel Documentation - Ramfs, rootfs and initramfs.</sub>
+
+<sub>[ HERE ](https://docs.kernel.org/filesystems/ramfs-rootfs-initramfs.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Linux Boot Process](../../02-firmware-and-boot/linux-boot-process.md)
+
+<br>
+
+---
+
+
 ## ISO File
 
 **Full name:** &nbsp; ISO Image
@@ -25,3 +62,7 @@
 <sub>Debian - Frequently Asked Questions about Debian CD/DVD/USB images.</sub>
 
 <sub>[ HERE ](https://www.debian.org/CD/faq/)</sub>
+
+<br>
+
+
