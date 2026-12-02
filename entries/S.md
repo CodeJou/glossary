@@ -56,3 +56,73 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 <br>
 
+## Snapshot
+
+**Full name:** &nbsp; N/A
+
+**German<br>translation:** &nbsp; Momentaufnahme
+
+**Category:** &nbsp; File Systems & Recovery
+
+---
+
+### English definition
+
+*A snapshot captures the state of data at a specific point in time. In Btrfs, snapshots are created from subvolumes and initially share existing data blocks through the Copy-on-Write mechanism. Snapshots can help restore previous states but are not a substitute for independent backups.*
+
+### German definition
+
+*Ein Snapshot erfasst den Zustand von Daten zu einem bestimmten Zeitpunkt. In Btrfs werden Snapshots von Subvolumes erstellt und nutzen zunächst vorhandene Datenblöcke gemeinsam durch den Copy-on-Write-Mechanismus. Snapshots können bei der Wiederherstellung früherer Zustände helfen, ersetzen jedoch keine unabhängigen Datensicherungen.*
+
+---
+
+### Source
+
+<sub>Btrfs Documentation - Subvolumes.</sub>
+
+<sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[File Systems & Btrfs](../../03-operating-systems/file-systems-and-btrfs.md)
+
+<br>
+
+---
+
+## Subvolume
+
+**Full name:** &nbsp; N/A
+
+**German<br>translation:** &nbsp; Subvolume / Untervolume
+
+**Category:** &nbsp; File Systems
+
+---
+
+### English definition
+
+*A subvolume is a logical subdivision of a Btrfs file system with its own directory hierarchy. Subvolumes share the available storage space of the underlying file system and can be mounted independently or used to create snapshots.*
+
+### German definition
+
+*Ein Subvolume ist eine logische Unterteilung eines Btrfs-Dateisystems mit einer eigenen Verzeichnishierarchie. Subvolumes teilen sich den verfügbaren Speicherplatz des zugrunde liegenden Dateisystems und können unabhängig eingebunden oder zur Erstellung von Snapshots verwendet werden.*
+
+---
+
+### Source
+
+<sub>Btrfs Documentation - Subvolumes.</sub>
+
+<sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[File Systems & Btrfs](../../03-operating-systems/file-systems-and-btrfs.md)
+
+<br>
+
