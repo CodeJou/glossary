@@ -25,3 +25,41 @@
 <sub>Debian - Live install images.</sub>
 
 <sub>[ HERE ](https://www.debian.org/CD/live/)</sub>
+
+<br>
+
+---
+
+## LUKS2
+
+**Full name:** &nbsp; Linux Unified Key Setup (Version 2)
+
+**German<br>translation:** &nbsp; N/A
+
+**Category:** &nbsp; Security & Encryption
+
+---
+
+### English definition
+
+*LUKS2 is a standard format for storage encryption under Linux. It supports multiple key slots, allowing encrypted storage to be unlocked using different passphrases or keys.*
+
+### German definition
+
+*LUKS2 ist ein standardisiertes Format zur Datenträgerverschlüsselung unter Linux. Es unterstützt mehrere Schlüsselplätze, wodurch verschlüsselte Datenträger mit unterschiedlichen Passphrasen oder Schlüsseln entsperrt werden können.*
+
+---
+
+### Source
+
+<sub>Cryptsetup Project - Cryptsetup and LUKS.</sub>
+
+<sub>[ HERE ](https://gitlab.com/cryptsetup/cryptsetup)</sub>
+
+---
+
+### Related Learning Entries
+
+[Linux Boot Process](../../02-firmware-and-boot/linux-boot-process.md)
+
+<br>
