@@ -29,6 +29,42 @@
 
 ---
 
+## Rolling Release Model
+
+**Full name:** &nbsp; N/A
+
+**German<br>translation:** &nbsp; Kontinuierliches Veröffentlichungsmodell
+
+**Category:** &nbsp; Operating Systems & Software Distribution
+
+---
+
+### English definition
+
+*The Rolling Release Model is a software release model in which updates are delivered continuously rather than through separate major releases. Operating systems such as Arch Linux use this model to keep installed software up to date without requiring regular upgrades to new system versions.*
+
+### German definition
+
+*Das Rolling-Release-Modell ist ein Software-Veröffentlichungsmodell, bei dem Aktualisierungen kontinuierlich statt durch separate Hauptversionen bereitgestellt werden. Betriebssysteme wie Arch Linux nutzen dieses Modell, um installierte Software aktuell zu halten, ohne regelmäßige Upgrades auf neue Systemversionen zu erfordern.*
+
+---
+
+### Source
+
+<sub>Arch Linux - About Arch Linux.</sub>
+
+<sub>[ HERE ](https://archlinux.org/about/)</sub>
+
+---
+
+### Related Learning Entries
+
+[Linux & Arch Linux](../../03-operating-systems/linux-and-arch-linux.md)
+
+<br>
+
+---
+
 ## Rufus
 
 **Full name:** &nbsp; N/A
