@@ -36,6 +36,41 @@
 
 ---
 
+## IP Address
+
+**Full name:** &nbsp; Internet Protocol Address
+
+**German<br>translation:** &nbsp; IP-Adresse
+
+**Category:** &nbsp; Networking
+
+---
+
+### English definition
+
+*An IP address is a numerical identifier assigned to a network interface. It enables the addressing and routing of data packets within and between networks. The two main versions of the Internet Protocol are IPv4 (32-bit addresses) and IPv6 (128-bit addresses).*
+
+### German definition
+
+*Eine IP-Adresse ist eine numerische Kennung, die einer Netzwerkschnittstelle zugewiesen wird. Sie ermöglicht die Adressierung und Weiterleitung von Datenpaketen innerhalb von Netzwerken und zwischen verschiedenen Netzwerken. Die beiden wichtigsten Versionen des Internet Protocol sind IPv4 (32-Bit-Adressen) und IPv6 (128-Bit-Adressen).*
+
+---
+
+### Source
+
+<sub>Cloudflare - What is the Internet Protocol?</sub>
+
+<sub>[ HERE ](https://www.cloudflare.com/learning/network-layer/internet-protocol/)</sub>
+
+---
+
+### Related Learning Entries
+
+[IP Addresses & Connectivity](../../04-networking/ip-addresses-and-connectivity.md)
+
+<br>
+
+---
 
 ## ISO File
 
