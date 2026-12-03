@@ -61,3 +61,39 @@ Hardware bezeichnet alle physischen Bestandteile eines Computersystems, einschli
 [Virtual Memory & Swap](../../03-operating-systems/virtual-memory-and-swap.md)
 
 <br>
+
+---
+
+## Hostname
+
+**Full name:** N/A
+
+**German<br>translation:** Rechnername
+
+**Category:** Networking & System Administration
+
+---
+
+### English definition
+
+*A hostname is a name assigned to a computer or other device to identify it within a system or network. Unlike an IP address, a hostname provides a human-readable name. In Linux, the static hostname is typically stored in the `/etc/hostname` configuration file.*
+
+### German definition
+
+*Ein Hostname ist ein Name, der einem Computer oder einem anderen Gerät zur Identifikation innerhalb eines Systems oder Netzwerks zugewiesen wird. Im Gegensatz zu einer IP-Adresse stellt ein Hostname einen für Menschen leicht lesbaren Namen bereit. Unter Linux wird der statische Hostname üblicherweise in der Konfigurationsdatei `/etc/hostname` gespeichert.*
+
+---
+
+### Source
+
+<sub>Arch Linux – hostname(5): Local Hostname Configuration File</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/hostname.5.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[System Configuration](../../05-system-administration/system-configuration.md)
+
+<br<
