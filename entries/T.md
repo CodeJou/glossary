@@ -30,6 +30,6 @@
 
 ### Related Learning Entries
 
-[Terminal & Shell](../../05-system-administration/terminal-and-shell.md)
+[Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
 
 <br>

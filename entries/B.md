@@ -30,8 +30,8 @@
 
 ### Related Learning Entries
 
-[File Systems & Btrfs](../../03-operating-systems/file-systems-and-btrfs.md)
+[File Systems & Btrfs](https://github.com/CodeJou/computer-systems-journal/blob/main/03-operating-systems/file-systems-and-btrfs.md)
 
-[Linux Boot Process](../../02-firmware-and-boot/linux-boot-process.md)
+[Linux Boot Process](https://github.com/CodeJou/computer-systems-journal/blob/main/02-firmware-and-boot/linux-boot-process.md)
 
 <br>

@@ -60,6 +60,6 @@
 
 ### Related Learning Entries
 
-[Linux Boot Process](../../02-firmware-and-boot/linux-boot-process.md)
+[Linux Boot Process](https://github.com/CodeJou/computer-systems-journal/blob/main/02-firmware-and-boot/linux-boot-process.md)
 
 <br>

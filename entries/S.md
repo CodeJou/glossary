@@ -1,5 +1,61 @@
 # S
 
+## Shell
+
+**Full name:** N/A
+
+**German<br>translation:** Kommandointerpreter
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*A shell is a program that provides an interface between the user and the operating system. A command-line shell interprets user input, executes built-in commands and launches external programs. Shells also support automation through scripts. Common command-line shells in Linux include Bash, Zsh and Fish.*
+
+### German definition
+
+*Eine Shell ist ein Programm, das eine Schnittstelle zwischen dem Benutzer und dem Betriebssystem bereitstellt. Eine Kommandozeilen-Shell interpretiert Benutzereingaben, führt integrierte Befehle aus und startet externe Programme. Shells unterstützen außerdem die Automatisierung durch Skripte. Zu den verbreiteten Kommandozeilen-Shells unter Linux gehören Bash, Zsh und Fish.*
+
+---
+
+### Source
+
+<sub>GNU – Bash Reference Manual: What is a shell?</sub>
+
+<sub>[ HERE ](https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html)</sub>
+
+---
+
+## Snapshot
+
+**Full name:** &nbsp; N/A
+
+**German<br>translation:** &nbsp; Momentaufnahme
+
+**Category:** &nbsp; File Systems & Recovery
+
+---
+
+### English definition
+
+*A snapshot captures the state of data at a specific point in time. In Btrfs, snapshots are created from subvolumes and initially share existing data blocks through the Copy-on-Write mechanism. Snapshots can help restore previous states but are not a substitute for independent backups.*
+
+### German definition
+
+*Ein Snapshot erfasst den Zustand von Daten zu einem bestimmten Zeitpunkt. In Btrfs werden Snapshots von Subvolumes erstellt und nutzen zunächst vorhandene Datenblöcke gemeinsam durch den Copy-on-Write-Mechanismus. Snapshots können bei der Wiederherstellung früherer Zustände helfen, ersetzen jedoch keine unabhängigen Datensicherungen.*
+
+---
+
+### Source
+
+<sub>Btrfs Documentation - Subvolumes.</sub>
+
+<sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
+
+---
+
 ## Software
 
 **Full name:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;N/A
@@ -56,37 +112,10 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 <br>
 
-## Snapshot
-
-**Full name:** &nbsp; N/A
-
-**German<br>translation:** &nbsp; Momentaufnahme
-
-**Category:** &nbsp; File Systems & Recovery
-
----
-
-### English definition
-
-*A snapshot captures the state of data at a specific point in time. In Btrfs, snapshots are created from subvolumes and initially share existing data blocks through the Copy-on-Write mechanism. Snapshots can help restore previous states but are not a substitute for independent backups.*
-
-### German definition
-
-*Ein Snapshot erfasst den Zustand von Daten zu einem bestimmten Zeitpunkt. In Btrfs werden Snapshots von Subvolumes erstellt und nutzen zunächst vorhandene Datenblöcke gemeinsam durch den Copy-on-Write-Mechanismus. Snapshots können bei der Wiederherstellung früherer Zustände helfen, ersetzen jedoch keine unabhängigen Datensicherungen.*
-
----
-
-### Source
-
-<sub>Btrfs Documentation - Subvolumes.</sub>
-
-<sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
-
----
 
 ### Related Learning Entries
 
-[File Systems & Btrfs](../../03-operating-systems/file-systems-and-btrfs.md)
+[File Systems & Btrfs](https://github.com/CodeJou/computer-systems-journal/blob/main/03-operating-systems/file-systems-and-btrfs.md)
 
 <br>
 
@@ -122,41 +151,15 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Related Learning Entries
 
-[File Systems & Btrfs](../../03-operating-systems/file-systems-and-btrfs.md)
+[File Systems & Btrfs](https://github.com/CodeJou/computer-systems-journal/blob/main/03-operating-systems/file-systems-and-btrfs.md)
 
 <br>
 
-## Shell
 
-**Full name:** N/A
-
-**German<br>translation:** Kommandointerpreter
-
-**Category:** System Administration
-
----
-
-### English definition
-
-*A shell is a program that provides an interface between the user and the operating system. A command-line shell interprets user input, executes built-in commands and launches external programs. Shells also support automation through scripts. Common command-line shells in Linux include Bash, Zsh and Fish.*
-
-### German definition
-
-*Eine Shell ist ein Programm, das eine Schnittstelle zwischen dem Benutzer und dem Betriebssystem bereitstellt. Eine Kommandozeilen-Shell interpretiert Benutzereingaben, führt integrierte Befehle aus und startet externe Programme. Shells unterstützen außerdem die Automatisierung durch Skripte. Zu den verbreiteten Kommandozeilen-Shells unter Linux gehören Bash, Zsh und Fish.*
-
----
-
-### Source
-
-<sub>GNU – Bash Reference Manual: What is a shell?</sub>
-
-<sub>[ HERE ](https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html)</sub>
-
----
 
 ### Related Learning Entries
 
-[Terminal & Shell](../../05-system-administration/terminal-and-shell.md)
+[Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
 
 <br>
 
@@ -192,7 +195,7 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Related Learning Entries
 
-[Package Management](../../05-system-administration/package-management.md)
+[Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
 
 <br>
 

@@ -58,6 +58,6 @@
 
 ### Related Learning Entries
 
-[System Configuration](../../05-system-administration/system-configuration.md)
+[System Configuration](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/system-configuration.md)
 
 <br>

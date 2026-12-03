@@ -59,7 +59,7 @@
 
 ### Related Learning Entries
 
-[Linux & Arch Linux](../../03-operating-systems/linux-and-arch-linux.md)
+[Linux & Arch Linux](https://github.com/CodeJou/computer-systems-journal/blob/main/03-operating-systems/linux-and-arch-linux.md)
 
 <br>
 

@@ -1,39 +1,5 @@
 # C
 
-## Copy-on-Write (CoW)
-
-**Full name:** &nbsp; Copy-on-Write
-
-**German<br>translation:** Kopieren beim Schreiben
-
-**Category:** &nbsp;&nbsp; File Systems
-
----
-
-### English definition
-
-*Copy-on-Write is a mechanism that writes modified data to a new storage location instead of directly overwriting the original data. In file systems such as Btrfs, this mechanism enables space-efficient snapshots and allows unchanged data blocks to be shared.*
-
-### German definition
-
-*Copy-on-Write ist ein Mechanismus, bei dem veränderte Daten an einem neuen Speicherort geschrieben werden, anstatt die ursprünglichen Daten direkt zu überschreiben. In Dateisystemen wie Btrfs ermöglicht dieser Mechanismus platzsparende Snapshots und die gemeinsame Nutzung unveränderter Datenblöcke.*
-
----
-
-### Source
-
-<sub>Btrfs Documentation - Introduction.</sub>
-
-<sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Introduction.html)</sub>
-
----
-
-### Related Learning Entries
-
-[File Systems & Btrfs](../../03-operating-systems/file-systems-and-btrfs.md)
-
-<br>
-
 ## (CLI) Command-Line Interface 
 
 **Full name:** Command-Line Interface
@@ -64,45 +30,11 @@
 
 ### Related Learning Entries
 
-[Terminal & Shell](../../05-system-administration/terminal-and-shell.md)
+[Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
 
 <br>
 
 ---
-
-## cryptsetup
-
-**Full name:** N/A
-
-**German<br>translation:** N/A
-
-**Category:** Security & Encryption
-
----
-
-### English definition
-
-*cryptsetup is a command-line tool for setting up and managing encrypted storage devices in Linux. It supports the LUKS encryption format and uses the Linux kernel's device-mapper encryption subsystem (dm-crypt). It allows users to create, unlock and close encrypted volumes and manage encryption key slots.*
-
-### German definition
-
-*cryptsetup ist ein Kommandozeilenwerkzeug zur Einrichtung und Verwaltung verschlüsselter Datenträger unter Linux. Es unterstützt das LUKS-Verschlüsselungsformat und verwendet das Verschlüsselungssubsystem des Linux-Kernels (dm-crypt). Es ermöglicht Benutzern, verschlüsselte Volumes zu erstellen, zu entsperren und zu schließen sowie Schlüsselplätze zu verwalten.*
-
----
-
-### Source
-
-<sub>Arch Linux – cryptsetup(8)</sub>
-
-<sub>[ HERE ](https://man.archlinux.org/man/cryptsetup.8.en)</sub>
-
----
-
-### Related Learning Entries
-
-[Package Management](../../05-system-administration/package-management.md)
-
-<br>
 
 ## Configuration File
 
@@ -134,8 +66,77 @@
 
 ### Related Learning Entries
 
-[System Configuration](../../05-system-administration/system-configuration.md)
+[System Configuration](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/system-configuration.md)
 
 <br>
 
 ---
+
+## Copy-on-Write (CoW)
+
+**Full name:** &nbsp; Copy-on-Write
+
+**German<br>translation:** Kopieren beim Schreiben
+
+**Category:** &nbsp;&nbsp; File Systems
+
+---
+
+### English definition
+
+*Copy-on-Write is a mechanism that writes modified data to a new storage location instead of directly overwriting the original data. In file systems such as Btrfs, this mechanism enables space-efficient snapshots and allows unchanged data blocks to be shared.*
+
+### German definition
+
+*Copy-on-Write ist ein Mechanismus, bei dem veränderte Daten an einem neuen Speicherort geschrieben werden, anstatt die ursprünglichen Daten direkt zu überschreiben. In Dateisystemen wie Btrfs ermöglicht dieser Mechanismus platzsparende Snapshots und die gemeinsame Nutzung unveränderter Datenblöcke.*
+
+---
+
+### Source
+
+<sub>Btrfs Documentation - Introduction.</sub>
+
+<sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Introduction.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[File Systems & Btrfs](https://github.com/CodeJou/computer-systems-journal/blob/main/03-operating-systems/file-systems-and-btrfs.md)
+
+<br>
+
+## cryptsetup
+
+**Full name:** N/A
+
+**German<br>translation:** N/A
+
+**Category:** Security & Encryption
+
+---
+
+### English definition
+
+*cryptsetup is a command-line tool for setting up and managing encrypted storage devices in Linux. It supports the LUKS encryption format and uses the Linux kernel's device-mapper encryption subsystem (dm-crypt). It allows users to create, unlock and close encrypted volumes and manage encryption key slots.*
+
+### German definition
+
+*cryptsetup ist ein Kommandozeilenwerkzeug zur Einrichtung und Verwaltung verschlüsselter Datenträger unter Linux. Es unterstützt das LUKS-Verschlüsselungsformat und verwendet das Verschlüsselungssubsystem des Linux-Kernels (dm-crypt). Es ermöglicht Benutzern, verschlüsselte Volumes zu erstellen, zu entsperren und zu schließen sowie Schlüsselplätze zu verwalten.*
+
+---
+
+### Source
+
+<sub>Arch Linux – cryptsetup(8)</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/cryptsetup.8.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
+
+<br>
+

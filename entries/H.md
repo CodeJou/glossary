@@ -58,7 +58,7 @@ Hardware bezeichnet alle physischen Bestandteile eines Computersystems, einschli
 
 ### Related Learning Entries
 
-[Virtual Memory & Swap](../../03-operating-systems/virtual-memory-and-swap.md)
+[Virtual Memory & Swap](https://github.com/CodeJou/computer-systems-journal/blob/main/03-operating-systems/virtual-memory-and-swap.md)
 
 <br>
 
@@ -94,6 +94,6 @@ Hardware bezeichnet alle physischen Bestandteile eines Computersystems, einschli
 
 ### Related Learning Entries
 
-[System Configuration](../../05-system-administration/system-configuration.md)
+[System Configuration](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/system-configuration.md)
 
 <br<

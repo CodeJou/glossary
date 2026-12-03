@@ -30,6 +30,6 @@
 
 ### Related Learning Entries
 
-[Disk Partitioning & GPT](../../03-operating-systems/disk-partitioning-and-gpt.md)
+[Disk Partitioning & GPT](https://github.com/CodeJou/computer-systems-journal/blob/main/03-operating-systems/disk-partitioning-and-gpt.md)
 
 <br>

@@ -1,5 +1,41 @@
 # N
 
+## nano
+
+**Full name:** GNU nano
+
+**German<br>translation:** N/A
+
+**Category:** Software & System Administration
+
+---
+
+### English definition
+
+*GNU nano is a free and open-source text editor that runs in a terminal. It allows users to create, edit and save text files without requiring a graphical desktop environment. In Linux, nano can be used to edit system configuration files directly from the command line.*
+
+### German definition
+
+*GNU nano ist ein freier und quelloffener Texteditor, der in einem Terminal ausgeführt wird. Er ermöglicht es Benutzern, Textdateien zu erstellen, zu bearbeiten und zu speichern, ohne eine grafische Desktopumgebung zu benötigen. Unter Linux kann nano verwendet werden, um Systemkonfigurationsdateien direkt über die Kommandozeile zu bearbeiten.*
+
+---
+
+### Source
+
+<sub>GNU nano – Official Text Editor Homepage</sub>
+
+<sub>[ HERE ](https://www.nano-editor.org/)</sub>
+
+---
+
+### Related Learning Entries
+
+[Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
+
+<br>
+
+---
+
 ## Network
 
 **Full name:** &nbsp; N/A
@@ -30,7 +66,7 @@
 
 ### Related Learning Entries
 
-[Networking Fundamentals](../../04-networking/networking-fundamentals.md)
+[Networking Fundamentals](https://github.com/CodeJou/computer-systems-journal/blob/main/04-networking/networking-fundamentals.md)
 
 <br>
 
@@ -66,44 +102,9 @@
 
 ### Related Learning Entries
 
-[Linux Network Configuration](../../04-networking/linux-network-configuration.md)
+[Linux Network Configuration](https://github.com/CodeJou/computer-systems-journal/blob/main/04-networking/linux-network-configuration.md)
 
 <br>
 
 ---
 
-## nano
-
-**Full name:** GNU nano
-
-**German<br>translation:** N/A
-
-**Category:** Software & System Administration
-
----
-
-### English definition
-
-*GNU nano is a free and open-source text editor that runs in a terminal. It allows users to create, edit and save text files without requiring a graphical desktop environment. In Linux, nano can be used to edit system configuration files directly from the command line.*
-
-### German definition
-
-*GNU nano ist ein freier und quelloffener Texteditor, der in einem Terminal ausgeführt wird. Er ermöglicht es Benutzern, Textdateien zu erstellen, zu bearbeiten und zu speichern, ohne eine grafische Desktopumgebung zu benötigen. Unter Linux kann nano verwendet werden, um Systemkonfigurationsdateien direkt über die Kommandozeile zu bearbeiten.*
-
----
-
-### Source
-
-<sub>GNU nano – Official Text Editor Homepage</sub>
-
-<sub>[ HERE ](https://www.nano-editor.org/)</sub>
-
----
-
-### Related Learning Entries
-
-[Package Management](../../05-system-administration/package-management.md)
-
-<br>
-
----
