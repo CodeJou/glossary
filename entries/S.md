@@ -161,3 +161,39 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <br>
 
 ---
+
+## sudo
+
+**Full name:** Superuser Do
+
+**German<br>translation:** N/A
+
+**Category:** System Administration & Security
+
+---
+
+### English definition
+
+*sudo is a command-line tool that allows authorised users to execute commands with the privileges of another user, typically the root user. It uses a configurable security policy to determine which users are permitted to execute specific commands. This allows administrative tasks to be performed without permanently working as the root user.*
+
+### German definition
+
+*sudo ist ein Kommandozeilenwerkzeug, das berechtigten Benutzern ermöglicht, Befehle mit den Rechten eines anderen Benutzers, üblicherweise des Root-Benutzers, auszuführen. Es verwendet konfigurierbare Sicherheitsregeln, die festlegen, welche Benutzer bestimmte Befehle ausführen dürfen. Dadurch können administrative Aufgaben durchgeführt werden, ohne dauerhaft als Root-Benutzer zu arbeiten.*
+
+---
+
+### Source
+
+<sub>Arch Linux – sudo(8): Execute a command as another user</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/sudo.8.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[Package Management](../../05-system-administration/package-management.md)
+
+<br>
+
+---
