@@ -103,3 +103,39 @@
 [Package Management](../../05-system-administration/package-management.md)
 
 <br>
+
+## Configuration File
+
+**Full name:** N/A
+
+**German<br>translation:** Konfigurationsdatei
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*A configuration file is a file that contains settings used to control the behaviour of software or an operating system. Configuration files can define parameters, options and preferences without requiring changes to the program's source code. In Linux, many system-wide configuration files are stored in the `/etc` directory and can be edited using a text editor.*
+
+### German definition
+
+*Eine Konfigurationsdatei ist eine Datei, die Einstellungen zur Steuerung des Verhaltens einer Software oder eines Betriebssystems enthält. Konfigurationsdateien können Parameter, Optionen und Voreinstellungen festlegen, ohne dass der Quellcode des Programms verändert werden muss. Unter Linux befinden sich viele systemweite Konfigurationsdateien im Verzeichnis `/etc` und können mit einem Texteditor bearbeitet werden.*
+
+---
+
+### Source
+
+<sub>Arch Linux – hier(7): Description of the Filesystem Hierarchy</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/hier.7.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[System Configuration](../../05-system-administration/system-configuration.md)
+
+<br>
+
+---
