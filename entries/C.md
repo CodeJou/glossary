@@ -69,3 +69,37 @@
 <br>
 
 ---
+
+## cryptsetup
+
+**Full name:** N/A
+
+**German<br>translation:** N/A
+
+**Category:** Security & Encryption
+
+---
+
+### English definition
+
+*cryptsetup is a command-line tool for setting up and managing encrypted storage devices in Linux. It supports the LUKS encryption format and uses the Linux kernel's device-mapper encryption subsystem (dm-crypt). It allows users to create, unlock and close encrypted volumes and manage encryption key slots.*
+
+### German definition
+
+*cryptsetup ist ein Kommandozeilenwerkzeug zur Einrichtung und Verwaltung verschlüsselter Datenträger unter Linux. Es unterstützt das LUKS-Verschlüsselungsformat und verwendet das Verschlüsselungssubsystem des Linux-Kernels (dm-crypt). Es ermöglicht Benutzern, verschlüsselte Volumes zu erstellen, zu entsperren und zu schließen sowie Schlüsselplätze zu verwalten.*
+
+---
+
+### Source
+
+<sub>Arch Linux – cryptsetup(8)</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/cryptsetup.8.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[Package Management](../../05-system-administration/package-management.md)
+
+<br>
