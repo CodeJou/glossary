@@ -26,3 +26,38 @@
 
 <br>
 
+---
+
+## UTF-8
+
+**Full name:** Unicode Transformation Format – 8-bit
+
+**German<br>translation:** Unicode-Zeichenkodierung (UTF-8)
+
+**Category:** Character Encoding
+
+---
+
+### English definition
+
+*UTF-8 is a variable-length character encoding used to represent Unicode characters in digital systems. It uses one to four bytes to encode a Unicode code point and is compatible with ASCII. UTF-8 supports characters from numerous languages and writing systems and is widely used in modern operating systems, text files and web technologies.*
+
+### German definition
+
+*UTF-8 ist eine Zeichenkodierung variabler Länge, die zur Darstellung von Unicode-Zeichen in digitalen Systemen verwendet wird. Sie verwendet ein bis vier Bytes zur Kodierung eines Unicode-Codepunkts und ist mit ASCII kompatibel. UTF-8 unterstützt Zeichen zahlreicher Sprachen und Schriftsysteme und wird häufig in modernen Betriebssystemen, Textdateien und Webtechnologien eingesetzt.*
+
+---
+
+### Source
+
+<sub>RFC 3629 – UTF-8, a transformation format of ISO 10646</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc3629)</sub>
+
+---
+
+### Related Learning Entries
+
+[System Configuration](../../05-system-administration/system-configuration.md)
+
+<br>
