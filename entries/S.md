@@ -126,3 +126,38 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 <br>
 
+## Shell
+
+**Full name:** N/A
+
+**German<br>translation:** Kommandointerpreter
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*A shell is a program that provides an interface between the user and the operating system. A command-line shell interprets user input, executes built-in commands and launches external programs. Shells also support automation through scripts. Common command-line shells in Linux include Bash, Zsh and Fish.*
+
+### German definition
+
+*Eine Shell ist ein Programm, das eine Schnittstelle zwischen dem Benutzer und dem Betriebssystem bereitstellt. Eine Kommandozeilen-Shell interpretiert Benutzereingaben, führt integrierte Befehle aus und startet externe Programme. Shells unterstützen außerdem die Automatisierung durch Skripte. Zu den verbreiteten Kommandozeilen-Shells unter Linux gehören Bash, Zsh und Fish.*
+
+---
+
+### Source
+
+<sub>GNU – Bash Reference Manual: What is a shell?</sub>
+
+<sub>[ HERE ](https://www.gnu.org/software/bash/manual/html_node/What-is-a-shell_003f.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Terminal & Shell](../../05-system-administration/terminal-and-shell.md)
+
+<br>
+
+---
