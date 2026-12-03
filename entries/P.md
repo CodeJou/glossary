@@ -63,3 +63,39 @@
 <br>
 
 ---
+
+## pacstrap
+
+**Full name:** N/A
+
+**German<br>translation:** N/A
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*pacstrap is a command-line tool used to install software packages into a specified directory. It uses pacman to install packages and their dependencies. During an Arch Linux installation, pacstrap is used to install the base system and additional software packages into the future system's root directory.*
+
+### German definition
+
+*pacstrap ist ein Kommandozeilenwerkzeug zur Installation von Softwarepaketen in ein angegebenes Verzeichnis. Es verwendet pacman, um Pakete und deren Abhängigkeiten zu installieren. Bei einer Arch-Linux-Installation wird pacstrap verwendet, um das Basissystem und zusätzliche Softwarepakete im Wurzelverzeichnis des zukünftigen Systems zu installieren.*
+
+---
+
+### Source
+
+<sub>Arch Linux – pacstrap(8)</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/pacstrap.8.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[Package Management](../../05-system-administration/package-management.md)
+
+<br>
+
+---
