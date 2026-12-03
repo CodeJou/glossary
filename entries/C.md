@@ -33,3 +33,39 @@
 [File Systems & Btrfs](../../03-operating-systems/file-systems-and-btrfs.md)
 
 <br>
+
+## (CLI) Command-Line Interface 
+
+**Full name:** Command-Line Interface
+
+**German<br>translation:** Kommandozeilenschnittstelle
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*A Command-Line Interface (CLI) is a text-based user interface that allows users to interact with software by entering commands. It can be used to execute programs, configure operating systems, manage files and automate tasks. Unlike a Graphical User Interface (GUI), a CLI primarily relies on text-based input and output.*
+
+### German definition
+
+*Eine Kommandozeilenschnittstelle (CLI) ist eine textbasierte Benutzerschnittstelle, die es Benutzern ermöglicht, durch die Eingabe von Befehlen mit Software zu interagieren. Sie kann zur Ausführung von Programmen, zur Konfiguration von Betriebssystemen, zur Dateiverwaltung und zur Automatisierung von Aufgaben verwendet werden. Im Gegensatz zu einer grafischen Benutzerschnittstelle (GUI) basiert eine CLI hauptsächlich auf textbasierter Ein- und Ausgabe.*
+
+---
+
+### Source
+
+<sub>Amazon Web Services (AWS) – What is a CLI (Command Line Interface)?</sub>
+
+<sub>[ HERE ](https://aws.amazon.com/what-is/cli/)</sub>
+
+---
+
+### Related Learning Entries
+
+[Terminal & Shell](../../05-system-administration/terminal-and-shell.md)
+
+<br>
+
+---
