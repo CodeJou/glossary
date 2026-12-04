@@ -26,6 +26,8 @@
 
 <sub>[ HERE ](https://man.archlinux.org/man/pacman.8.en)</sub>
 
+<br> 
+
 ---
 
 ## pacstrap
@@ -92,6 +94,41 @@
 
 <br>
 
+---
+
+## Permissions
+
+**Full name:** N/A
+
+**German<br>translation:** Zugriffsberechtigungen
+
+**Category:** System Administration & Security
+
+---
+
+### English definition
+
+*Permissions define which operations users are allowed to perform on files and directories, such as reading, writing and executing files or accessing directories.*
+
+### German definition
+
+*Zugriffsberechtigungen legen fest, welche Operationen Benutzer an Dateien und Verzeichnissen durchführen dürfen, beispielsweise das Lesen, Schreiben und Ausführen von Dateien oder den Zugriff auf Verzeichnisse.*
+
+---
+
+### Source
+
+<sub>Linux Manual – chmod(1): Change file mode bits</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man1/chmod.1.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
+
+---
 
 ### Related Learning Entries
 
