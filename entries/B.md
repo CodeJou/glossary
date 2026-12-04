@@ -1,5 +1,77 @@
 # B
 
+## Backup
+
+**Full name:** N/A
+
+**German<br>translation:** Datensicherung / Sicherungskopie
+
+**Category:** Security & Data Protection
+
+---
+
+### English definition
+
+*A backup is a copy of data that can be used to restore the original information after data loss, accidental deletion or hardware failure.*
+
+### German definition
+
+*Ein Backup ist eine Kopie von Daten, die zur Wiederherstellung der ursprünglichen Informationen nach Datenverlust, versehentlichem Löschen oder einem Hardwareausfall verwendet werden kann.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center: Backup</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/backup)</sub>
+
+---
+
+### Related Learning Entries
+
+[Backup & Data Protection](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/backup-and-data-protection.md)
+
+<br>
+
+---
+
+## Backup Rule (3-2-1)
+
+**Full name:** 3-2-1 Backup Rule
+
+**German<br>translation:** 3-2-1-Datensicherungsregel
+
+**Category:** Security & Data Protection
+
+---
+
+### English definition
+
+*The 3-2-1 Backup Rule is a data backup strategy that recommends keeping three copies of data on two different types of storage media, with at least one copy stored in a separate physical location.*
+
+### German definition
+
+*Die 3-2-1-Datensicherungsregel ist eine Sicherungsstrategie, die empfiehlt, drei Kopien der Daten auf zwei unterschiedlichen Arten von Speichermedien aufzubewahren, wobei mindestens eine Kopie an einem separaten physischen Standort gespeichert wird.*
+
+---
+
+### Source
+
+<sub>CISA – Options for Backing Up Your Data</sub>
+
+<sub>[ HERE ](https://www.cisa.gov/news-events/news/options-backing-your-data)</sub>
+
+---
+
+### Related Learning Entries
+
+[Backup & Data Protection](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/backup-and-data-protection.md)
+
+<br>
+
+---
+
 ## Btrfs
 
 **Full name:** &nbsp; B-tree File System
