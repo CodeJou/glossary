@@ -35,3 +35,73 @@
 <br>
 
 ---
+## Disk Encryption
+
+**Full name:** N/A
+
+**German<br>translation:** Datenträgerverschlüsselung
+
+**Category:** Security & Data Protection
+
+---
+
+### English definition
+
+*Disk encryption is a security technology that protects stored data by converting it into an unreadable form using cryptographic methods. Accessing the original data requires the correct encryption key.*
+
+### German definition
+
+*Datenträgerverschlüsselung ist eine Sicherheitstechnologie, die gespeicherte Daten schützt, indem sie diese mithilfe kryptografischer Verfahren in eine unlesbare Form umwandelt. Der Zugriff auf die ursprünglichen Daten erfordert den richtigen Verschlüsselungsschlüssel.*
+
+---
+
+### Source
+
+<sub>Cryptsetup & LUKS – Official Project</sub>
+
+<sub>[ HERE ](https://gitlab.com/cryptsetup/cryptsetup)</sub>
+
+---
+
+### Related Learning Entries
+
+[LUKS2 & Disk Encryption](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/luks2-and-disk-encryption.md)
+
+<br>
+
+---
+## dm-crypt
+
+**Full name:** Device Mapper Crypt (name derivation)
+
+**German<br>translation:** Verschlüsselungsmechanismus des Linux-Kernels
+
+**Category:** Security & Data Protection
+
+---
+
+### English definition
+
+*dm-crypt is a component of the Linux kernel that provides transparent encryption and decryption of block devices. It performs encryption when data is written and decryption when data is read.*
+
+### German definition
+
+*dm-crypt ist eine Komponente des Linux-Kernels, die eine transparente Ver- und Entschlüsselung von Blockgeräten ermöglicht. Daten werden beim Schreiben verschlüsselt und beim Lesen entschlüsselt.*
+
+---
+
+### Source
+
+<sub>Linux Kernel Documentation – dm-crypt</sub>
+
+<sub>[ HERE ](https://docs.kernel.org/admin-guide/device-mapper/dm-crypt.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[LUKS2 & Disk Encryption](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/luks2-and-disk-encryption.md)
+
+<br>
+
+---
