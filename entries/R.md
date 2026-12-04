@@ -28,6 +28,41 @@
 <br>
 
 ---
+## Recovery Environment
+
+**Full name:** N/A
+
+**German<br>translation:** Wiederherstellungsumgebung
+
+**Category:** System Recovery & Maintenance
+
+---
+
+### English definition
+
+*A recovery environment is a specialised operating environment that provides tools for diagnosing problems, repairing systems and restoring data when the installed operating system is not functioning correctly.*
+
+### German definition
+
+*Eine Wiederherstellungsumgebung ist eine spezialisierte Betriebsumgebung, die Werkzeuge zur Fehlerdiagnose, Systemreparatur und Datenwiederherstellung bereitstellt, wenn das installierte Betriebssystem nicht ordnungsgemäß funktioniert.*
+
+---
+
+### Source
+
+<sub>SystemRescue – Official Project</sub>
+
+<sub>[ HERE ](https://www.system-rescue.org/)</sub>
+
+---
+
+### Related Learning Entries
+
+[System Recovery & Rescue Media](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/system-recovery-and-rescue-media.md)
+
+<br>
+
+---
 ## Recovery Key
 
 **Full name:** N/A
@@ -63,7 +98,41 @@
 <br>
 
 ---
+## Recovery Environment
 
+**Full name:** N/A
+
+**German<br>translation:** Wiederherstellungsumgebung
+
+**Category:** System Recovery & Maintenance
+
+---
+
+### English definition
+
+*A recovery environment is a specialised operating environment that provides tools for diagnosing problems, repairing systems and restoring data when the installed operating system is not functioning correctly.*
+
+### German definition
+
+*Eine Wiederherstellungsumgebung ist eine spezialisierte Betriebsumgebung, die Werkzeuge zur Fehlerdiagnose, Systemreparatur und Datenwiederherstellung bereitstellt, wenn das installierte Betriebssystem nicht ordnungsgemäß funktioniert.*
+
+---
+
+### Source
+
+<sub>SystemRescue – Official Project</sub>
+
+<sub>[ HERE ](https://www.system-rescue.org/)</sub>
+
+---
+
+### Related Learning Entries
+
+[System Recovery & Rescue Media](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/system-recovery-and-rescue-media.md)
+
+<br>
+
+---
 ## Rolling Release Model
 
 **Full name:** &nbsp; N/A
