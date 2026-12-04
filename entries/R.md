@@ -64,6 +64,41 @@
 <br>
 
 ---
+## Root
+
+**Full name:** N/A
+
+**German<br>translation:** Administrator / Superuser
+
+**Category:** System Administration & Security
+
+---
+
+### English definition
+
+*Root is the administrative user account in Linux and other Unix-like operating systems. It is identified by the User ID (UID) 0 and traditionally has extensive privileges to manage the operating system.*
+
+### German definition
+
+*Root ist das administrative Benutzerkonto unter Linux und anderen Unix-ähnlichen Betriebssystemen. Es wird durch die Benutzer-ID (UID) 0 identifiziert und verfügt traditionell über umfassende Berechtigungen zur Verwaltung des Betriebssystems.*
+
+---
+
+### Source
+
+<sub>Linux Manual – passwd(5): Password file</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man5/passwd.5.html)</sub>
+
+---
+
+### Related Learning Entries
+
+- [Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
+
+<br>
+
+---
 
 ## Rufus
 
