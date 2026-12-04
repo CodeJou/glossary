@@ -105,3 +105,38 @@
 <br>
 
 ---
+## Mermaid
+
+**Full name:** N/A
+
+**German<br>translation:** Textbasierte Diagrammsprache (Funktionsbeschreibung)
+
+**Category:** Diagramming & Technical Documentation
+
+---
+
+### English definition
+
+*Mermaid is a JavaScript-based diagramming tool that uses text-based descriptions to create graphical diagrams. It enables the visualisation of technical structures, processes and relationships without drawing them manually.*
+
+### German definition
+
+*Mermaid ist ein JavaScript-basiertes Diagrammwerkzeug, das textbasierte Beschreibungen zur Erstellung grafischer Diagramme verwendet. Es ermöglicht die Visualisierung technischer Strukturen, Abläufe und Zusammenhänge, ohne diese manuell zeichnen zu müssen.*
+
+---
+
+### Source
+
+<sub>Mermaid – About Mermaid</sub>
+
+<sub>[ HERE ](https://mermaid.js.org/intro/)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
+
+<br>
+
+---
