@@ -95,6 +95,41 @@
 <br>
 
 ---
+## Password
+
+**Full name:** N/A
+
+**German<br>translation:** Passwort
+
+**Category:** Security & Authentication
+
+---
+
+### English definition
+
+*A password is a secret sequence of characters used to verify a user's identity or authorise access to a system, application or protected resource.*
+
+### German definition
+
+*Ein Passwort ist eine geheime Zeichenfolge, die zur Überprüfung der Identität eines Benutzers oder zur Autorisierung des Zugriffs auf ein System, eine Anwendung oder eine geschützte Ressource verwendet wird.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center: Password</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/password)</sub>
+
+---
+
+### Related Learning Entries
+
+[Passphrases & Recovery Keys](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/passphrases-and-recovery-keys.md)
+
+<br>
+
+---
 
 ## Permissions
 
