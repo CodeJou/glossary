@@ -35,7 +35,41 @@
 <br>
 
 ---
+## chroot
 
+**Full name:** Change Root
+
+**German<br>translation:** Wurzelverzeichnis ändern
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*chroot is a command and system call in Unix-like operating systems that changes the apparent root directory of a process and its child processes.*
+
+### German definition
+
+*chroot ist ein Befehl und Systemaufruf in Unix-ähnlichen Betriebssystemen, der das aus Sicht eines Prozesses und seiner Kindprozesse geltende Wurzelverzeichnis verändert.*
+
+---
+
+### Source
+
+<sub>Linux Manual – chroot(2): Change root directory</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man2/chroot.2.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Chroot Environment](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/chroot-environment.md)
+
+<br>
+
+---
 ## Configuration File
 
 **Full name:** N/A
