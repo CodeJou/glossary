@@ -27,7 +27,41 @@
 <br>
 
 ---
+## User
 
+**Full name:** N/A
+
+**German<br>translation:** Benutzer
+
+**Category:** System Administration & Security
+
+---
+
+### English definition
+
+*A user is an identity within an operating system, represented by a user account and identified in Linux by a numerical User ID (UID). User accounts allow the operating system to manage access rights and associate processes and resources with individual identities.*
+
+### German definition
+
+*Ein Benutzer ist eine Identität innerhalb eines Betriebssystems, die durch ein Benutzerkonto repräsentiert und unter Linux durch eine numerische Benutzer-ID (UID) identifiziert wird. Benutzerkonten ermöglichen es dem Betriebssystem, Zugriffsrechte zu verwalten und Prozesse sowie Ressourcen einzelnen Identitäten zuzuordnen.*
+
+---
+
+### Source
+
+<sub>Linux Manual – credentials(7): Process identifiers</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man7/credentials.7.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
+
+<br>
+
+---
 ## UTF-8
 
 **Full name:** Unicode Transformation Format – 8-bit
