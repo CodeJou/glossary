@@ -63,6 +63,14 @@
 
 ---
 
+### Related Learning Entries
+
+[Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
+
+<br>
+
+---
+
 ## Snapshot
 
 **Full name:** &nbsp; N/A
@@ -88,6 +96,8 @@
 <sub>Btrfs Documentation - Subvolumes.</sub>
 
 <sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
+
+<br>
 
 ---
 
@@ -145,8 +155,7 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <sub>IBM - What is a solid-state drive (SSD)?</sub>
 <sub>[Original IBM article](https://www.imb.com/think/topics/solid-state-drives)</sub>
 
-<br>
-
+---
 
 ### Related Learning Entries
 
@@ -190,14 +199,6 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 <br>
 
-
-
-### Related Learning Entries
-
-[Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
-
-<br>
-
 ---
 
 ## sudo
@@ -231,6 +232,78 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 ### Related Learning Entries
 
 [Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
+
+<br>
+
+---
+
+## systemctl
+
+**Full name:** System Control (name derivation)
+
+**German<br>translation:** Systemsteuerung
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*systemctl is a command-line utility used to control the systemd system and service manager. It allows users to manage units and inspect their current status.*
+
+### German definition
+
+*systemctl ist ein Kommandozeilenprogramm zur Steuerung des System- und Dienstmanagers systemd. Es ermöglicht Benutzern, Units zu verwalten und ihren aktuellen Status abzufragen.*
+
+---
+
+### Source
+
+<sub>Official systemd Documentation – systemctl(1)</sub>
+
+<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[systemd & Service Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/systemd-and-service-management.md)
+
+<br>
+
+---
+
+## systemd
+
+**Full name:** N/A
+
+**German<br>translation:** System- und Dienstmanager (Funktionsbeschreibung)
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*systemd is a system and service manager for Linux that handles system initialisation, manages services and coordinates system resources during startup and operation.*
+
+### German definition
+
+*systemd ist ein System- und Dienstmanager für Linux, der die Systeminitialisierung übernimmt, Dienste verwaltet und Systemressourcen während des Systemstarts und des laufenden Betriebs koordiniert.*
+
+---
+
+### Source
+
+<sub>Official systemd Documentation – systemd(1)</sub>
+
+<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemd.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[systemd & Service Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/systemd-and-service-management.md)
 
 <br>
 
