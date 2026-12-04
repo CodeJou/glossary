@@ -91,10 +91,44 @@
 <sub>[ HERE ](https://man7.org/linux/man-pages/man5/passwd.5.html)</sub>
 
 ---
+### Related Learning Entries
+
+[Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
+
+<br>
+
+---
+## Root Directory
+
+**Full name:** N/A
+
+**German<br>translation:** Wurzelverzeichnis
+
+**Category:** File Systems & System Administration
+
+---
+
+### English definition
+
+*The root directory is the highest level of a directory hierarchy. In Unix-like operating systems, it is represented by a forward slash (/) and serves as the starting point for absolute file paths.*
+
+### German definition
+
+*Das Wurzelverzeichnis ist die oberste Ebene einer Verzeichnisstruktur. In Unix-ähnlichen Betriebssystemen wird es durch einen Schrägstrich (/) dargestellt und dient als Ausgangspunkt für absolute Dateipfade.*
+
+---
+
+### Source
+
+<sub>Linux Manual – path_resolution(7): How a pathname is resolved to a file</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man7/path_resolution.7.html)</sub>
+
+---
 
 ### Related Learning Entries
 
-- [Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
+[Chroot Environment](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/chroot-environment.md)
 
 <br>
 
