@@ -187,9 +187,7 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>Btrfs Documentation - Subvolumes.</sub>
-
-<sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
+<sub>Btrfs Documentation - Subvolumes.</sub><sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
 
 ---
 
@@ -223,15 +221,46 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>Arch Linux – sudo(8): Execute a command as another user</sub>
-
-<sub>[ HERE ](https://man.archlinux.org/man/sudo.8.en)</sub>
+<sub>Arch Linux – sudo(8): Execute a command as another user</sub><sub>[ HERE ](https://man.archlinux.org/man/sudo.8.en)</sub>
 
 ---
 
 ### Related Learning Entries
 
 [Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
+
+<br>
+
+---
+## System Recovery
+
+**Full name:** N/A
+
+**German<br>translation:** Systemwiederherstellung
+
+**Category:** System Recovery & Maintenance
+
+---
+
+### English definition
+
+*System recovery is the process of restoring a computer system to a functioning state after a failure, configuration error or other system-related problem.*
+
+### German definition
+
+*Die Systemwiederherstellung ist der Prozess, bei dem ein Computersystem nach einem Ausfall, einem Konfigurationsfehler oder einem anderen systembezogenen Problem wieder in einen funktionsfähigen Zustand versetzt wird.*
+
+---
+
+### Source
+
+<sub>SystemRescue – Official Project</sub><sub>[ HERE ](https://www.system-rescue.org/)</sub>
+
+---
+
+### Related Learning Entries
+
+[System Recovery & Rescue Media](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/system-recovery-and-rescue-media.md)
 
 <br>
 
@@ -259,9 +288,7 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>Official systemd Documentation – systemctl(1)</sub>
-
-<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html)</sub>
+<sub>Official systemd Documentation – systemctl(1)</sub><sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html)</sub>
 
 ---
 
@@ -295,15 +322,46 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>Official systemd Documentation – systemd(1)</sub>
-
-<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemd.html)</sub>
+<sub>Official systemd Documentation – systemd(1)</sub><sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemd.html)</sub>
 
 ---
 
 ### Related Learning Entries
 
 [systemd & Service Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/systemd-and-service-management.md)
+
+<br>
+
+---
+## SystemRescue
+
+**Full name:** N/A
+
+**German<br>translation:** Linux-Rettungssystem (Funktionsbeschreibung)
+
+**Category:** System Recovery & Maintenance
+
+---
+
+### English definition
+
+*SystemRescue is a Linux distribution designed for system maintenance, troubleshooting and recovery. It can be started from a bootable storage device and provides tools for managing storage, repairing file systems and recovering data.*
+
+### German definition
+
+*SystemRescue ist eine Linux-Distribution, die für Systemwartung, Fehlerbehebung und Wiederherstellung entwickelt wurde. Sie kann von einem startfähigen Datenträger gestartet werden und stellt Werkzeuge zur Datenträgerverwaltung, Dateisystemreparatur und Datenwiederherstellung bereit.*
+
+---
+
+### Source
+
+<sub>SystemRescue – Official Project</sub><sub>[ HERE ](https://www.system-rescue.org/)</sub>
+
+---
+
+### Related Learning Entries
+
+[System Recovery & Rescue Media](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/system-recovery-and-rescue-media.md)
 
 <br>
 
