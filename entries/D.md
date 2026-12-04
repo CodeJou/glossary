@@ -35,6 +35,42 @@
 <br>
 
 ---
+## Data Protection
+
+**Full name:** N/A
+
+**German<br>translation:** Datenschutz und Datensicherheit
+
+**Category:** Security & Data Protection
+
+---
+
+### English definition
+
+*Data protection includes measures to safeguard data against loss, damage and unauthorised access while ensuring that it remains available when needed.*
+
+### German definition
+
+*Data Protection umfasst Maßnahmen, die Daten vor Verlust, Beschädigung und unbefugtem Zugriff schützen und gleichzeitig ihre Verfügbarkeit bei Bedarf sicherstellen.*
+
+---
+
+### Source
+
+<sub>IBM – What is Data Protection?</sub>
+
+<sub>[ HERE ](https://www.ibm.com/think/topics/data-protection)</sub>
+
+---
+
+### Related Learning Entries
+
+[Backup & Data Protection](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/backup-and-data-protection.md)
+
+<br>
+
+---
+
 ## Disk Encryption
 
 **Full name:** N/A
