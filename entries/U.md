@@ -95,3 +95,40 @@
 [System Configuration](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/system-configuration.md)
 
 <br>
+
+---
+## UUID
+
+**Full name:** Universally Unique Identifier
+
+**German<br>translation:** Universell eindeutiger Identifikator
+
+**Category:** Data Identification & System Administration
+
+---
+
+### English definition
+
+*A UUID is a 128-bit identifier designed to identify objects with a very high probability of uniqueness across different systems. In Linux, UUIDs are commonly used to identify file systems independently of changing device names.*
+
+### German definition
+
+*Eine UUID ist ein 128-Bit-Identifikator, der dazu dient, Objekte mit einer sehr hohen Wahrscheinlichkeit systemübergreifend eindeutig zu identifizieren. Unter Linux werden UUIDs häufig verwendet, um Dateisysteme unabhängig von veränderlichen Gerätenamen zu identifizieren.*
+
+---
+
+### Source
+
+<sub>Linux Manual – uuid(3): Universally Unique Identifier library</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man3/uuid.3.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mounting & fstab](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/mounting-and-fstab.md)
+
+<br>
+
+---
