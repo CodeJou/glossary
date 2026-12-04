@@ -1,5 +1,41 @@
 # G
 
+## Group
+
+**Full name:** N/A
+
+**German<br>translation:** Benutzergruppe
+
+**Category:** System Administration & Security
+
+---
+
+### English definition
+
+*A group is a collection of user accounts that allows access permissions and privileges to be managed collectively rather than individually for each user.*
+
+### German definition
+
+*Eine Benutzergruppe ist eine Zusammenfassung von Benutzerkonten, die es ermöglicht, Zugriffsberechtigungen und Privilegien gemeinsam statt für jeden Benutzer einzeln zu verwalten.*
+
+---
+
+### Source
+
+<sub>Linux Manual – group(5): User group file</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man5/group.5.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
+
+<br> 
+
+---
+
 ## GPT
 
 **Full name:** &nbsp; GUID Partition Table
