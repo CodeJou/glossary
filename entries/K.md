@@ -33,3 +33,40 @@
 [System Configuration](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/system-configuration.md)
 
 <br>
+
+---
+## Keyslot
+
+**Full name:** N/A
+
+**German<br>translation:** Schlüsselbereich
+
+**Category:** Security & Data Protection
+
+---
+
+### English definition
+
+*A keyslot is a storage area within the LUKS structure that contains protected key material. A regular keyslot allows the volume key to be recovered using the corresponding access credential.*
+
+### German definition
+
+*Ein Keyslot ist ein Speicherbereich innerhalb der LUKS-Struktur, der geschütztes Schlüsselmaterial enthält. Ein regulärer Keyslot ermöglicht es, den Datenträgerschlüssel mithilfe der zugehörigen Zugangsdaten wiederherzustellen.*
+
+---
+
+### Source
+
+<sub>Arch Linux Manual – cryptsetup-luksAddKey(8)</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/cryptsetup-luksAddKey.8.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[Passphrases & Recovery Keys](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/passphrases-and-recovery-keys.md)
+
+<br>
+
+---
