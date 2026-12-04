@@ -107,4 +107,38 @@
 <br>
 
 ---
+## Node
 
+**Full name:** N/A
+
+**German<br>translation:** Knoten
+
+**Category:** Graph Theory & Diagramming
+
+---
+
+### English definition
+
+*A node is an individual element within a graph. In a flowchart, a node can represent a process step, a decision, a component or another defined element.*
+
+### German definition
+
+*Ein Knoten ist ein einzelnes Element innerhalb eines Graphen. In einem Flussdiagramm kann ein Knoten einen Prozessschritt, eine Entscheidung, eine Komponente oder ein anderes definiertes Element darstellen.*
+
+---
+
+### Source
+
+<sub>Mermaid – Flowcharts: Basic Syntax</sub>
+
+<sub>[ HERE ](https://mermaid.js.org/syntax/flowchart.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
+
+<br>
+
+---
