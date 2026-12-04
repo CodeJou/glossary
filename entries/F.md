@@ -28,6 +28,41 @@
 <br>
 
 ---
+## Flowchart
+
+**Full name:** N/A
+
+**German<br>translation:** Flussdiagramm
+
+**Category:** Diagramming & Technical Documentation
+
+---
+
+### English definition
+
+*A flowchart is a graphical representation of a process or workflow. It uses nodes and connecting lines or arrows to illustrate individual steps, decisions and their relationships.*
+
+### German definition
+
+*Ein Flussdiagramm ist die grafische Darstellung eines Prozesses oder Arbeitsablaufs. Es verwendet Knoten und verbindende Linien oder Pfeile, um einzelne Schritte, Entscheidungen und deren Zusammenhänge darzustellen.*
+
+---
+
+### Source
+
+<sub>Mermaid – Flowcharts: Basic Syntax</sub>
+
+<sub>[ HERE ](https://mermaid.js.org/syntax/flowchart.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
+
+<br>
+
+---
 ## fstab
 
 **Full name:** File System Table
