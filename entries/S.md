@@ -198,6 +198,41 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <br>
 
 ---
+## Syntax
+
+**Full name:** N/A
+
+**German<br>translation:** Syntax / Sprachregeln
+
+**Category:** Languages & Syntax
+
+---
+
+### English definition
+
+*Syntax is the set of rules that determines how statements, commands and expressions must be structured within a language.*
+
+### German definition
+
+*Die Syntax bezeichnet die Gesamtheit der Regeln, die festlegen, wie Anweisungen, Befehle und Ausdrücke innerhalb einer Sprache aufgebaut sein müssen.*
+
+---
+
+### Source
+
+<sub>MDN Web Docs – Syntax</sub>
+
+<sub>[ HERE ](https://developer.mozilla.org/en-US/docs/Glossary/Syntax)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
+
+<br>
+
+---
 
 ## sudo
 
