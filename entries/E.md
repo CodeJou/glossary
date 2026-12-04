@@ -1,5 +1,40 @@
 # E
 
+## Edge
+
+**Full name:** N/A
+
+**German<br>translation:** Kante / Verbindung
+
+**Category:** Graph Theory & Diagramming
+
+---
+
+### English definition
+
+*An edge is a connection between two nodes within a graph. In a flowchart, an edge is typically represented by a line or an arrow indicating a relationship or the direction of a process.*
+
+### German definition
+
+*Eine Kante ist eine Verbindung zwischen zwei Knoten innerhalb eines Graphen. In einem Flussdiagramm wird eine Kante üblicherweise durch eine Linie oder einen Pfeil dargestellt, der einen Zusammenhang oder die Richtung eines Prozesses kennzeichnet.*
+
+---
+
+### Source
+
+<sub>Mermaid – Flowcharts: Basic Syntax</sub>
+
+<sub>[ HERE ](https://mermaid.js.org/syntax/flowchart.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
+
+<br>
+
+---
 ## Encrypted Container
 
 **Full name:** N/A
