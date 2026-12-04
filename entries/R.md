@@ -28,6 +28,41 @@
 <br>
 
 ---
+## Recovery Key
+
+**Full name:** N/A
+
+**German<br>translation:** Wiederherstellungsschlüssel
+
+**Category:** Security & Data Protection
+
+---
+
+### English definition
+
+*A recovery key is an alternative access credential that can be used to regain access to protected data or systems when the original access credentials are unavailable.*
+
+### German definition
+
+*Ein Wiederherstellungsschlüssel ist ein alternatives Zugangsmittel, mit dem der Zugriff auf geschützte Daten oder Systeme wiederhergestellt werden kann, wenn die ursprünglichen Zugangsdaten nicht verfügbar sind.*
+
+---
+
+### Source
+
+<sub>Official systemd Documentation – systemd-cryptenroll(1)</sub>
+
+<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemd-cryptenroll.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Passphrases & Recovery Keys](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/passphrases-and-recovery-keys.md)
+
+<br>
+
+---
 
 ## Rolling Release Model
 
