@@ -29,7 +29,41 @@
 <br>
 
 ---
+## LUKS Header
 
+**Full name:** Linux Unified Key Setup Header
+
+**German<br>translation:** LUKS-Kopfdaten
+
+**Category:** Security & Data Protection
+
+---
+
+### English definition
+
+*A LUKS header contains essential information about the encryption configuration of a LUKS device. A backup of the header and its associated keyslot area can help restore access if this information becomes damaged.*
+
+### German definition
+
+*Ein LUKS-Header enthält wesentliche Informationen über die Verschlüsselungskonfiguration eines LUKS-Datenträgers. Eine Sicherung des Headers und des zugehörigen Keyslot-Bereichs kann dabei helfen, den Zugriff wiederherzustellen, wenn diese Informationen beschädigt werden.*
+
+---
+
+### Source
+
+<sub>Arch Linux Manual – cryptsetup-luksHeaderBackup(8)</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/cryptsetup-luksHeaderBackup.8.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[Backup & Data Protection](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/backup-and-data-protection.md)
+
+<br>
+
+---
 ## LUKS2
 
 **Full name:** &nbsp; Linux Unified Key Setup (Version 2)
