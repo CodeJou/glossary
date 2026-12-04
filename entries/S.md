@@ -1,5 +1,40 @@
 # S
 
+## Service
+
+**Full name:** N/A
+
+**German<br>translation:** Dienst
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*A service is a software component that provides a specific function to an operating system or its applications. Services may run continuously in the background or perform tasks when required.*
+
+### German definition
+
+*Ein Dienst ist eine Softwarekomponente, die einem Betriebssystem oder seinen Anwendungen eine bestimmte Funktion bereitstellt. Dienste können dauerhaft im Hintergrund laufen oder bei Bedarf Aufgaben ausführen.*
+
+---
+
+### Source
+
+<sub>Official systemd Documentation – systemd.service(5)</sub>
+
+<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[systemd & Service Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/systemd-and-service-management.md)
+
+<br>
+
+---
 ## Shell
 
 **Full name:** N/A
