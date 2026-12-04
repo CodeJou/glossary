@@ -133,6 +133,41 @@
 <br>
 
 ---
+## Rendering
+
+**Full name:** N/A
+
+**German<br>translation:** Grafische Aufbereitung / Bilderzeugung
+
+**Category:** Computer Graphics & Visualisation
+
+---
+
+### English definition
+
+*Rendering is the process of generating a visual representation from digital data or instructions. In Mermaid, rendering converts a text-based diagram description into a graphical diagram.*
+
+### German definition
+
+*Rendering bezeichnet den Prozess der Erzeugung einer visuellen Darstellung aus digitalen Daten oder Anweisungen. In Mermaid wird durch das Rendering eine textbasierte Diagrammbeschreibung in ein grafisches Diagramm umgewandelt.*
+
+---
+
+### Source
+
+<sub>Mermaid – About Mermaid</sub>
+
+<sub>[ HERE ](https://mermaid.js.org/intro/)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
+
+<br>
+
+---
 ## Rolling Release Model
 
 **Full name:** &nbsp; N/A
