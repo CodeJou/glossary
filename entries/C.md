@@ -107,7 +107,47 @@ die Funktion des Display-Servers*.
 
 <br>
 ---
+## CSS Selector
 
+**Full name:** Cascading Style Sheets Selector
+
+**German translation:** CSS-Selektor
+
+**Category:** Web Technologies
+
+---
+
+### English definition
+
+*A CSS selector is a pattern used to identify elements to which specific CSS styling rules should be applied.*
+
+*Selectors can target elements based on their type, identifier (ID), class, attributes or state.
+Multiple selectors can be combined or grouped to apply styling rules to specific elements.*
+
+### German definition
+
+*Ein CSS-Selektor ist ein Auswahlmuster, mit dem bestimmt wird, auf welche Elemente bestimmte
+CSS-Gestaltungsregeln angewendet werden.*
+
+*Selektoren können Elemente anhand ihres Typs, ihrer eindeutigen Kennung (ID), ihrer Klasse,
+ihrer Attribute oder ihres Zustands auswählen.
+Mehrere Selektoren können kombiniert oder gruppiert werden, um Gestaltungsregeln gezielt
+auf bestimmte Elemente anzuwenden.*
+
+---
+
+### Source
+
+<sub>MDN Web Docs – CSS Selectors</sub>
+
+<sub>[ HERE ](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+---
 ## Configuration File
 
 **Full name:** N/A
