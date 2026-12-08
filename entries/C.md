@@ -70,6 +70,44 @@
 <br>
 
 ---
+## Compositor
+
+**Full name:** N/A
+
+**German translation:** Bildkompositor
+
+**Category:** Graphics & Display Systems
+
+---
+
+### English definition
+
+*A compositor is a software component that combines graphical surfaces from different applications into a single image for display on the screen. It controls
+the arrangement and visual composition of windows and can provide effects such as transparency, shadows, blur and animations. In Wayland, the
+compositor also acts as the display server.*
+
+### German definition
+
+*Ein Compositor ist eine Softwarekomponente, die grafische Oberflächen verschiedener Anwendungen zu einem gemeinsamen Bildschirmbild zusammensetzt.
+Er steuert die Anordnung und grafische Darstellung von Fenstern und kann Effekte wie Transparenz, Schatten, Unschärfe und Animationen bereitstellen.
+Unter Wayland übernimmt der Compositor zusätzlich
+die Funktion des Display-Servers*.
+
+---
+
+### Source
+
+<sub>Wayland Documentation – Wayland Architecture</sub>
+
+<sub>[ HERE ](https://wayland.freedesktop.org/architecture.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+---
+
 ## Configuration File
 
 **Full name:** N/A
