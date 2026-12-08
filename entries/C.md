@@ -1,40 +1,5 @@
 # C
 
-## (CLI) Command-Line Interface 
-
-**Full name:** Command-Line Interface
-
-**German<br>translation:** Kommandozeilenschnittstelle
-
-**Category:** System Administration
-
----
-
-### English definition
-
-*A Command-Line Interface (CLI) is a text-based user interface that allows users to interact with software by entering commands. It can be used to execute programs, configure operating systems, manage files and automate tasks. Unlike a Graphical User Interface (GUI), a CLI primarily relies on text-based input and output.*
-
-### German definition
-
-*Eine Kommandozeilenschnittstelle (CLI) ist eine textbasierte Benutzerschnittstelle, die es Benutzern ermöglicht, durch die Eingabe von Befehlen mit Software zu interagieren. Sie kann zur Ausführung von Programmen, zur Konfiguration von Betriebssystemen, zur Dateiverwaltung und zur Automatisierung von Aufgaben verwendet werden. Im Gegensatz zu einer grafischen Benutzerschnittstelle (GUI) basiert eine CLI hauptsächlich auf textbasierter Ein- und Ausgabe.*
-
----
-
-### Source
-
-<sub>Amazon Web Services (AWS) – What is a CLI (Command Line Interface)?</sub>
-
-<sub>[ HERE ](https://aws.amazon.com/what-is/cli/)</sub>
-
----
-
-### Related Learning Entries
-
-[Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
-
-<br>
-
----
 ## chroot
 
 **Full name:** Change Root
@@ -66,6 +31,42 @@
 ### Related Learning Entries
 
 [Chroot Environment](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/chroot-environment.md)
+
+<br>
+
+---
+
+## (CLI) Command-Line Interface 
+
+**Full name:** Command-Line Interface
+
+**German<br>translation:** Kommandozeilenschnittstelle
+
+**Category:** System Administration
+
+---
+
+### English definition
+
+*A Command-Line Interface (CLI) is a text-based user interface that allows users to interact with software by entering commands. It can be used to execute programs, configure operating systems, manage files and automate tasks. Unlike a Graphical User Interface (GUI), a CLI primarily relies on text-based input and output.*
+
+### German definition
+
+*Eine Kommandozeilenschnittstelle (CLI) ist eine textbasierte Benutzerschnittstelle, die es Benutzern ermöglicht, durch die Eingabe von Befehlen mit Software zu interagieren. Sie kann zur Ausführung von Programmen, zur Konfiguration von Betriebssystemen, zur Dateiverwaltung und zur Automatisierung von Aufgaben verwendet werden. Im Gegensatz zu einer grafischen Benutzerschnittstelle (GUI) basiert eine CLI hauptsächlich auf textbasierter Ein- und Ausgabe.*
+
+---
+
+### Source
+
+<sub>Amazon Web Services (AWS) – What is a CLI (Command Line Interface)?</sub>
+
+<sub>[ HERE ](https://aws.amazon.com/what-is/cli/)</sub>
+
+---
+
+### Related Learning Entries
+
+[Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
 
 <br>
 
@@ -106,48 +107,9 @@ die Funktion des Display-Servers*.
 ### Related Learning Entries
 
 <br>
----
-## CSS Selector
-
-**Full name:** Cascading Style Sheets Selector
-
-**German translation:** CSS-Selektor
-
-**Category:** Web Technologies
 
 ---
 
-### English definition
-
-*A CSS selector is a pattern used to identify elements to which specific CSS styling rules should be applied.*
-
-*Selectors can target elements based on their type, identifier (ID), class, attributes or state.
-Multiple selectors can be combined or grouped to apply styling rules to specific elements.*
-
-### German definition
-
-*Ein CSS-Selektor ist ein Auswahlmuster, mit dem bestimmt wird, auf welche Elemente bestimmte
-CSS-Gestaltungsregeln angewendet werden.*
-
-*Selektoren können Elemente anhand ihres Typs, ihrer eindeutigen Kennung (ID), ihrer Klasse,
-ihrer Attribute oder ihres Zustands auswählen.
-Mehrere Selektoren können kombiniert oder gruppiert werden, um Gestaltungsregeln gezielt
-auf bestimmte Elemente anzuwenden.*
-
----
-
-### Source
-
-<sub>MDN Web Docs – CSS Selectors</sub>
-
-<sub>[ HERE ](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors)</sub>
-
----
-
-### Related Learning Entries
-
-<br>
----
 ## Configuration File
 
 **Full name:** N/A
@@ -218,6 +180,7 @@ auf bestimmte Elemente anzuwenden.*
 
 <br>
 
+---
 ## cryptsetup
 
 **Full name:** N/A
@@ -252,3 +215,47 @@ auf bestimmte Elemente anzuwenden.*
 
 <br>
 
+---
+
+## CSS Selector
+
+**Full name:** Cascading Style Sheets Selector
+
+**German translation:** CSS-Selektor
+
+**Category:** Web Technologies
+
+---
+
+### English definition
+
+*A CSS selector is a pattern used to identify elements to which specific CSS styling rules should be applied.*
+
+*Selectors can target elements based on their type, identifier (ID), class, attributes or state.
+Multiple selectors can be combined or grouped to apply styling rules to specific elements.*
+
+### German definition
+
+*Ein CSS-Selektor ist ein Auswahlmuster, mit dem bestimmt wird, auf welche Elemente bestimmte
+CSS-Gestaltungsregeln angewendet werden.*
+
+*Selektoren können Elemente anhand ihres Typs, ihrer eindeutigen Kennung (ID), ihrer Klasse,
+ihrer Attribute oder ihres Zustands auswählen.
+Mehrere Selektoren können kombiniert oder gruppiert werden, um Gestaltungsregeln gezielt
+auf bestimmte Elemente anzuwenden.*
+
+---
+
+### Source
+
+<sub>MDN Web Docs – CSS Selectors</sub>
+
+<sub>[ HERE ](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
