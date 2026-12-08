@@ -35,3 +35,33 @@
 <br>
 
 ---
+## Array
+
+**Full name:** Array
+
+**German translation:** Feld
+
+**Category:** Data Structures
+
+---
+
+### **English definition:**
+*An array is a data structure that stores an ordered collection of elements. Individual elements can be accessed using their position, called an index.*
+
+
+### **German definition:**
+*Ein Array ist eine Datenstruktur, die eine geordnete Sammlung von Elementen speichert. Auf einzelne Elemente kann über ihre Position, den sogenannten Index, zugegriffen werden.*
+
+---
+
+### **Source:**
+<sub>IBM - Arrays</sub>
+<sub>[ HIER ](https://www.ibm.com/think/topics/arrays)</sub>
+
+---
+### **Related Learning Entries:**
+--
+
+<br>
+
+---
