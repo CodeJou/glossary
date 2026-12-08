@@ -27,6 +27,35 @@
 <br>
 
 ---
+## Unicode
+
+**Full name:** Unicode
+
+**German translation:** Internationaler Zeichenkodierungsstandard
+
+**Category:** Character Encoding
+
+---
+
+### **English definition:**
+*Unicode is an international standard that assigns unique numerical identifiers, called code points, to characters and symbols from different writing systems.*
+
+### **German definition:**
+*Unicode ist ein internationaler Standard, der Schriftzeichen und Symbolen verschiedener Schriftsysteme eindeutige numerische Kennungen, sogenannte Codepoints, zuordnet.*
+
+---
+
+### **Source:**
+<sub>Unicode Consortium</sub>
+<sub>[ HERE ](https://www.unicode.org/standard/WhatIsUnicode.html)</sub>
+
+---
+
+### **Related Learning Entries:**
+
+<br>
+
+---
 ## User
 
 **Full name:** N/A
