@@ -70,3 +70,37 @@
 <br>
 
 ---
+## Vulnerability
+
+**Full name:** Vulnerability
+
+**German<br>translation:** Schwachstelle
+
+**Category:** IT Security / System Security
+
+---
+
+### English definition
+
+*A vulnerability is a weakness in hardware, software, system configuration, or security procedures that can be exploited by an attacker to compromise the confidentiality, integrity, or availability of a system or its data. Identifying and eliminating vulnerabilities is an essential part of IT security and system hardening.*
+
+### German definition
+
+*Eine Schwachstelle ist eine Schwäche in der Hardware, Software, Systemkonfiguration oder in Sicherheitsverfahren, die von einem Angreifer ausgenutzt werden kann, um die Vertraulichkeit, Integrität oder Verfügbarkeit eines Systems oder seiner Daten zu beeinträchtigen. Die Identifizierung und Beseitigung von Schwachstellen ist ein wesentlicher Bestandteil der IT-Sicherheit und Systemhärtung.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center – Vulnerability</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/vulnerability)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
