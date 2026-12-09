@@ -65,3 +65,35 @@
 <br>
 
 ---
+## Attack Surface
+
+**Full name:** Attack Surface
+
+**German<br>translation:** Angriffsfläche
+
+**Category:** IT Security / System Security
+
+---
+
+### English definition
+
+*The attack surface is the total set of points through which an attacker could attempt to gain unauthorized access to a system, network, or application, extract data, or compromise its functionality. Reducing the attack surface by disabling unnecessary services, removing unused software, and restricting access is an important aspect of system hardening.*
+
+### German definition
+
+*Die Angriffsfläche bezeichnet die Gesamtheit aller möglichen Angriffspunkte, über die ein Angreifer versuchen könnte, unbefugten Zugriff auf ein System, ein Netzwerk oder eine Anwendung zu erlangen, Daten zu entwenden oder deren Funktionsfähigkeit zu beeinträchtigen. Die Reduzierung der Angriffsfläche durch das Deaktivieren nicht benötigter Dienste, das Entfernen ungenutzter Software und die Einschränkung von Zugriffsrechten ist ein wichtiger Bestandteil der Systemhärtung.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center – Attack Surface</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/attack_surface)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
