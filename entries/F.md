@@ -1,5 +1,38 @@
 # F
 
+## Firewall
+
+**Full name:** Firewall
+
+**German<br>translation:** Firewall (Brandschutzmauer)
+
+**Category:** IT Security / Network Security
+
+---
+
+### English definition
+
+*A firewall is a hardware- or software-based security mechanism that monitors and controls incoming and outgoing network traffic according to predefined security rules. Its purpose is to prevent unauthorized network access while allowing permitted communication between systems and networks.*
+
+### German definition
+
+*Eine Firewall ist ein hardware- oder softwarebasierter Sicherheitsmechanismus, der den ein- und ausgehenden Netzwerkverkehr anhand vordefinierter Sicherheitsregeln überwacht und kontrolliert. Ihr Zweck besteht darin, unbefugte Netzwerkzugriffe zu verhindern und gleichzeitig erlaubte Kommunikation zwischen Systemen und Netzwerken zu ermöglichen.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center – Firewall</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/firewall)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 ## Firmware
 
 **Full name:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;N/A 
