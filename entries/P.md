@@ -173,3 +173,39 @@
 
 ---
 
+## Phishing
+
+**Full name:** Phishing
+
+**German<br>translation:** Phishing (Täuschungsangriff)
+
+**Category:** IT Security / Social Engineering
+
+---
+
+### English definition
+
+*Phishing is a form of cyberattack in which attackers impersonate trustworthy individuals or organizations to deceive users into revealing sensitive information, opening malicious attachments, or visiting fraudulent websites. Phishing attacks commonly occur through emails, text messages, or other digital communication channels.*
+
+### German definition
+
+*Phishing ist eine Form des Cyberangriffs, bei der sich Angreifer als vertrauenswürdige Personen oder Organisationen ausgeben, um Nutzer zur Preisgabe vertraulicher Informationen, zum Öffnen schädlicher Dateianhänge oder zum Besuch betrügerischer Webseiten zu verleiten. Phishing-Angriffe erfolgen häufig über E-Mails, Textnachrichten oder andere digitale Kommunikationskanäle.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center – Phishing</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/phishing)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+---
+
