@@ -1,5 +1,38 @@
 # M
 
+## Malware
+
+**Full name:** Malicious Software
+
+**German<br>translation:** Schadsoftware
+
+**Category:** IT Security
+
+---
+
+### English definition
+
+*Malware is software intentionally designed to damage, disrupt, or compromise computer systems, networks, or data, or to gain unauthorized access to them. Common types of malware include viruses, worms, trojans, ransomware, and spyware.*
+
+### German definition
+
+*Malware ist Software, die gezielt entwickelt wurde, um Computersysteme, Netzwerke oder Daten zu beschädigen, zu stören, zu kompromittieren oder unbefugten Zugriff darauf zu erlangen. Zu den verbreiteten Arten von Schadsoftware gehören Viren, Würmer, Trojaner, Ransomware und Spyware.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center – Malware</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/malware)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 ## Mounting
 
 **Full name:** N/A
