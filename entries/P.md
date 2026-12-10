@@ -206,6 +206,37 @@
 <br>
 
 ---
+## PKGBUILD
+
+**Full name:** Package Build
+
+**German<br>translation:** Paketbauanleitung
+
+**Category:** Arch Linux / Package Management
+
+---
+
+### English definition
+
+*A PKGBUILD is a shell script used in Arch Linux that contains the information and instructions required to build a software package. It defines properties such as the package name, version, dependencies, source files, and build procedures. The makepkg utility processes the PKGBUILD to create a package that can be installed using pacman.*
+
+### German definition
+
+*Ein PKGBUILD ist ein unter Arch Linux verwendetes Shell-Skript, das die erforderlichen Informationen und Anweisungen zur Erstellung eines Softwarepakets enthält. Es definiert Eigenschaften wie den Paketnamen, die Version, Abhängigkeiten, Quelldateien und den Erstellungsprozess. Das Werkzeug makepkg verarbeitet das PKGBUILD, um ein Paket zu erstellen, das mit pacman installiert werden kann.*
+
+---
+
+### Source
+
+<sub>ArchWiki – PKGBUILD</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/PKGBUILD)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
 
 ---
 
