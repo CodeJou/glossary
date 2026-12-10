@@ -68,6 +68,39 @@
 <br>
 
 ---
+## Mirror
+
+**Full name:** Repository Mirror
+
+**German<br>translation:** Spiegelserver
+
+**Category:** Arch Linux / Package Management
+
+---
+
+### English definition
+
+*A mirror is a server that hosts a synchronized copy of a software repository. In Arch Linux, mirrors provide software packages and repository databases for downloading through the package manager pacman. Using geographically close, reliable, and up-to-date mirrors can improve download speeds and the reliability of system updates.*
+
+### German definition
+
+*Ein Spiegelserver ist ein Server, der eine synchronisierte Kopie eines Software-Repositories bereitstellt. Unter Arch Linux stellen Spiegelserver Softwarepakete und Repository-Datenbanken zum Download über den Paketmanager pacman zur Verfügung. Die Verwendung geografisch naher, zuverlässiger und aktueller Spiegelserver kann die Downloadgeschwindigkeit und die Zuverlässigkeit von Systemaktualisierungen verbessern.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Mirrors</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Mirrors)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+——— 
 ## Mount Options
 
 **Full name:** N/A
