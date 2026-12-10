@@ -97,3 +97,39 @@
 --
 
 <br>
+
+ ——-
+
+ ## AUR
+
+**Full name:** Arch User Repository
+
+**German<br>translation:** Arch-Benutzerrepository
+
+**Category:** Arch Linux / Package Management
+
+---
+
+### English definition
+
+*The Arch User Repository (AUR) is acommunity-driven repository for Arch Linux users. It contains package build descriptions (PKGBUILDs) that allow users to build and install software that may not be available in the official Arch Linux repositories. AUR packages are maintained by community members and should be reviewed before installation.*
+
+### German definition
+
+*Das Arch User Repository (AUR) ist ein von der Community gepflegtes Repository für Arch-Linux-Nutzer. Es enthält Paketbauanleitungen (PKGBUILDs), die es Nutzern ermöglichen, Software zu erstellen und zu installieren, die möglicherweise nicht in den offiziellen Arch-Linux-Repositories verfügbar ist. AUR-Pakete werden von Mitgliedern der Community gepflegt und sollten vor der Installation überprüft werden.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Arch User Repository</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Arch_User_Repository)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+——-
