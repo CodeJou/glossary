@@ -1,5 +1,38 @@
 # P
 
+## Package Cache
+
+**Full name:** Package Cache
+
+**German<br>translation:** Paketzwischenspeicher
+
+**Category:** Arch Linux / Package Management
+
+---
+
+### English definition
+
+*A package cache is a storage location where downloaded software packages are retained locally. In Arch Linux, pacman stores downloaded packages in the /var/cache/pacman/pkg/ directory by default. The package cache allows previously downloaded packages to be reinstalled without downloading them again and can be used to downgrade software to an earlier cached version.*
+
+### German definition
+
+*Ein Paketzwischenspeicher ist ein Speicherort, an dem heruntergeladene Softwarepakete lokal aufbewahrt werden. Unter Arch Linux speichert pacman heruntergeladene Pakete standardmäßig im Verzeichnis /var/cache/pacman/pkg/. Der Paketzwischenspeicher ermöglicht es, bereits heruntergeladene Pakete ohne erneuten Download zu installieren und Software auf eine zuvor zwischengespeicherte Version zurückzustufen.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Pacman</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Pacman#Cleaning_the_package_cache)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+———
 ## Package Manager
 
 **Full name:** N/A
