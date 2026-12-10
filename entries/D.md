@@ -71,6 +71,41 @@
 
 ---
 
+
+## Dependency
+
+**Full name:** Dependency
+
+**German<br>translation:** Abhängigkeit
+
+**Category:** Arch Linux / Package Management
+
+---
+
+### English definition
+
+*A dependency is a software component, library, or package that another software package requires to be built or function correctly. In Arch Linux, the package manager pacman automatically resolves and installs required dependencies from the configured repositories when installing software.*
+
+### German definition
+
+*Eine Abhängigkeit ist eine Softwarekomponente, Bibliothek oder ein Paket, das ein anderes Softwarepaket benötigt, um erstellt werden zu können oder ordnungsgemäß zu funktionieren. Unter Arch Linux ermittelt und installiert der Paketmanager pacman bei der Installation von Software automatisch die erforderlichen Abhängigkeiten aus den konfigurierten Repositories.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Pacman</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Pacman)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+———
+
 ## Disk Encryption
 
 **Full name:** N/A
