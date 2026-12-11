@@ -141,6 +141,40 @@
 <br>
 
 ---
+## Display Manager
+
+**Full name:** Display Manager
+
+**German<br>translation:** Grafischer Anmeldemanager
+
+**Category:** Linux / Display Management
+
+---
+
+### English definition
+
+*A display manager is a software component that manages graphical user login and the initialization of graphical user sessions. It typically provides a graphical login screen, coordinates user authentication, and launches the selected desktop environment or window manager. Examples of display managers include SDDM, GDM, and LightDM.*
+
+### German definition
+
+*Ein Display Manager ist eine Softwarekomponente, die die grafische Benutzeranmeldung und die Initialisierung grafischer Benutzersitzungen verwaltet. Er stellt typischerweise einen grafischen Anmeldebildschirm bereit, koordiniert die Benutzerauthentifizierung und startet die ausgewählte Desktopumgebung oder den Fenstermanager. Beispiele für Display Manager sind SDDM, GDM und LightDM.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Display Manager</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Display_manager)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
 ## dm-crypt
 
 **Full name:** Device Mapper Crypt (name derivation)
