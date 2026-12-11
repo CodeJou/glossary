@@ -272,4 +272,37 @@
 <br>
 
 ---
+## Plymouth
 
+**Full name:** Plymouth
+
+**German<br>translation:** Keine direkte Übersetzung (Projektname)
+
+**Category:** Linux / Boot Process
+
+---
+
+### English definition
+
+*Plymouth is a graphical boot system for Linux that displays a customizable boot splash during system startup and shutdown. It can provide animations, display system messages, and present graphical prompts for entering disk encryption passphrases. Plymouth can be integrated into the initramfs to provide a graphical interface during the early stages of the boot process.*
+
+### German definition
+
+*Plymouth ist ein grafisches Startsystem für Linux, das während des Systemstarts und des Herunterfahrens einen anpassbaren Startbildschirm anzeigt. Es kann Animationen und Systemmeldungen darstellen sowie grafische Eingabeaufforderungen für Passphrasen zur Datenträgerverschlüsselung bereitstellen. Plymouth kann in das initramfs integriert werden, um bereits während der frühen Phase des Startvorgangs eine grafische Benutzeroberfläche bereitzustellen.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Plymouth</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Plymouth)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
