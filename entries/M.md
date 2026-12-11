@@ -97,10 +97,45 @@
 ---
 
 ### Related Learning Entries
+--
 
 <br>
 
-——— 
+---
+## mkinitcpio
+
+**Full name:** mkinitcpio
+
+**German<br>translation:** Werkzeug zur Erstellung des initialen RAM-Dateisystems
+
+**Category:** Arch Linux / Boot Process
+
+---
+
+### English definition
+
+*mkinitcpio is a command-line utility used in Arch Linux to generate initramfs images. It uses configuration files and hooks to determine which kernel modules, programs, and other components are included in the initial RAM file system. Regenerating the initramfs after relevant configuration changes ensures that the required components are available during the early stages of the boot process.*
+
+### German definition
+
+*mkinitcpio ist ein unter Arch Linux verwendetes Kommandozeilenwerkzeug zur Erstellung von initramfs-Abbildern. Es verwendet Konfigurationsdateien und Hooks, um festzulegen, welche Kernelmodule, Programme und weiteren Komponenten in das initiale RAM-Dateisystem aufgenommen werden. Die Neuerstellung des initramfs nach relevanten Konfigurationsänderungen stellt sicher, dass die erforderlichen Komponenten während der frühen Phase des Systemstarts verfügbar sind.*
+
+---
+
+### Source
+
+<sub>Arch Linux Manual – mkinitcpio(8)</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/mkinitcpio.8.en)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
 ## Mount Options
 
 **Full name:** N/A
