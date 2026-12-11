@@ -71,7 +71,40 @@
 <br>
 
 ---
+## Boot Splash
 
+**Full name:** Boot Splash Screen
+
+**German<br>translation:** Grafischer Startbildschirm
+
+**Category:** Linux / Boot Process
+
+---
+
+### English definition
+
+*A boot splash is a graphical screen displayed during the startup of a computer system. It can contain logos, animations, progress indicators, and status messages instead of conventional text-based boot messages. On Linux systems, software such as Plymouth can provide and manage a customizable boot splash.*
+
+### German definition
+
+*Ein Boot Splash ist ein grafischer Bildschirm, der während des Startvorgangs eines Computersystems angezeigt wird. Er kann anstelle herkömmlicher textbasierter Startmeldungen Logos, Animationen, Fortschrittsanzeigen und Statusmeldungen enthalten. Unter Linux kann Software wie Plymouth einen anpassbaren grafischen Startbildschirm bereitstellen und verwalten.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Plymouth</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Plymouth)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
 ## Btrfs
 
 **Full name:** &nbsp; B-tree File System
