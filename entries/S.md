@@ -1,5 +1,39 @@
 # S
 
+## SDDM
+
+**Full name:** Simple Desktop Display Manager
+
+**German<br>translation:** Einfacher grafischer Anmeldemanager
+
+**Category:** Linux / Display Management
+
+---
+
+### English definition
+
+*The Simple Desktop Display Manager (SDDM) is a graphical display manager for Linux and other Unix-like operating systems. It provides a graphical login screen, handles user authentication, and starts the selected desktop environment or window manager after successful authentication. SDDM supports both X11 and Wayland sessions and allows the customization of its graphical login interface through themes.*
+
+### German definition
+
+*Der Simple Desktop Display Manager (SDDM) ist ein grafischer Anmeldemanager für Linux und andere Unix-ähnliche Betriebssysteme. Er stellt einen grafischen Anmeldebildschirm bereit, verwaltet die Benutzerauthentifizierung und startet nach erfolgreicher Authentifizierung die ausgewählte Desktopumgebung oder den Fenstermanager. SDDM unterstützt sowohl X11- als auch Wayland-Sitzungen und ermöglicht die Anpassung seiner grafischen Anmeldeoberfläche durch Themes.*
+
+---
+
+### Source
+
+<sub>SDDM – Official GitHub Repository</sub>
+
+<sub>[ HERE ](https://github.com/sddm/sddm)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
 ## Service
 
 **Full name:** N/A
