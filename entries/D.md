@@ -244,3 +244,37 @@
 <br>
 
 ---
+## DNS
+
+**Full name:** Domain Name System
+
+**German<br>translation:** Domainnamensystem
+
+**Category:** Networking / Internet Infrastructure
+
+---
+
+### English definition
+
+*The Domain Name System (DNS) is a hierarchical and distributed naming system used to associate domain names with IP addresses and other network-related information. It enables users to access websites and network services using human-readable domain names instead of numerical IP addresses. DNS is a fundamental component of the internet infrastructure.*
+
+### German definition
+
+*Das Domain Name System (DNS) ist ein hierarchisches und verteiltes Namenssystem, das Domainnamen mit IP-Adressen und anderen netzwerkbezogenen Informationen verknüpft. Es ermöglicht Nutzern, Webseiten und Netzwerkdienste über menschenlesbare Domainnamen anstelle numerischer IP-Adressen aufzurufen. DNS ist ein grundlegender Bestandteil der Internetinfrastruktur.*
+
+---
+
+### Source
+
+<sub>IETF – RFC 1034 – Domain Names: Concepts and Facilities</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc1034)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
