@@ -104,7 +104,41 @@
 
 <br>
 
-———
+---
+## DHCP
+
+**Full name:** Dynamic Host Configuration Protocol
+
+**German<br>translation:** Protokoll zur dynamischen Netzwerkkonfiguration
+
+**Category:** Networking / Network Protocols
+
+---
+
+### English definition
+
+*The Dynamic Host Configuration Protocol (DHCP) is a network protocol that automatically provides network configuration parameters to devices. These parameters typically include an IP address, subnet mask, default gateway, and DNS server addresses. DHCP simplifies network administration by eliminating the need to manually configure the network settings of each connected device.*
+
+### German definition
+
+*Das Dynamic Host Configuration Protocol (DHCP) ist ein Netzwerkprotokoll, das Geräten automatisch Netzwerkkonfigurationsparameter bereitstellt. Zu diesen Parametern gehören typischerweise eine IP-Adresse, die Subnetzmaske, das Standardgateway und die Adressen der DNS-Server. DHCP vereinfacht die Netzwerkverwaltung, da die Netzwerkeinstellungen nicht für jedes verbundene Gerät manuell konfiguriert werden müssen.*
+
+---
+
+### Source
+
+<sub>IETF – RFC 2131 – Dynamic Host Configuration Protocol</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc2131)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
 
 ## Disk Encryption
 
