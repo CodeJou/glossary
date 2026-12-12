@@ -198,7 +198,40 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <br>
 
 ---
+## SSID
 
+**Full name:** Service Set Identifier
+
+**German<br>translation:** WLAN-Netzwerkkennung
+
+**Category:** Networking / Wireless Networks
+
+---
+
+### English definition
+
+*A Service Set Identifier (SSID) is a name used to identify a wireless local area network (WLAN). It allows devices to distinguish between available wireless networks and select the network to which they want to connect. An SSID can contain up to 32 bytes and does not provide authentication or encryption by itself.*
+
+### German definition
+
+*Ein Service Set Identifier (SSID) ist eine Bezeichnung zur Identifizierung eines drahtlosen lokalen Netzwerks (WLAN). Er ermöglicht Geräten, zwischen verfügbaren drahtlosen Netzwerken zu unterscheiden und das Netzwerk auszuwählen, mit dem sie sich verbinden möchten. Eine SSID kann bis zu 32 Byte umfassen und bietet selbst weder Authentifizierung noch Verschlüsselung.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center – Service Set Identifier (SSID)</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/service_set_identifier)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
 ## Subvolume
 
 **Full name:** &nbsp; N/A
