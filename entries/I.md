@@ -1,12 +1,13 @@
+
 # I
 
 ## initramfs
 
-**Full name:** &nbsp; Initial RAM File System
+**Full name:** Initial RAM File System
 
-**German<br>translation:** &nbsp; Initiales RAM-Dateisystem
+**German<br>translation:** Initiales RAM-Dateisystem
 
-**Category:** &nbsp; Linux & Boot Process
+**Category:** Linux & Boot Process
 
 ---
 
@@ -38,11 +39,11 @@
 
 ## IP Address
 
-**Full name:** &nbsp; Internet Protocol Address
+**Full name:** Internet Protocol Address
 
-**German<br>translation:** &nbsp; IP-Adresse
+**German<br>translation:** IP-Adresse
 
-**Category:** &nbsp; Networking
+**Category:** Networking
 
 ---
 
@@ -74,11 +75,11 @@
 
 ## ISO File
 
-**Full name:** &nbsp; ISO Image
+**Full name:** ISO Image
 
-**German<br>translation:**  ISO-Datei / Datenträgerabbild
+**German<br>translation:** ISO-Datei / Datenträgerabbild
 
-**Category:** &nbsp; Storage & Installation Media
+**Category:** Storage & Installation Media
 
 ---
 
@@ -98,6 +99,10 @@
 
 <sub>[ HERE ](https://www.debian.org/CD/faq/)</sub>
 
+---
+
+### Related Learning Entries
+
 <br>
 
-
+---
