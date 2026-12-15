@@ -1,0 +1,50 @@
+
+# ==================================================
+# GLOSSARY COUNTER – TEST WORKFLOW
+# ==================================================
+
+name: Test Glossary Counter
+
+
+# 1.0 AUSLÖSER
+# --------------------------------------------------
+
+on:
+  workflow_dispatch:
+
+
+# 2.0 BERECHTIGUNGEN
+# --------------------------------------------------
+
+permissions:
+  contents: read
+
+
+# 3.0 TESTUMGEBUNG
+# --------------------------------------------------
+
+jobs:
+  test-counter:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      # 3.1 Repository bereitstellen
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+
+      # 3.2 Java-Entwicklungsumgebung einrichten
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+
+      # 3.3 Java-Programm kompilieren und ausführen
+
+      - name: Execute Glossary Counter
+        run: java scripts/GlossaryCounter.java
