@@ -1,61 +1,74 @@
+
 # U
 
 ## UEFI
 
-**Full name:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unified Extensible Firmware Interface
+**Full name:** Unified Extensible Firmware Interface
 
-**German<br>translation:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Vereinheitlichte erweiterbare Firmware-Schnittstelle
+**German<br>translation:** Vereinheitlichte erweiterbare Firmware-Schnittstelle
 
-**Category:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Firmware & Boot
+**Category:** Firmware & Boot
 
 ---
 
 ### English definition
+
 *UEFI defines a standardized interface between platform firmware and the operating system. It provides data structures and services that support the boot process with certain services remaining available while the operating system is running.*
 
 ### German definition
-*UEFI definiert eine standartisierte Schnittstelle zwischen der Plattfoorm-Firmware und dem Betriebssystem. Sie stellt Datenstrukturen und Dienste bereit, die den Systemstart unterstützen. Bestimmte Dienste bleiben auch während des laufenden Betriebssystems verfügbar.*
+
+*UEFI definiert eine standardisierte Schnittstelle zwischen der Plattform-Firmware und dem Betriebssystem. Sie stellt Datenstrukturen und Dienste bereit, die den Systemstart unterstützen. Bestimmte Dienste bleiben auch während des laufenden Betriebssystems verfügbar.*
 
 ---
 
 ### Source
 
-<sub> UEFI Forum - UEFI Specification, Version 2.11, Chapter 1: Introduction. </sub>
+<sub>UEFI Forum - UEFI Specification, Version 2.11, Chapter 1: Introduction.</sub>
 
-<sub>[Official UEFI Specification](https://uefi.org/specs/UEFI/2.11/01_Introduction.html)</sub>
+<sub>[ HERE ](https://uefi.org/specs/UEFI/2.11/01_Introduction.html)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
 ---
+
 ## Unicode
 
 **Full name:** Unicode
 
-**German translation:** Internationaler Zeichenkodierungsstandard
+**German<br>translation:** Internationaler Zeichenkodierungsstandard
 
 **Category:** Character Encoding
 
 ---
 
-### **English definition:**
+### English definition
+
 *Unicode is an international standard that assigns unique numerical identifiers, called code points, to characters and symbols from different writing systems.*
 
-### **German definition:**
+### German definition
+
 *Unicode ist ein internationaler Standard, der Schriftzeichen und Symbolen verschiedener Schriftsysteme eindeutige numerische Kennungen, sogenannte Codepoints, zuordnet.*
 
 ---
 
-### **Source:**
+### Source
+
 <sub>Unicode Consortium</sub>
+
 <sub>[ HERE ](https://www.unicode.org/standard/WhatIsUnicode.html)</sub>
 
 ---
 
-### **Related Learning Entries:**
+### Related Learning Entries
 
 <br>
 
 ---
+
 ## User
 
 **Full name:** N/A
@@ -91,6 +104,7 @@
 <br>
 
 ---
+
 ## UTF-8
 
 **Full name:** Unicode Transformation Format – 8-bit
@@ -126,6 +140,7 @@
 <br>
 
 ---
+
 ## UUID
 
 **Full name:** Universally Unique Identifier
@@ -161,3 +176,4 @@
 <br>
 
 ---
+
