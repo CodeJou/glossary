@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="300"
+     height="130"
+     viewBox="0 0 300 130">
+
+    <!-- Hintergrund und Rahmen -->
+
+    <rect x="2" y="2"
+          width="296" height="126"
+          rx="8"
+          fill="#111827"
+          stroke="#8B5CF6"
+          stroke-width="1.5"/>
+
+    <!-- Obere Beschriftung -->
+
+    <text x="150" y="27"
+          fill="#06B6D4"
+          font-size="11"
+          letter-spacing="3"
+          text-anchor="middle"
+          font-family="monospace">
+        GLOSSARY DATABASE
+    </text>
+
+    <!-- Automatisch ermittelte Gesamtzahl -->
+
+    <text x="150" y="84"
+          fill="#F9FAFB"
+          font-size="52"
+          font-weight="bold"
+          text-anchor="middle"
+          font-family="monospace">
+        107
+    </text>
+
+    <!-- Untere Beschriftung -->
+
+    <text x="150" y="111"
+          fill="#8B5CF6"
+          font-size="11"
+          letter-spacing="3"
+          text-anchor="middle"
+          font-family="monospace">
+        DOCUMENTED TERMS
+    </text>
+
+</svg>
