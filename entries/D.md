@@ -1,3 +1,5 @@
+
+
 # D
 
 ## Daemon
@@ -35,6 +37,7 @@
 <br>
 
 ---
+
 ## Data Protection
 
 **Full name:** N/A
@@ -71,7 +74,6 @@
 
 ---
 
-
 ## Dependency
 
 **Full name:** Dependency
@@ -105,6 +107,7 @@
 <br>
 
 ---
+
 ## DHCP
 
 **Full name:** Dynamic Host Configuration Protocol
@@ -134,7 +137,6 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
@@ -175,6 +177,7 @@
 <br>
 
 ---
+
 ## Display Manager
 
 **Full name:** Display Manager
@@ -204,11 +207,11 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
 ---
+
 ## dm-crypt
 
 **Full name:** Device Mapper Crypt (name derivation)
@@ -244,6 +247,7 @@
 <br>
 
 ---
+
 ## DNS
 
 **Full name:** Domain Name System
@@ -273,7 +277,6 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
