@@ -1,3 +1,4 @@
+
 # N
 
 ## nano
@@ -38,11 +39,11 @@
 
 ## Network
 
-**Full name:** &nbsp; N/A
+**Full name:** N/A
 
 **German<br>translation:** Netzwerk
 
-**Category:** &nbsp; Networking
+**Category:** Networking
 
 ---
 
@@ -74,11 +75,11 @@
 
 ## NetworkManager
 
-**Full name:** &nbsp; N/A
+**Full name:** N/A
 
-**German<br>translation:**  Netzwerkverwaltung (Funktionsbeschreibung)
+**German<br>translation:** Netzwerkverwaltung (Funktionsbeschreibung)
 
-**Category:** &nbsp; Networking & System Administration
+**Category:** Networking & System Administration
 
 ---
 
@@ -107,6 +108,7 @@
 <br>
 
 ---
+
 ## NIC Firmware
 
 **Full name:** Network Interface Controller Firmware
@@ -136,7 +138,6 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
@@ -177,3 +178,4 @@
 <br>
 
 ---
+
