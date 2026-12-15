@@ -181,6 +181,41 @@ die Funktion des Display-Servers*.
 <br>
 
 ---
+## CPU Microcode
+
+**Full name:** Central Processing Unit Microcode
+
+**German<br>translation:** Prozessor-Mikrocode
+
+**Category:** Hardware / Firmware
+
+---
+
+### English definition
+
+*CPU microcode is a low-level control mechanism within a processor that helps implement machine instructions by coordinating internal processor operations. Microcode updates provided by processor manufacturers can correct hardware-related errors, mitigate security vulnerabilities, and improve processor reliability. These updates can be loaded by the system firmware or the operating system during startup.*
+
+### German definition
+
+*CPU-Mikrocode ist ein hardwarenaher Steuerungsmechanismus innerhalb eines Prozessors, der durch die Koordination interner Prozessoroperationen zur Umsetzung von Maschinenbefehlen beiträgt. Von Prozessorherstellern bereitgestellte Mikrocode-Updates können hardwarebezogene Fehler korrigieren, Sicherheitslücken abmildern und die Zuverlässigkeit des Prozessors verbessern. Diese Updates können während des Systemstarts durch die Systemfirmware oder das Betriebssystem geladen werden.*
+
+---
+
+### Source
+
+<sub>Linux Kernel Documentation – The Linux Microcode Loader</sub>
+
+<sub>[ HERE ](https://docs.kernel.org/arch/x86/microcode.html)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
+
 ## cryptsetup
 
 **Full name:** N/A
