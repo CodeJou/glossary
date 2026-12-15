@@ -1,3 +1,4 @@
+
 # B
 
 ## Backup
@@ -60,7 +61,7 @@
 
 <sub>CISA – Options for Backing Up Your Data</sub>
 
-<sub>[ HERE ](https://www.cisa.gov/news-events/news/options-backing-your-data)</sub>
+<sub>[ HERE ](https://www.cisa.gov/news-events/news/options-backing-up-your-data)</sub>
 
 ---
 
@@ -71,6 +72,7 @@
 <br>
 
 ---
+
 ## BIOS
 
 **Full name:** Basic Input/Output System
@@ -100,7 +102,6 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
@@ -135,18 +136,18 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
 ---
+
 ## Btrfs
 
-**Full name:** &nbsp; B-tree File System
+**Full name:** B-tree File System
 
-**German<br>translation:** &nbsp; B-Baum-Dateisystem
+**German<br>translation:** B-Baum-Dateisystem
 
-**Category:** &nbsp; File Systems
+**Category:** File Systems
 
 ---
 
@@ -162,7 +163,7 @@
 
 ### Source
 
-<sub>Btrfs Documentation - Introduction.</sub>
+<sub>Btrfs Documentation – Introduction</sub>
 
 <sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Introduction.html)</sub>
 
@@ -175,3 +176,5 @@
 [Linux Boot Process](https://github.com/CodeJou/computer-systems-journal/blob/main/02-firmware-and-boot/linux-boot-process.md)
 
 <br>
+
+---
