@@ -107,6 +107,41 @@
 <br>
 
 ---
+## NIC Firmware
+
+**Full name:** Network Interface Controller Firmware
+
+**German<br>translation:** Firmware des Netzwerkcontrollers
+
+**Category:** Hardware / Firmware
+
+---
+
+### English definition
+
+*NIC firmware is low-level software that controls the internal operations of a network interface controller. Depending on the hardware, it manages functions such as network communication, data transmission, power management, and hardware-based network processing. Firmware updates can improve network stability, compatibility, performance, and security. Some network controllers require the operating system to load firmware during device initialization.*
+
+### German definition
+
+*NIC-Firmware ist eine hardwarenahe Software, die die internen Abläufe eines Netzwerkcontrollers steuert. Abhängig von der Hardware verwaltet sie Funktionen wie die Netzwerkkommunikation, Datenübertragung, Energieverwaltung und hardwarebasierte Netzwerkverarbeitung. Firmware-Updates können die Netzwerkstabilität, Kompatibilität, Leistung und Sicherheit verbessern. Bei einigen Netzwerkcontrollern muss das Betriebssystem die Firmware während der Geräteinitialisierung laden.*
+
+---
+
+### Source
+
+<sub>Linux Kernel Documentation – Firmware API</sub>
+
+<sub>[ HERE ](https://docs.kernel.org/driver-api/firmware/index.html)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
+
 ## Node
 
 **Full name:** N/A
