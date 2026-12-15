@@ -73,6 +73,40 @@
 
 ---
 
+## Compiler
+
+**Full name:** Compiler
+
+**German<br>translation:** Übersetzungsprogramm
+
+**Category:** Programming
+
+---
+
+### English definition
+
+*A compiler is a software tool that translates source code written in a programming language into another representation, such as machine code or bytecode. During compilation, it checks the source code for certain errors and may optimize the generated code.*
+
+### German definition
+
+*Ein Compiler ist ein Softwarewerkzeug, das den in einer Programmiersprache geschriebenen Quellcode in eine andere Darstellungsform übersetzt, beispielsweise in Maschinencode oder Bytecode. Während der Kompilierung überprüft er den Quellcode auf bestimmte Fehler und kann den erzeugten Code optimieren.*
+
+---
+
+### Source
+
+<sub>IBM – What is a compiler?</sub>
+
+<sub>[ HERE ](https://www.ibm.com/think/topics/compiler)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Compositor
 
 **Full name:** N/A
