@@ -2,6 +2,8 @@
 
 *A bilingual reference for computer science terminology and abbreviations.*
 
+![Glossary Counter](assets/counter.svg)
+
 ## About this Glossary
 This glossary is a growing collection of technical terms and abbreviations 
 encountered during my learning journey in computer systems.
