@@ -1,3 +1,4 @@
+
 # S
 
 ## SDDM
@@ -29,11 +30,11 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
 ---
+
 ## Service
 
 **Full name:** N/A
@@ -69,6 +70,7 @@
 <br>
 
 ---
+
 ## Shell
 
 **Full name:** N/A
@@ -107,11 +109,11 @@
 
 ## Snapshot
 
-**Full name:** &nbsp; N/A
+**Full name:** N/A
 
-**German<br>translation:** &nbsp; Momentaufnahme
+**German<br>translation:** Momentaufnahme
 
-**Category:** &nbsp; File Systems & Recovery
+**Category:** File Systems & Recovery
 
 ---
 
@@ -131,34 +133,43 @@
 
 <sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
 
+---
+
+### Related Learning Entries
+
 <br>
 
 ---
 
 ## Software
 
-**Full name:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;N/A
+**Full name:** N/A
 
-**German<br>translation:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Software *(Programme und zugehörige Daten)*
+**German<br>translation:** Software *(Programme und zugehörige Daten)*
 
-**Category:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Operating Systems
+**Category:** Operating Systems
 
 ---
 
-### English definition:
+### English definition
 
 *Software consists of programs and instructions that enable a computer system to perform specific tasks. Unlike hardware, software is not a physical component. It includes operating systems, applications and other types of programs.*
 
-### German definition:
+### German definition
 
-*Software besteht aus Programmen und Anweisungen, die einem Computersystem bestimmte Aufgaben ermöglicht. Im Gegensatz zur Hardware ist Software kein physischer Bestandteil. Sie umfasst Betriebssysteme, Anwendungen und weitere Arten von Programmen.*
+*Software besteht aus Programmen und Anweisungen, die einem Computersystem bestimmte Aufgaben ermöglichen. Im Gegensatz zur Hardware ist Software kein physischer Bestandteil. Sie umfasst Betriebssysteme, Anwendungen und weitere Arten von Programmen.*
 
 ---
 
 ### Source
 
 <sub>IBM - Firmware vs. software: What's the difference and why does it matter?</sub>
-<sub>[Original IBM article](https://www.ibm.com/think/insights/firmware-vs-software)</sub>
+
+<sub>[ HERE ](https://www.ibm.com/think/insights/firmware-vs-software)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
@@ -166,28 +177,29 @@
 
 ## SSD
 
-**Full name:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Solid State Drive
+**Full name:** Solid State Drive
 
-**Germa<br>translation:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Halbleiterlaufwerk
+**German<br>translation:** Halbleiterlaufwerk
 
-**Category:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hardware
+**Category:** Hardware
 
 ---
 
 ### English definition
 
-An SSD is a storage device that uses semiconductor memory, typically NAND flash memory, to retain data even when power is removed. Unlike traditional hard disk drives, SSDs operate without moving mechanical components.
+*An SSD is a storage device that uses semiconductor memory, typically NAND flash memory, to retain data even when power is removed. Unlike traditional hard disk drives, SSDs operate without moving mechanical components.*
 
 ### German definition
 
-Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Flash-Speicher) verwendet, um Daten auch ohne Stromversorgung dauerhaft zu speichern. Im Gegensatz zu herkömmlichen Festplattenlaufwerken arbeiten SSDs ohne bewegliche mechanische Bauteile.
+*Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Flash-Speicher) verwendet, um Daten auch ohne Stromversorgung dauerhaft zu speichern. Im Gegensatz zu herkömmlichen Festplattenlaufwerken arbeiten SSDs ohne bewegliche mechanische Bauteile.*
 
 ---
 
 ### Source
 
 <sub>IBM - What is a solid-state drive (SSD)?</sub>
-<sub>[Original IBM article](https://www.imb.com/think/topics/solid-state-drives)</sub>
+
+<sub>[ HERE ](https://www.ibm.com/think/topics/solid-state-drives)</sub>
 
 ---
 
@@ -198,6 +210,7 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <br>
 
 ---
+
 ## SSD Firmware
 
 **Full name:** Solid State Drive Firmware
@@ -227,7 +240,6 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
@@ -262,18 +274,18 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
 ---
+
 ## Subvolume
 
-**Full name:** &nbsp; N/A
+**Full name:** N/A
 
-**German<br>translation:** &nbsp; Subvolume / Untervolume
+**German<br>translation:** Subvolume / Untervolume
 
-**Category:** &nbsp; File Systems
+**Category:** File Systems
 
 ---
 
@@ -289,7 +301,9 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>Btrfs Documentation - Subvolumes.</sub><sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
+<sub>Btrfs Documentation - Subvolumes.</sub>
+
+<sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Subvolumes.html)</sub>
 
 ---
 
@@ -300,6 +314,43 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <br>
 
 ---
+
+## sudo
+
+**Full name:** Superuser Do
+
+**German<br>translation:** N/A
+
+**Category:** System Administration & Security
+
+---
+
+### English definition
+
+*sudo is a command-line tool that allows authorised users to execute commands with the privileges of another user, typically the root user. It uses a configurable security policy to determine which users are permitted to execute specific commands. This allows administrative tasks to be performed without permanently working as the root user.*
+
+### German definition
+
+*sudo ist ein Kommandozeilenwerkzeug, das berechtigten Benutzern ermöglicht, Befehle mit den Rechten eines anderen Benutzers, üblicherweise des Root-Benutzers, auszuführen. Es verwendet konfigurierbare Sicherheitsregeln, die festlegen, welche Benutzer bestimmte Befehle ausführen dürfen. Dadurch können administrative Aufgaben durchgeführt werden, ohne dauerhaft als Root-Benutzer zu arbeiten.*
+
+---
+
+### Source
+
+<sub>Arch Linux – sudo(8): Execute a command as another user</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/sudo.8.en)</sub>
+
+---
+
+### Related Learning Entries
+
+[Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
+
+<br>
+
+---
+
 ## Syntax
 
 **Full name:** N/A
@@ -336,39 +387,6 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ---
 
-## sudo
-
-**Full name:** Superuser Do
-
-**German<br>translation:** N/A
-
-**Category:** System Administration & Security
-
----
-
-### English definition
-
-*sudo is a command-line tool that allows authorised users to execute commands with the privileges of another user, typically the root user. It uses a configurable security policy to determine which users are permitted to execute specific commands. This allows administrative tasks to be performed without permanently working as the root user.*
-
-### German definition
-
-*sudo ist ein Kommandozeilenwerkzeug, das berechtigten Benutzern ermöglicht, Befehle mit den Rechten eines anderen Benutzers, üblicherweise des Root-Benutzers, auszuführen. Es verwendet konfigurierbare Sicherheitsregeln, die festlegen, welche Benutzer bestimmte Befehle ausführen dürfen. Dadurch können administrative Aufgaben durchgeführt werden, ohne dauerhaft als Root-Benutzer zu arbeiten.*
-
----
-
-### Source
-
-<sub>Arch Linux – sudo(8): Execute a command as another user</sub><sub>[ HERE ](https://man.archlinux.org/man/sudo.8.en)</sub>
-
----
-
-### Related Learning Entries
-
-[Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
-
-<br>
-
----
 ## System Recovery
 
 **Full name:** N/A
@@ -391,7 +409,9 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>SystemRescue – Official Project</sub><sub>[ HERE ](https://www.system-rescue.org/)</sub>
+<sub>SystemRescue – Official Project</sub>
+
+<sub>[ HERE ](https://www.system-rescue.org/)</sub>
 
 ---
 
@@ -425,7 +445,9 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>Official systemd Documentation – systemctl(1)</sub><sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html)</sub>
+<sub>Official systemd Documentation – systemctl(1)</sub>
+
+<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html)</sub>
 
 ---
 
@@ -459,7 +481,9 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>Official systemd Documentation – systemd(1)</sub><sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemd.html)</sub>
+<sub>Official systemd Documentation – systemd(1)</sub>
+
+<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/systemd.html)</sub>
 
 ---
 
@@ -470,6 +494,7 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <br>
 
 ---
+
 ## SystemRescue
 
 **Full name:** N/A
@@ -492,7 +517,9 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 
 ### Source
 
-<sub>SystemRescue – Official Project</sub><sub>[ HERE ](https://www.system-rescue.org/)</sub>
+<sub>SystemRescue – Official Project</sub>
+
+<sub>[ HERE ](https://www.system-rescue.org/)</sub>
 
 ---
 
@@ -503,3 +530,4 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <br>
 
 ---
+
