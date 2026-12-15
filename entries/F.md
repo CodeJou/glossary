@@ -1,3 +1,4 @@
+
 # F
 
 ## Firewall
@@ -33,20 +34,20 @@
 <br>
 
 ---
+
 ## Firmware
 
-**Full name:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;N/A 
+**Full name:** N/A
 
-**German<br>translation:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Firmware *(gerätenahe Software)* 
+**German<br>translation:** Firmware *(gerätenahe Software)*
 
-**Category:**  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Firmware & Boot 
+**Category:** Firmware & Boot
 
 ---
 
 ### English definition
 
 *Firmware is a specialized form of software that controls the basic functions of a hardware device. It is typically stored in non-volatile memory, allowing it to retain its contents even when the device is switched off.*
-
 
 ### German definition
 
@@ -55,12 +56,19 @@
 ---
 
 ### Source
-<sub>IBM - What is firmware?</sub>
-<sub>[Original IBM article](https://www.ibm.com/think/topics/firmware)</sub>
+
+<sub>IBM – What is firmware?</sub>
+
+<sub>[ HERE ](https://www.ibm.com/think/topics/firmware)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
 ---
+
 ## Flowchart
 
 **Full name:** N/A
@@ -96,6 +104,7 @@
 <br>
 
 ---
+
 ## fstab
 
 **Full name:** File System Table
@@ -127,5 +136,7 @@
 ### Related Learning Entries
 
 [Mounting & fstab](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/mounting-and-fstab.md)
+
+<br>
 
 ---
