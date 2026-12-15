@@ -71,6 +71,41 @@
 <br>
 
 ---
+## BIOS
+
+**Full name:** Basic Input/Output System
+
+**German<br>translation:** Grundlegendes Ein-/Ausgabesystem
+
+**Category:** Hardware / Firmware
+
+---
+
+### English definition
+
+*The Basic Input/Output System (BIOS) is a type of firmware stored in non-volatile memory on a computer's motherboard. It initializes and checks essential hardware components during startup, provides basic configuration options, and initiates the boot process by loading the bootloader. Traditional BIOS has largely been replaced by UEFI in modern computer systems.*
+
+### German definition
+
+*Das Basic Input/Output System (BIOS) ist eine Art von Firmware, die in einem nichtflüchtigen Speicher auf der Hauptplatine eines Computers gespeichert ist. Es initialisiert und überprüft beim Systemstart grundlegende Hardwarekomponenten, stellt grundlegende Konfigurationsmöglichkeiten bereit und leitet den Startvorgang durch das Laden des Bootloaders ein. Das klassische BIOS wurde in modernen Computersystemen weitgehend durch UEFI ersetzt.*
+
+---
+
+### Source
+
+<sub>IBM – What is BIOS?</sub>
+
+<sub>[ HERE ](https://www.ibm.com/think/topics/bios)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
+
 ## Boot Splash
 
 **Full name:** Boot Splash Screen
