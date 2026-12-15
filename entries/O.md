@@ -1,3 +1,4 @@
+
 # O
 
 ## Ownership
@@ -30,7 +31,7 @@
 
 ### Related Learning Entries
 
-- [Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
+[Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
 
 <br>
 
