@@ -1,1 +1,83 @@
+# ==================================================
+# GLOSSARY COUNTER - AUTOMATIC UPDATE
+# ==================================================
+
+name: Update Glossary Counter
+
+
+# 1.0 AUSLOESER
+# --------------------------------------------------
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'entries/**'
+      - 'scripts/GlossaryCounter.java'
+      - '.github/workflows/update-counter.yml'
+
+  workflow_dispatch:
+
+
+# 2.0 BERECHTIGUNGEN
+# --------------------------------------------------
+
+permissions:
+  contents: write
+
+
+# 3.0 AUSFUEHRUNGSKONTROLLE
+# --------------------------------------------------
+
+concurrency:
+  group: glossary-counter
+  cancel-in-progress: false
+
+
+# 4.0 AUTOMATISIERUNG
+# --------------------------------------------------
+
+jobs:
+  update-counter:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      # 4.1 Repository bereitstellen
+
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+
+      # 4.2 Java-Entwicklungsumgebung einrichten
+
+      - name: Set up Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+
+
+      # 4.3 Fachbegriffe zaehlen und SVG generieren
+
+      - name: Execute Glossary Counter
+        run: java scripts/GlossaryCounter.java
+
+
+      # 4.4 Aktualisierte Grafik automatisch speichern
+
+      - name: Commit updated counter
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/counter.svg
+
+          if git diff --cached --quiet; then
+            echo "No counter changes detected."
+          else
+            git commit -m "Update glossary counter"
+            git push
+          fi
 
