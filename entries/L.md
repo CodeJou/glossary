@@ -1,12 +1,13 @@
+
 # L
 
 ## Live System
 
-**Full name:** &nbsp; N/A
+**Full name:** N/A
 
-**German<br>translation:** &nbsp; Live-System
+**German<br>translation:** Live-System
 
-**Category:** &nbsp; Operating Systems
+**Category:** Operating Systems
 
 ---
 
@@ -26,9 +27,14 @@
 
 <sub>[ HERE ](https://www.debian.org/CD/live/)</sub>
 
+---
+
+### Related Learning Entries
+
 <br>
 
 ---
+
 ## LUKS Header
 
 **Full name:** Linux Unified Key Setup Header
@@ -64,13 +70,14 @@
 <br>
 
 ---
+
 ## LUKS2
 
-**Full name:** &nbsp; Linux Unified Key Setup (Version 2)
+**Full name:** Linux Unified Key Setup (Version 2)
 
-**German<br>translation:** &nbsp; N/A
+**German<br>translation:** N/A
 
-**Category:** &nbsp; Security & Encryption
+**Category:** Security & Encryption
 
 ---
 
@@ -97,3 +104,5 @@
 [Linux Boot Process](https://github.com/CodeJou/computer-systems-journal/blob/main/02-firmware-and-boot/linux-boot-process.md)
 
 <br>
+
+---
