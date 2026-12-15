@@ -1,12 +1,11 @@
-
 # ==================================================
-# GLOSSARY COUNTER – TEST WORKFLOW
+# GLOSSARY COUNTER - TEST WORKFLOW
 # ==================================================
 
 name: Test Glossary Counter
 
 
-# 1.0 AUSLÖSER
+# 1.0 AUSLOESER
 # --------------------------------------------------
 
 on:
@@ -32,19 +31,30 @@ jobs:
       # 3.1 Repository bereitstellen
 
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
 
       # 3.2 Java-Entwicklungsumgebung einrichten
 
       - name: Set up Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '17'
 
 
-      # 3.3 Java-Programm kompilieren und ausführen
+      # 3.3 Java-Programm kompilieren und ausfuehren
 
       - name: Execute Glossary Counter
         run: java scripts/GlossaryCounter.java
+
+
+      # 3.4 SVG-Datei zum Download bereitstellen
+
+      - name: Upload Counter SVG
+        uses: actions/upload-artifact@v7
+        with:
+          name: glossary-counter
+          path: assets/counter.svg
+          retention-days: 7
+          if-no-files-found: error
