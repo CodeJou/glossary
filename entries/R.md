@@ -1,12 +1,13 @@
+
 # R
 
 ## RAM
 
-**Full name:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Random Access Memory
+**Full name:** Random Access Memory
 
-**German<br>translation:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Speicher mit wahlfreiem Zugriff
+**German<br>translation:** Speicher mit wahlfreiem Zugriff
 
-**Category:** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hardware
+**Category:** Hardware
 
 ---
 
@@ -23,11 +24,17 @@
 ### Source
 
 <sub>OpenStax - Introduction to Computer Science, Section 5.5: Memory Hierarchy.</sub>
-<sub>[Original textbook chapter](https://opentax.org/books/introduction-computer-science/pages/5-5-memory-hierarchy)</sub>
+
+<sub>[ HERE ](https://openstax.org/books/introduction-computer-science/pages/5-5-memory-hierarchy)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
 ---
+
 ## Recovery Environment
 
 **Full name:** N/A
@@ -63,6 +70,7 @@
 <br>
 
 ---
+
 ## Recovery Key
 
 **Full name:** N/A
@@ -131,9 +139,10 @@
 
 [Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
 
-<br>--
+<br>
 
 ---
+
 ## Rescue Media
 
 **Full name:** N/A
@@ -166,16 +175,17 @@
 
 [System Recovery & Rescue Media](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/system-recovery-and-rescue-media.md)
 
-<br> 
+<br>
 
 ---
+
 ## Rolling Release Model
 
-**Full name:** &nbsp; N/A
+**Full name:** N/A
 
-**German<br>translation:** &nbsp; Kontinuierliches Veröffentlichungsmodell
+**German<br>translation:** Kontinuierliches Veröffentlichungsmodell
 
-**Category:** &nbsp; Operating Systems & Software Distribution
+**Category:** Operating Systems & Software Distribution
 
 ---
 
@@ -204,6 +214,7 @@
 <br>
 
 ---
+
 ## Root
 
 **Full name:** N/A
@@ -231,6 +242,7 @@
 <sub>[ HERE ](https://man7.org/linux/man-pages/man5/passwd.5.html)</sub>
 
 ---
+
 ### Related Learning Entries
 
 [Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
@@ -238,6 +250,7 @@
 <br>
 
 ---
+
 ## Root Directory
 
 **Full name:** N/A
@@ -276,11 +289,11 @@
 
 ## Rufus
 
-**Full name:** &nbsp; N/A
+**Full name:** N/A
 
-**German<br>translation:** &nbsp; N/A
+**German<br>translation:** N/A
 
-**Category:** &nbsp; Software & Installation Tools
+**Category:** Software & Installation Tools
 
 ---
 
@@ -300,4 +313,10 @@
 
 <sub>[ HERE ](https://rufus.ie/en/)</sub>
 
+---
+
+### Related Learning Entries
+
 <br>
+
+---
