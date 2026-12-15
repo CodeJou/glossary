@@ -1,3 +1,4 @@
+
 # C
 
 ## chroot
@@ -36,7 +37,7 @@
 
 ---
 
-## (CLI) Command-Line Interface 
+## Command-Line Interface (CLI)
 
 **Full name:** Command-Line Interface
 
@@ -71,11 +72,12 @@
 <br>
 
 ---
+
 ## Compositor
 
 **Full name:** N/A
 
-**German translation:** Bildkompositor
+**German<br>translation:** Bildkompositor
 
 **Category:** Graphics & Display Systems
 
@@ -83,16 +85,11 @@
 
 ### English definition
 
-*A compositor is a software component that combines graphical surfaces from different applications into a single image for display on the screen. It controls
-the arrangement and visual composition of windows and can provide effects such as transparency, shadows, blur and animations. In Wayland, the
-compositor also acts as the display server.*
+*A compositor is a software component that combines graphical surfaces from different applications into a single image for display on the screen. It controls the arrangement and visual composition of windows and can provide effects such as transparency, shadows, blur and animations. In Wayland, the compositor also acts as the display server.*
 
 ### German definition
 
-*Ein Compositor ist eine Softwarekomponente, die grafische Oberflächen verschiedener Anwendungen zu einem gemeinsamen Bildschirmbild zusammensetzt.
-Er steuert die Anordnung und grafische Darstellung von Fenstern und kann Effekte wie Transparenz, Schatten, Unschärfe und Animationen bereitstellen.
-Unter Wayland übernimmt der Compositor zusätzlich
-die Funktion des Display-Servers*.
+*Ein Compositor ist eine Softwarekomponente, die grafische Oberflächen verschiedener Anwendungen zu einem gemeinsamen Bildschirmbild zusammensetzt. Er steuert die Anordnung und grafische Darstellung von Fenstern und kann Effekte wie Transparenz, Schatten, Unschärfe und Animationen bereitstellen. Unter Wayland übernimmt der Compositor zusätzlich die Funktion des Display-Servers.*
 
 ---
 
@@ -148,11 +145,11 @@ die Funktion des Display-Servers*.
 
 ## Copy-on-Write (CoW)
 
-**Full name:** &nbsp; Copy-on-Write
+**Full name:** Copy-on-Write
 
 **German<br>translation:** Kopieren beim Schreiben
 
-**Category:** &nbsp;&nbsp; File Systems
+**Category:** File Systems
 
 ---
 
@@ -168,7 +165,7 @@ die Funktion des Display-Servers*.
 
 ### Source
 
-<sub>Btrfs Documentation - Introduction.</sub>
+<sub>Btrfs Documentation – Introduction</sub>
 
 <sub>[ HERE ](https://btrfs.readthedocs.io/en/latest/Introduction.html)</sub>
 
@@ -181,6 +178,7 @@ die Funktion des Display-Servers*.
 <br>
 
 ---
+
 ## CPU Microcode
 
 **Full name:** Central Processing Unit Microcode
@@ -210,7 +208,6 @@ die Funktion des Display-Servers*.
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
@@ -256,7 +253,7 @@ die Funktion des Display-Servers*.
 
 **Full name:** Cascading Style Sheets Selector
 
-**German translation:** CSS-Selektor
+**German<br>translation:** CSS-Selektor
 
 **Category:** Web Technologies
 
@@ -266,18 +263,13 @@ die Funktion des Display-Servers*.
 
 *A CSS selector is a pattern used to identify elements to which specific CSS styling rules should be applied.*
 
-*Selectors can target elements based on their type, identifier (ID), class, attributes or state.
-Multiple selectors can be combined or grouped to apply styling rules to specific elements.*
+*Selectors can target elements based on their type, identifier (ID), class, attributes or state. Multiple selectors can be combined or grouped to apply styling rules to specific elements.*
 
 ### German definition
 
-*Ein CSS-Selektor ist ein Auswahlmuster, mit dem bestimmt wird, auf welche Elemente bestimmte
-CSS-Gestaltungsregeln angewendet werden.*
+*Ein CSS-Selektor ist ein Auswahlmuster, mit dem bestimmt wird, auf welche Elemente bestimmte CSS-Gestaltungsregeln angewendet werden.*
 
-*Selektoren können Elemente anhand ihres Typs, ihrer eindeutigen Kennung (ID), ihrer Klasse,
-ihrer Attribute oder ihres Zustands auswählen.
-Mehrere Selektoren können kombiniert oder gruppiert werden, um Gestaltungsregeln gezielt
-auf bestimmte Elemente anzuwenden.*
+*Selektoren können Elemente anhand ihres Typs, ihrer eindeutigen Kennung (ID), ihrer Klasse, ihrer Attribute oder ihres Zustands auswählen. Mehrere Selektoren können kombiniert oder gruppiert werden, um Gestaltungsregeln gezielt auf bestimmte Elemente anzuwenden.*
 
 ---
 
