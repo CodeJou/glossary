@@ -1,3 +1,4 @@
+
 # P
 
 ## Package Cache
@@ -32,7 +33,8 @@
 
 <br>
 
-———
+---
+
 ## Package Manager
 
 **Full name:** N/A
@@ -59,7 +61,11 @@
 
 <sub>[ HERE ](https://man.archlinux.org/man/pacman.8.en)</sub>
 
-<br> 
+---
+
+### Related Learning Entries
+
+<br>
 
 ---
 
@@ -101,11 +107,11 @@
 
 ## Passphrase
 
-**Full name:** &nbsp; N/A
+**Full name:** N/A
 
-**German<br>translation:** &nbsp; Passphrase / Kennsatz
+**German<br>translation:** Passphrase / Kennsatz
 
-**Category:** &nbsp; Security & Encryption
+**Category:** Security & Encryption
 
 ---
 
@@ -125,9 +131,14 @@
 
 <sub>[ HERE ](https://www.bsi.bund.de/DE/Themen/Verbraucherinnen-und-Verbraucher/Informationen-und-Empfehlungen/Cyber-Sicherheitsempfehlungen/Accountschutz/Sichere-Passwoerter-erstellen/sichere-passwoerter-erstellen_node.html)</sub>
 
+---
+
+### Related Learning Entries
+
 <br>
 
 ---
+
 ## Password
 
 **Full name:** N/A
@@ -196,10 +207,6 @@
 
 [Users & Permissions](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/users-and-permissions.md)
 
----
-
-### Related Learning Entries
-
 [Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
 
 <br>
@@ -239,6 +246,7 @@
 <br>
 
 ---
+
 ## PKGBUILD
 
 **Full name:** Package Build
@@ -272,6 +280,7 @@
 <br>
 
 ---
+
 ## Plymouth
 
 **Full name:** Plymouth
@@ -301,7 +310,6 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
