@@ -1,3 +1,4 @@
+
 # T
 
 ## Terminal
@@ -12,11 +13,11 @@
 
 ### English definition
 
-*A terminal provides a text-based environment in which users can interact with a computer system. It allows users to enter commands and read the resulting output. In modern operating systems, terminals are often implemented as software applications called terminal emulators.*
+*A terminal is a text-based interface for interacting with a computer system, entering commands and viewing their output. Modern operating systems commonly provide this functionality through applications known as terminal emulators.*
 
 ### German definition
 
-*Ein Terminal stellt eine textbasierte Umgebung bereit, in der Benutzer mit einem Computersystem interagieren können. Es ermöglicht die Eingabe von Befehlen und das Lesen der daraus resultierenden Ausgaben. In modernen Betriebssystemen werden Terminals häufig als Softwareanwendungen realisiert, die als Terminalemulatoren bezeichnet werden.*
+*Ein Terminal ist eine textbasierte Schnittstelle zur Interaktion mit einem Computersystem, zur Eingabe von Befehlen und zur Anzeige ihrer Ausgaben. Moderne Betriebssysteme stellen diese Funktion häufig durch sogenannte Terminalemulatoren bereit.*
 
 ---
 
@@ -35,6 +36,7 @@
 <br>
 
 ---
+
 ## TLS
 
 **Full name:** Transport Layer Security
@@ -47,11 +49,11 @@
 
 ### English definition
 
-*Transport Layer Security (TLS) is a cryptographic protocol designed to secure communication over computer networks. It provides encryption, data integrity, and authentication to protect transmitted information against unauthorized access and manipulation. TLS is used by HTTPS to establish secure connections between web browsers and web servers. It is the successor to the deprecated SSL protocol.*
+*TLS is a cryptographic network protocol that protects communications through encryption, authentication and integrity verification. HTTPS uses TLS to secure communication between browsers and web servers. TLS replaces the obsolete SSL protocol.*
 
 ### German definition
 
-*Transport Layer Security (TLS) ist ein kryptografisches Protokoll zur Absicherung der Kommunikation über Computernetzwerke. Es bietet Verschlüsselung, Datenintegrität und Authentifizierung, um übertragene Informationen vor unbefugtem Zugriff und Manipulation zu schützen. TLS wird von HTTPS verwendet, um sichere Verbindungen zwischen Webbrowsern und Webservern herzustellen. Es ist der Nachfolger des veralteten SSL-Protokolls.*
+*TLS ist ein kryptografisches Netzwerkprotokoll, das die Kommunikation durch Verschlüsselung, Authentifizierung und Integritätsprüfung schützt. HTTPS verwendet TLS zur Absicherung der Kommunikation zwischen Browsern und Webservern. TLS ersetzt das veraltete SSL-Protokoll.*
 
 ---
 
@@ -64,7 +66,6 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
