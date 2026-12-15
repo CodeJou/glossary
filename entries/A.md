@@ -1,3 +1,4 @@
+
 # A
 
 ## arch-chroot
@@ -35,36 +36,41 @@
 <br>
 
 ---
+
 ## Array
 
 **Full name:** Array
 
-**German translation:** Feld
+**German<br>translation:** Feld
 
 **Category:** Data Structures
 
 ---
 
-### **English definition:**
+### English definition
+
 *An array is a data structure that stores an ordered collection of elements. Individual elements can be accessed using their position, called an index.*
 
+### German definition
 
-### **German definition:**
 *Ein Array ist eine Datenstruktur, die eine geordnete Sammlung von Elementen speichert. Auf einzelne Elemente kann über ihre Position, den sogenannten Index, zugegriffen werden.*
 
 ---
 
-### **Source:**
-<sub>IBM - Arrays</sub>
-<sub>[ HIER ](https://www.ibm.com/think/topics/arrays)</sub>
+### Source
+
+<sub>IBM – Arrays</sub>
+
+<sub>[ HERE ](https://www.ibm.com/think/topics/arrays)</sub>
 
 ---
-### **Related Learning Entries:**
---
+
+### Related Learning Entries
 
 <br>
 
 ---
+
 ## Attack Surface
 
 **Full name:** Attack Surface
@@ -94,13 +100,12 @@
 ---
 
 ### Related Learning Entries
---
 
 <br>
 
- ——-
+---
 
- ## AUR
+## AUR
 
 **Full name:** Arch User Repository
 
@@ -112,7 +117,7 @@
 
 ### English definition
 
-*The Arch User Repository (AUR) is acommunity-driven repository for Arch Linux users. It contains package build descriptions (PKGBUILDs) that allow users to build and install software that may not be available in the official Arch Linux repositories. AUR packages are maintained by community members and should be reviewed before installation.*
+*The Arch User Repository (AUR) is a community-driven repository for Arch Linux users. It contains package build descriptions (PKGBUILDs) that allow users to build and install software that may not be available in the official Arch Linux repositories. AUR packages are maintained by community members and should be reviewed before installation.*
 
 ### German definition
 
@@ -132,4 +137,4 @@
 
 <br>
 
-——-
+---
