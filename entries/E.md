@@ -1,5 +1,39 @@
 # E
 
+## EC Firmware
+
+**Full name:** Embedded Controller Firmware
+
+**German<br>translation:** Firmware des eingebetteten Controllers
+
+**Category:** Hardware / Firmware
+
+---
+
+### English definition
+
+*Embedded Controller (EC) firmware is low-level software that controls a dedicated microcontroller within a computer system. In laptops, it typically manages hardware functions such as battery charging, fan control, temperature monitoring, keyboard input, and power management. The embedded controller can perform certain tasks independently of the main processor and operating system.*
+
+### German definition
+
+*Die Embedded Controller Firmware (EC Firmware) ist eine hardwarenahe Software, die einen dedizierten Mikrocontroller innerhalb eines Computersystems steuert. In Laptops verwaltet sie typischerweise Hardwarefunktionen wie das Laden des Akkus, die Lüftersteuerung, die Temperaturüberwachung, Tastatureingaben und die Energieverwaltung. Der eingebettete Controller kann bestimmte Aufgaben unabhängig vom Hauptprozessor und Betriebssystem ausführen.*
+
+---
+
+### Source
+
+<sub>ChromiumOS – Embedded Controller Documentation</sub>
+
+<sub>[ HERE ](https://chromium.googlesource.com/chromiumos/platform/ec/+/HEAD/README.md)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
 ## Edge
 
 **Full name:** N/A
