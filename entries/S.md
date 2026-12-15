@@ -198,6 +198,41 @@ Eine SSD ist ein Speichergerät, das Halbleiterspeicher (üblicherweise NAND-Fla
 <br>
 
 ---
+## SSD Firmware
+
+**Full name:** Solid State Drive Firmware
+
+**German<br>translation:** Firmware eines Solid-State-Laufwerks
+
+**Category:** Hardware / Firmware
+
+---
+
+### English definition
+
+*SSD firmware is low-level software that controls the internal operations of a solid-state drive. It manages communication between the storage controller and the flash memory, including data storage, error correction, wear leveling, and garbage collection. Firmware updates can improve the performance, reliability, compatibility, and security of an SSD.*
+
+### German definition
+
+*SSD-Firmware ist eine hardwarenahe Software, die die internen Abläufe eines Solid-State-Laufwerks steuert. Sie verwaltet die Kommunikation zwischen dem Speichercontroller und dem Flash-Speicher, einschließlich der Datenspeicherung, Fehlerkorrektur, gleichmäßigen Verteilung der Schreibvorgänge (Wear Leveling) und Speicherbereinigung (Garbage Collection). Firmware-Updates können die Leistung, Zuverlässigkeit, Kompatibilität und Sicherheit einer SSD verbessern.*
+
+---
+
+### Source
+
+<sub>Samsung Semiconductor – SSD Tools & Software</sub>
+
+<sub>[ HERE ](https://semiconductor.samsung.com/consumer-storage/support/tools/)</sub>
+
+---
+
+### Related Learning Entries
+--
+
+<br>
+
+---
+
 ## SSID
 
 **Full name:** Service Set Identifier
