@@ -1,3 +1,4 @@
+
 # M
 
 ## Malware
@@ -33,179 +34,7 @@
 <br>
 
 ---
-## Mounting
 
-**Full name:** N/A
-
-**German<br>translation:** Einbinden eines Dateisystems
-
-**Category:** File Systems & System Administration
-
----
-
-### English definition
-
-*Mounting is the process of integrating a file system into the existing diretcory hierarchy of an operating system, making its contents accessible through a designated mount point.*
-
-### German definition
-
-*Mounting bezeichnet den Vorgang, bei dem ein Dateisystem in die bestehende Verzeichnisstruktur eines Betriebssystems eingebunden wird, sodass seine Inhalte über einen festgelegten Einhängepunkt zugänglich werden.*
-
----
-
-### Source
-
-<sub>Linux Manual – mount(8): Mount a file system</sub>
-
-<sub>[ HERE ](https://man7.org/linux/man-pages/man8/mount.8.html)</sub>
-
----
-
-### Related Learning Entries
-
-[Mounting & fstab](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/mounting-and-fstab.md)
-
-<br>
-
----
-## Mirror
-
-**Full name:** Repository Mirror
-
-**German<br>translation:** Spiegelserver
-
-**Category:** Arch Linux / Package Management
-
----
-
-### English definition
-
-*A mirror is a server that hosts a synchronized copy of a software repository. In Arch Linux, mirrors provide software packages and repository databases for downloading through the package manager pacman. Using geographically close, reliable, and up-to-date mirrors can improve download speeds and the reliability of system updates.*
-
-### German definition
-
-*Ein Spiegelserver ist ein Server, der eine synchronisierte Kopie eines Software-Repositories bereitstellt. Unter Arch Linux stellen Spiegelserver Softwarepakete und Repository-Datenbanken zum Download über den Paketmanager pacman zur Verfügung. Die Verwendung geografisch naher, zuverlässiger und aktueller Spiegelserver kann die Downloadgeschwindigkeit und die Zuverlässigkeit von Systemaktualisierungen verbessern.*
-
----
-
-### Source
-
-<sub>ArchWiki – Mirrors</sub>
-
-<sub>[ HERE ](https://wiki.archlinux.org/title/Mirrors)</sub>
-
----
-
-### Related Learning Entries
---
-
-<br>
-
----
-## mkinitcpio
-
-**Full name:** mkinitcpio
-
-**German<br>translation:** Werkzeug zur Erstellung des initialen RAM-Dateisystems
-
-**Category:** Arch Linux / Boot Process
-
----
-
-### English definition
-
-*mkinitcpio is a command-line utility used in Arch Linux to generate initramfs images. It uses configuration files and hooks to determine which kernel modules, programs, and other components are included in the initial RAM file system. Regenerating the initramfs after relevant configuration changes ensures that the required components are available during the early stages of the boot process.*
-
-### German definition
-
-*mkinitcpio ist ein unter Arch Linux verwendetes Kommandozeilenwerkzeug zur Erstellung von initramfs-Abbildern. Es verwendet Konfigurationsdateien und Hooks, um festzulegen, welche Kernelmodule, Programme und weiteren Komponenten in das initiale RAM-Dateisystem aufgenommen werden. Die Neuerstellung des initramfs nach relevanten Konfigurationsänderungen stellt sicher, dass die erforderlichen Komponenten während der frühen Phase des Systemstarts verfügbar sind.*
-
----
-
-### Source
-
-<sub>Arch Linux Manual – mkinitcpio(8)</sub>
-
-<sub>[ HERE ](https://man.archlinux.org/man/mkinitcpio.8.en)</sub>
-
----
-
-### Related Learning Entries
---
-
-<br>
-
----
-## Mount Options
-
-**Full name:** N/A
-
-**German<br>translation:** Einhängeoptionen
-
-**Category:** File Systems & System Administration
-
----
-
-### English definition
-
-*Mount options are configuration parameters that determine how a file system behaves when mounted. They can control access modes, performance-related settings and file system-specific features such as compression.*
-
-### German definition
-
-*Einhängeoptionen sind Konfigurationsparameter, die das Verhalten eines eingebundenen Dateisystems bestimmen. Sie können Zugriffsmodi, leistungsbezogene Einstellungen und dateisystemspezifische Funktionen wie die Komprimierung steuern.*
-
----
-
-### Source
-
-<sub>Linux Manual – mount(8): Mount options</sub>
-
-<sub>[ HERE ](https://man7.org/linux/man-pages/man8/mount.8.html)</sub>
-
----
-
-### Related Learning Entries
-
-[Mounting & fstab](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/mounting-and-fstab.md)
-
-<br>
-
----
-## Mount Point
-
-**Full name:** N/A
-
-**German<br>translation:** Einhängepunkt
-
-**Category:** File Systems & System Administration
-
----
-
-### English definition
-
-*A mount point is a location within the directory hierarchy of an operating system at which a file system is mounted. It provides access to the contents of the mounted file system through a specific path.*
-
-### German definition
-
-*Ein Einhängepunkt ist eine Stelle innerhalb der Verzeichnisstruktur eines Betriebssystems, an der ein Dateisystem eingebunden wird. Er ermöglicht den Zugriff auf die Inhalte des eingebundenen Dateisystems über einen bestimmten Pfad.*
-
----
-
-### Source
-
-<sub>Linux Manual – mount(8): Mount a file system</sub>
-
-<sub>[ HERE ](https://man7.org/linux/man-pages/man8/mount.8.html)</sub>
-
----
-
-### Related Learning Entries
-
-[Mounting & fstab](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/mounting-and-fstab.md)
-
-<br>
-
----
 ## Mermaid
 
 **Full name:** N/A
@@ -241,3 +70,180 @@
 <br>
 
 ---
+
+## Mirror
+
+**Full name:** Repository Mirror
+
+**German<br>translation:** Spiegelserver
+
+**Category:** Arch Linux / Package Management
+
+---
+
+### English definition
+
+*A mirror is a server that hosts a synchronized copy of a software repository. In Arch Linux, mirrors provide software packages and repository databases for downloading through the package manager pacman. Using geographically close, reliable, and up-to-date mirrors can improve download speeds and the reliability of system updates.*
+
+### German definition
+
+*Ein Spiegelserver ist ein Server, der eine synchronisierte Kopie eines Software-Repositories bereitstellt. Unter Arch Linux stellen Spiegelserver Softwarepakete und Repository-Datenbanken zum Download über den Paketmanager pacman zur Verfügung. Die Verwendung geografisch naher, zuverlässiger und aktueller Spiegelserver kann die Downloadgeschwindigkeit und die Zuverlässigkeit von Systemaktualisierungen verbessern.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Mirrors</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Mirrors)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## mkinitcpio
+
+**Full name:** mkinitcpio
+
+**German<br>translation:** Werkzeug zur Erstellung des initialen RAM-Dateisystems
+
+**Category:** Arch Linux / Boot Process
+
+---
+
+### English definition
+
+*mkinitcpio is a command-line utility used in Arch Linux to generate initramfs images. It uses configuration files and hooks to determine which kernel modules, programs, and other components are included in the initial RAM file system. Regenerating the initramfs after relevant configuration changes ensures that the required components are available during the early stages of the boot process.*
+
+### German definition
+
+*mkinitcpio ist ein unter Arch Linux verwendetes Kommandozeilenwerkzeug zur Erstellung von initramfs-Abbildern. Es verwendet Konfigurationsdateien und Hooks, um festzulegen, welche Kernelmodule, Programme und weiteren Komponenten in das initiale RAM-Dateisystem aufgenommen werden. Die Neuerstellung des initramfs nach relevanten Konfigurationsänderungen stellt sicher, dass die erforderlichen Komponenten während der frühen Phase des Systemstarts verfügbar sind.*
+
+---
+
+### Source
+
+<sub>Arch Linux Manual – mkinitcpio(8)</sub>
+
+<sub>[ HERE ](https://man.archlinux.org/man/mkinitcpio.8.en)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## Mount Options
+
+**Full name:** N/A
+
+**German<br>translation:** Einhängeoptionen
+
+**Category:** File Systems & System Administration
+
+---
+
+### English definition
+
+*Mount options are configuration parameters that determine how a file system behaves when mounted. They can control access modes, performance-related settings and file system-specific features such as compression.*
+
+### German definition
+
+*Einhängeoptionen sind Konfigurationsparameter, die das Verhalten eines eingebundenen Dateisystems bestimmen. Sie können Zugriffsmodi, leistungsbezogene Einstellungen und dateisystemspezifische Funktionen wie die Komprimierung steuern.*
+
+---
+
+### Source
+
+<sub>Linux Manual – mount(8): Mount options</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man8/mount.8.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mounting & fstab](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/mounting-and-fstab.md)
+
+<br>
+
+---
+
+## Mount Point
+
+**Full name:** N/A
+
+**German<br>translation:** Einhängepunkt
+
+**Category:** File Systems & System Administration
+
+---
+
+### English definition
+
+*A mount point is a location within the directory hierarchy of an operating system at which a file system is mounted. It provides access to the contents of the mounted file system through a specific path.*
+
+### German definition
+
+*Ein Einhängepunkt ist eine Stelle innerhalb der Verzeichnisstruktur eines Betriebssystems, an der ein Dateisystem eingebunden wird. Er ermöglicht den Zugriff auf die Inhalte des eingebundenen Dateisystems über einen bestimmten Pfad.*
+
+---
+
+### Source
+
+<sub>Linux Manual – mount(8): Mount a file system</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man8/mount.8.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mounting & fstab](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/mounting-and-fstab.md)
+
+<br>
+
+---
+
+## Mounting
+
+**Full name:** N/A
+
+**German<br>translation:** Einbinden eines Dateisystems
+
+**Category:** File Systems & System Administration
+
+---
+
+### English definition
+
+*Mounting is the process of integrating a file system into the existing directory hierarchy of an operating system, making its contents accessible through a designated mount point.*
+
+### German definition
+
+*Mounting bezeichnet den Vorgang, bei dem ein Dateisystem in die bestehende Verzeichnisstruktur eines Betriebssystems eingebunden wird, sodass seine Inhalte über einen festgelegten Einhängepunkt zugänglich werden.*
+
+---
+
+### Source
+
+<sub>Linux Manual – mount(8): Mount a file system</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man8/mount.8.html)</sub>
+
+---
+
+### Related Learning Entries
+
+[Mounting & fstab](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/mounting-and-fstab.md)
+
+<br>
+
+---
+
