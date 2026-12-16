@@ -1,6 +1,40 @@
 
 # A
 
+## Abstraction
+
+**Full name:** Abstraction
+
+**German<br>translation:** Abstraktion
+
+**Category:** Computer Science
+
+---
+
+### English definition
+
+*Abstraction is a fundamental concept in computer science that reduces complexity by focusing on essential characteristics while hiding unnecessary implementation details. It enables complex systems to be understood, developed and used at different levels of detail.*
+
+### German definition
+
+*Abstraktion ist ein grundlegendes Konzept der Informatik, das Komplexität reduziert, indem es sich auf wesentliche Eigenschaften konzentriert und nicht benötigte Implementierungsdetails verbirgt. Dadurch können komplexe Systeme auf unterschiedlichen Detailebenen verstanden, entwickelt und verwendet werden.*
+
+---
+
+### Source
+
+<sub>Wikipedia – Abstraction (computer science)</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/Abstraction_(computer_science))</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Algorithm
 
 **Full name:** Algorithm
