@@ -106,7 +106,39 @@
 <br>
 
 ---
+## Boolean Logic
 
+**Full name:** Boolean Logic
+
+**German<br>translation:** Boolesche Logik
+
+**Category:** Computer Science
+
+---
+
+### English definition
+
+*Boolean logic is a mathematical system based on two truth values: true and false. It uses logical operators such as AND, OR and NOT to evaluate and combine logical expressions. Boolean logic forms a fundamental basis of digital circuits, computer programming and computational decision-making.*
+
+### German definition
+
+*Die Boolesche Logik ist ein mathematisches System, das auf zwei Wahrheitswerten basiert: wahr und falsch. Sie verwendet logische Operatoren wie AND, OR und NOT, um logische Ausdrücke auszuwerten und miteinander zu verknüpfen. Die Boolesche Logik bildet eine wesentliche Grundlage digitaler Schaltungen, der Computerprogrammierung und computergestützter Entscheidungsprozesse.*
+
+---
+
+### Source
+
+<sub>Wikipedia – Boolean algebra</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/Boolean_algebra)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 ## Boot Splash
 
 **Full name:** Boot Splash Screen
