@@ -73,7 +73,39 @@
 <br>
 
 ---
+## Data Structure
 
+**Full name:** Data Structure
+
+**German<br>translation:** Datenstruktur
+
+**Category:** Computer Science
+
+---
+
+### English definition
+
+*A data structure is a method of organizing and storing data to enable efficient access, modification and processing. Common data structures include arrays, linked lists, stacks, queues, trees and graphs.*
+
+### German definition
+
+*Eine Datenstruktur ist eine Methode zur Organisation und Speicherung von Daten, die einen effizienten Zugriff, eine effiziente Veränderung und Verarbeitung ermöglicht. Zu den verbreiteten Datenstrukturen gehören Arrays, verkettete Listen, Stapel, Warteschlangen, Bäume und Graphen.*
+
+---
+
+### Source
+
+<sub>NIST – Dictionary of Algorithms and Data Structures: Data Structure</sub>
+
+<sub>[ HERE ](https://xlinux.nist.gov/dads/HTML/datastructur.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 ## Dependency
 
 **Full name:** Dependency
