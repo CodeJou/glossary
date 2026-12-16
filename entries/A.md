@@ -1,6 +1,39 @@
 
 # A
 
+## Algorithm
+
+**Full name:** Algorithm
+
+**German<br>translation:** Algorithmus
+
+**Category:** Computer Science
+
+---
+
+### English definition
+
+*An algorithm is a finite sequence of well-defined instructions designed to solve a specific problem or perform a particular task. Algorithms are independent of programming languages and can be implemented in different ways.*
+
+### German definition
+
+*Ein Algorithmus ist eine endliche Folge eindeutig definierter Anweisungen zur Lösung eines bestimmten Problems oder zur Ausführung einer bestimmten Aufgabe. Algorithmen sind unabhängig von Programmiersprachen und können auf unterschiedliche Weise implementiert werden.*
+
+---
+
+### Source
+
+<sub>NIST – Dictionary of Algorithms and Data Structures: Algorithm</sub>
+
+<sub>[ HERE ](https://xlinux.nist.gov/dads/HTML/algorithm.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 ## arch-chroot
 
 **Full name:** N/A
