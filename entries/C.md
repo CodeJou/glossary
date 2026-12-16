@@ -106,7 +106,39 @@
 <br>
 
 ---
+## Computational Complexity
 
+**Full name:** Computational Complexity
+
+**German<br>translation:** Berechnungskomplexität
+
+**Category:** Computer Science
+
+---
+
+### English definition
+
+*Computational complexity describes the computational resources required to solve a problem or execute an algorithm in relation to the size of its input. These resources primarily include execution time and memory space. Computational complexity is used to analyze and compare the efficiency and scalability of algorithms.*
+
+### German definition
+
+*Die Berechnungskomplexität beschreibt die benötigten Rechenressourcen zur Lösung eines Problems oder zur Ausführung eines Algorithmus in Abhängigkeit von der Größe seiner Eingabedaten. Zu diesen Ressourcen gehören insbesondere die Ausführungszeit und der Speicherplatz. Die Berechnungskomplexität dient der Analyse und dem Vergleich der Effizienz und Skalierbarkeit von Algorithmen.*
+
+---
+
+### Source
+
+<sub>Wikipedia – Computational complexity</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/Computational_complexity)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 ## Compositor
 
 **Full name:** N/A
