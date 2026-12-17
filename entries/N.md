@@ -36,7 +36,41 @@
 <br>
 
 ---
+## NAS
 
+**Full name:** Network Attached Storage
+
+**German<br>translation:** Netzwerkspeicher
+
+**Category:** Hardware & Networking
+
+---
+
+### English definition
+
+*Network Attached Storage (NAS) is a dedicated file storage system connected to a network that allows multiple devices and users to access,
+store and share data centrally. A NAS typically contains one or more storage drives and provides file access through network protocols.*
+
+### German definition
+
+*Network Attached Storage (NAS) ist ein netzwerkgebundenes Dateispeichersystem, das mehreren Geräten und Benutzern ermöglicht, zentral auf Daten zuzugreifen, diese zu
+speichern und gemeinsam zu nutzen. Ein NAS enthält typischerweise einen oder mehrere Datenträger und ermöglicht den Dateizugriff über Netzwerkprotokolle.*
+
+---
+
+### Source
+
+<sub>IBM – What is network-attached storage (NAS)?</sub>
+
+<sub>[ HERE ](https://www.ibm.com/think/topics/network-attached-storage)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 ## Network
 
 **Full name:** N/A
