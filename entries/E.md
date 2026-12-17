@@ -35,6 +35,40 @@
 
 ---
 
+## ECC
+
+**Full name:** Error-Correcting Code
+
+**German<br>translation:** Fehlerkorrekturcode
+
+**Category:** Hardware & Memory
+
+---
+
+### English definition
+
+*Error-Correcting Code (ECC) is a technique that uses additional information to detect and correct certain errors in digital data. In computer memory, ECC helps prevent data corruption caused by bit errors and improves system reliability. ECC memory is commonly used in servers and workstations.*
+
+### German definition
+
+*Error-Correcting Code (ECC) ist ein Verfahren, das zusätzliche Informationen verwendet, um bestimmte Fehler in digitalen Daten zu erkennen und zu korrigieren. Im Arbeitsspeicher hilft ECC, Datenverfälschungen durch Bitfehler zu verhindern und die Systemzuverlässigkeit zu erhöhen. ECC-Arbeitsspeicher wird häufig in Servern und Workstations eingesetzt.*
+
+---
+
+### Source
+
+<sub>Wikipedia – ECC memory</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/ECC_memory)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Edge
 
 **Full name:** N/A
