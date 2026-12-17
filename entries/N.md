@@ -143,6 +143,40 @@ speichern und gemeinsam zu nutzen. Ein NAS enthält typischerweise einen oder me
 
 ---
 
+## NIC
+
+**Full name:** Network Interface Card
+
+**German<br>translation:** Netzwerkkarte
+
+**Category:** Hardware & Networking
+
+---
+
+### English definition
+
+*A Network Interface Card (NIC) is a hardware component that enables a computer to connect to a network and exchange data with other devices. A NIC can support wired or wireless communication and may be integrated into the motherboard or installed as a separate expansion card.*
+
+### German definition
+
+*Eine Network Interface Card (NIC) ist eine Hardwarekomponente, die einem Computer ermöglicht, sich mit einem Netzwerk zu verbinden und Daten mit anderen Geräten auszutauschen. Eine NIC kann kabelgebundene oder drahtlose Kommunikation unterstützen und entweder in das Mainboard integriert oder als separate Erweiterungskarte installiert sein.*
+
+---
+
+### Source
+
+<sub>Wikipedia – Network interface controller</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/Network_interface_controller)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## NIC Firmware
 
 **Full name:** Network Interface Controller Firmware
