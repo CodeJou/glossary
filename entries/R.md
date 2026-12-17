@@ -1,6 +1,39 @@
 
 # R
 
+## RAID
+
+**Full name:** Redundant Array of Independent Disks
+
+**German<br>translation:** Redundanter Verbund unabhängiger Datenträger
+
+**Category:** Hardware & Storage
+
+---
+
+### English definition
+
+*RAID is a storage technology that combines multiple physical storage drives into a logical storage unit. Depending on the RAID level, it can improve data availability, fault tolerance or performance. RAID does not replace independent data backups.*
+
+### German definition
+
+*RAID ist eine Speichertechnologie, die mehrere physische Datenträger zu einer logischen Speichereinheit zusammenfasst. Abhängig vom RAID-Level kann sie die Datenverfügbarkeit, Ausfallsicherheit oder Leistung verbessern. RAID ersetzt keine unabhängigen Datensicherungen.*
+
+---
+
+### Source
+
+<sub>Wikipedia – RAID</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/RAID)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 ## RAM
 
 **Full name:** Random Access Memory
