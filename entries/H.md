@@ -34,6 +34,40 @@
 
 ---
 
+## HBA
+
+**Full name:** Host Bus Adapter
+
+**German<br>translation:** Host-Bus-Adapter
+
+**Category:** Hardware & Storage
+
+---
+
+### English definition
+
+*A Host Bus Adapter (HBA) is a hardware component that connects a computer system to external or internal devices through a communication interface. In storage systems, an HBA enables communication between the host computer and storage drives using interfaces such as SAS or Fibre Channel. HBAs are commonly used in servers and storage systems.*
+
+### German definition
+
+*Ein Host Bus Adapter (HBA) ist eine Hardwarekomponente, die ein Computersystem über eine Kommunikationsschnittstelle mit internen oder externen Geräten verbindet. In Speichersystemen ermöglicht ein HBA die Kommunikation zwischen dem Hostcomputer und Datenträgern über Schnittstellen wie SAS oder Fibre Channel. HBAs werden häufig in Servern und Speichersystemen eingesetzt.*
+
+---
+
+### Source
+
+<sub>Wikipedia – Host adapter</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/Host_adapter)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Hibernation
 
 **Full name:** N/A
