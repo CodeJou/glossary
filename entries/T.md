@@ -1,6 +1,40 @@
 
 # T
 
+## Telnet
+
+**Full name:** Telnet Protocol
+
+**German<br>translation:** Netzwerkprotokoll für Fernzugriff
+
+**Category:** Networking & Internet History
+
+---
+
+### English definition
+
+*Telnet is an early network protocol that enables text-based communication and remote access to computer systems over a network. It originated in the early days of ARPANET and was standardized in RFC 854 in 1983. Since standard Telnet connections do not encrypt transmitted data, Telnet has largely been replaced by Secure Shell (SSH) for remote administration.*
+
+### German definition
+
+*Telnet ist ein frühes Netzwerkprotokoll, das die textbasierte Kommunikation und den Fernzugriff auf Computersysteme über ein Netzwerk ermöglicht. Es entstand in der Anfangszeit des ARPANET und wurde 1983 in RFC 854 standardisiert. Da gewöhnliche Telnet-Verbindungen die übertragenen Daten nicht verschlüsseln, wurde Telnet bei der Fernadministration weitgehend durch Secure Shell (SSH) ersetzt.*
+
+---
+
+### Source
+
+<sub>RFC 854 – Telnet Protocol Specification (1983)</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc854)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Terminal
 
 **Full name:** N/A
