@@ -36,6 +36,7 @@
 <br>
 
 ---
+
 ## NAS
 
 **Full name:** Network Attached Storage
@@ -71,6 +72,41 @@ speichern und gemeinsam zu nutzen. Ein NAS enthält typischerweise einen oder me
 <br>
 
 ---
+
+## NCP
+
+**Full name:** Network Control Program
+
+**German<br>translation:** Netzwerksteuerungsprogramm
+
+**Category:** Networking & Internet History
+
+---
+
+### English definition
+
+*The Network Control Program (NCP) was an early communication system used in ARPANET to establish and manage connections between host computers. It enabled network applications to exchange data but was not designed to interconnect independent networks. NCP was replaced by TCP/IP on January 1, 1983.*
+
+### German definition
+
+*Das Network Control Program (NCP) war ein frühes Kommunikationssystem des ARPANET, das Verbindungen zwischen Hostcomputern herstellte und verwaltete. Es ermöglichte Netzwerkanwendungen den Datenaustausch, war jedoch nicht für die Verbindung unabhängiger Netzwerke ausgelegt. NCP wurde am 1. Januar 1983 durch TCP/IP ersetzt.*
+
+---
+
+### Source
+
+<sub>Internet Society – A Brief History of the Internet</sub>
+
+<sub>[ HERE ](https://www.internetsociety.org/internet/history-internet/brief-history-internet/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Network
 
 **Full name:** N/A
