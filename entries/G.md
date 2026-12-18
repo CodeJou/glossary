@@ -1,6 +1,40 @@
 
 # G
 
+## Gopher
+
+**Full name:** Internet Gopher Protocol
+
+**German<br>translation:** Gopher-Protokoll
+
+**Category:** Networking & Internet History
+
+---
+
+### English definition
+
+*Gopher is a network protocol developed in 1991 at the University of Minnesota for searching and retrieving information over the Internet. It uses a client-server architecture and presents distributed documents and services through hierarchical menus. Gopher typically uses TCP port 70 and was widely used before the World Wide Web became dominant.*
+
+### German definition
+
+*Gopher ist ein 1991 an der University of Minnesota entwickeltes Netzwerkprotokoll zur Suche und zum Abruf von Informationen über das Internet. Es verwendet eine Client-Server-Architektur und stellt verteilte Dokumente und Dienste über hierarchische Menüs bereit. Gopher verwendet typischerweise den TCP-Port 70 und war weit verbreitet, bevor sich das World Wide Web durchsetzte.*
+
+---
+
+### Source
+
+<sub>RFC 1436 – The Internet Gopher Protocol (1993)</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc1436)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## GPT
 
 **Full name:** GUID Partition Table
