@@ -68,6 +68,7 @@
 <br>
 
 ---
+
 ## arch-chroot
 
 **Full name:** N/A
@@ -99,6 +100,40 @@
 ### Related Learning Entries
 
 [Chroot Environment](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/chroot-environment.md)
+
+<br>
+
+---
+
+## ARPANET
+
+**Full name:** Advanced Research Projects Agency Network
+
+**German<br>translation:** Netzwerk der Agentur für fortgeschrittene Forschungsprojekte
+
+**Category:** Networking & Internet History
+
+---
+
+### English definition
+
+*ARPANET was a pioneering packet-switched computer network established in 1969 and funded by the United States Advanced Research Projects Agency (ARPA). It enabled computers at different research institutions to communicate and share resources. ARPANET played a fundamental role in the development of the modern Internet and was decommissioned in 1990.*
+
+### German definition
+
+*ARPANET war ein wegweisendes paketvermittelndes Computernetzwerk, das 1969 eingerichtet und von der US-amerikanischen Advanced Research Projects Agency (ARPA) finanziert wurde. Es ermöglichte Computern verschiedener Forschungseinrichtungen, miteinander zu kommunizieren und Ressourcen gemeinsam zu nutzen. ARPANET spielte eine grundlegende Rolle bei der Entwicklung des modernen Internets und wurde 1990 außer Betrieb genommen.*
+
+---
+
+### Source
+
+<sub>Internet Society – A Brief History of the Internet</sub>
+
+<sub>[ HERE ](https://www.internetsociety.org/internet/history-internet/brief-history-internet/)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
