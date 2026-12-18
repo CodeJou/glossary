@@ -105,6 +105,40 @@
 
 ---
 
+## Usenet
+
+**Full name:** Users' Network
+
+**German<br>translation:** Benutzernetzwerk
+
+**Category:** Networking & Internet History
+
+---
+
+### English definition
+
+*Usenet is a decentralized communication system developed in 1979 that enables users to exchange messages and participate in discussions organized into thematic groups called newsgroups. Originally based on UUCP, Usenet later adopted the Network News Transfer Protocol (NNTP). It predates the World Wide Web and is considered an early form of online community communication.*
+
+### German definition
+
+*Usenet ist ein 1979 entwickeltes dezentrales Kommunikationssystem, das Benutzern ermöglicht, Nachrichten auszutauschen und an Diskussionen in thematisch organisierten Gruppen, sogenannten Newsgroups, teilzunehmen. Ursprünglich basierte Usenet auf UUCP und verwendete später das Network News Transfer Protocol (NNTP). Es entstand vor dem World Wide Web und gilt als eine frühe Form der Kommunikation in Online-Gemeinschaften.*
+
+---
+
+### Source
+
+<sub>Wikipedia – Usenet</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/Usenet)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## UTF-8
 
 **Full name:** Unicode Transformation Format – 8-bit
