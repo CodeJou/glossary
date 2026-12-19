@@ -73,6 +73,40 @@
 
 ---
 
+## Bash
+
+**Full name:** Bourne Again Shell
+
+**German<br>translation:** Bourne-Again-Shell
+
+**Category:** Shell & Scripting Languages
+
+---
+
+### English definition
+
+*Bash is a command-line shell and scripting language developed as part of the GNU Project. It interprets and executes commands, supports variables, functions, loops and conditional statements, and enables the automation of system tasks through shell scripts. Bash is widely used on Linux and other Unix-like operating systems.*
+
+### German definition
+
+*Bash ist eine Kommandozeilen-Shell und Skriptsprache, die im Rahmen des GNU-Projekts entwickelt wurde. Sie interpretiert und führt Befehle aus, unterstützt Variablen, Funktionen, Schleifen und bedingte Anweisungen und ermöglicht die Automatisierung von Systemaufgaben durch Shell-Skripte. Bash wird häufig unter Linux und anderen Unix-ähnlichen Betriebssystemen verwendet.*
+
+---
+
+### Source
+
+<sub>GNU – Bash Reference Manual</sub>
+
+<sub>[ HERE ](https://www.gnu.org/software/bash/manual/bash.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## BIOS
 
 **Full name:** Basic Input/Output System
@@ -139,6 +173,7 @@
 <br>
 
 ---
+
 ## Boot Splash
 
 **Full name:** Boot Splash Screen
