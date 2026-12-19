@@ -139,6 +139,7 @@
 <br>
 
 ---
+
 ## Compositor
 
 **Full name:** N/A
@@ -310,6 +311,40 @@
 ### Related Learning Entries
 
 [Package Management](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/package-management.md)
+
+<br>
+
+---
+
+## CSS
+
+**Full name:** Cascading Style Sheets
+
+**German<br>translation:** Kaskadierende Stilvorlagen
+
+**Category:** Stylesheet Languages
+
+---
+
+### English definition
+
+*CSS is a stylesheet language used to define the visual presentation of structured documents and user interfaces. It controls properties such as colors, fonts, spacing and layout. The cascade determines which style rules are applied when multiple rules affect the same element. CSS separates visual presentation from document structure.*
+
+### German definition
+
+*CSS ist eine Stylesheet-Sprache zur Definition der visuellen Darstellung strukturierter Dokumente und Benutzeroberflächen. Sie steuert Eigenschaften wie Farben, Schriftarten, Abstände und Layouts. Die Kaskade bestimmt, welche Stilregeln angewendet werden, wenn mehrere Regeln dasselbe Element betreffen. CSS trennt die visuelle Darstellung von der Dokumentstruktur.*
+
+---
+
+### Source
+
+<sub>W3C – Cascading Style Sheets</sub>
+
+<sub>[ HERE ](https://www.w3.org/Style/CSS/)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
