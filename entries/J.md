@@ -1,5 +1,38 @@
-
 # J
+
+## JSON
+
+**Full name:** JavaScript Object Notation
+
+**German<br>translation:** JavaScript-Objektnotation
+
+**Category:** Data Formats
+
+---
+
+### English definition
+
+*JSON is a lightweight, text-based data format used for storing and exchanging structured data. It represents data through objects, arrays, strings, numbers, Boolean values and null. Although derived from JavaScript, JSON is language-independent and widely used in web applications, APIs and configuration files.*
+
+### German definition
+
+*JSON ist ein leichtgewichtiges, textbasiertes Datenformat zur Speicherung und zum Austausch strukturierter Daten. Es stellt Daten durch Objekte, Arrays, Zeichenketten, Zahlen, boolesche Werte und null dar. Obwohl JSON aus JavaScript hervorgegangen ist, ist es unabhängig von Programmiersprachen und wird häufig in Webanwendungen, APIs und Konfigurationsdateien verwendet.*
+
+---
+
+### Source
+
+<sub>RFC 8259 – The JavaScript Object Notation (JSON) Data Interchange Format</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc8259)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 
 ## JSONC
 
