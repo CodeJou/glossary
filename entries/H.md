@@ -139,3 +139,37 @@
 <br>
 
 ---
+
+## HTML
+
+**Full name:** HyperText Markup Language
+
+**German<br>translation:** Hypertext-Auszeichnungssprache
+
+**Category:** Markup Languages
+
+---
+
+### English definition
+
+*HTML is a standardized markup language used to define the structure and content of web documents. It uses elements and tags to represent headings, paragraphs, links, images and other content. HTML provides the structural foundation of web pages, while CSS controls their visual presentation and JavaScript enables dynamic behavior.*
+
+### German definition
+
+*HTML ist eine standardisierte Auszeichnungssprache zur Definition der Struktur und des Inhalts von Webdokumenten. Sie verwendet Elemente und Tags zur Darstellung von Überschriften, Absätzen, Verweisen, Bildern und weiteren Inhalten. HTML bildet die strukturelle Grundlage von Webseiten, während CSS deren visuelle Darstellung steuert und JavaScript dynamisches Verhalten ermöglicht.*
+
+---
+
+### Source
+
+<sub>WHATWG – HTML Living Standard</sub>
+
+<sub>[ HERE ](https://html.spec.whatwg.org/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
