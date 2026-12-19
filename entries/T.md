@@ -104,3 +104,37 @@
 <br>
 
 ---
+
+## TOML
+
+**Full name:** Tom's Obvious, Minimal Language
+
+**German<br>translation:** Toms offensichtliche, minimalistische Sprache
+
+**Category:** Data Formats
+
+---
+
+### English definition
+
+*TOML is a human-readable data format designed primarily for configuration files. It organizes structured data using key-value pairs, tables and arrays. TOML supports comments and aims to provide a clear and unambiguous syntax that is easy for both humans and software to process.*
+
+### German definition
+
+*TOML ist ein menschenlesbares Datenformat, das hauptsächlich für Konfigurationsdateien entwickelt wurde. Es organisiert strukturierte Daten mithilfe von Schlüssel-Wert-Paaren, Tabellen und Arrays. TOML unterstützt Kommentare und verfolgt das Ziel einer klaren und eindeutigen Syntax, die sowohl von Menschen als auch von Software einfach verarbeitet werden kann.*
+
+---
+
+### Source
+
+<sub>TOML – Official Language Specification</sub>
+
+<sub>[ HERE ](https://toml.io/en/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
