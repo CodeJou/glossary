@@ -105,6 +105,40 @@
 
 ---
 
+## Fork
+
+**Full name:** Fork
+
+**German<br>translation:** Abspaltung / Repository-Kopie
+
+**Category:** Version Control / GitHub
+
+---
+
+### English definition
+
+*A fork is a copy of an existing repository that allows independent development without directly modifying the original project. On GitHub, a fork maintains a relationship with its original repository, known as the upstream repository. Forks enable experimentation, independent development and contributions to open-source projects through pull requests.*
+
+### German definition
+
+*Ein Fork ist eine Kopie eines bestehenden Repositorys, die eine unabhängige Weiterentwicklung ermöglicht, ohne das ursprüngliche Projekt direkt zu verändern. Auf GitHub bleibt ein Fork mit seinem ursprünglichen Repository verbunden, das als Upstream-Repository bezeichnet wird. Forks ermöglichen Experimente, unabhängige Entwicklungen und Beiträge zu Open-Source-Projekten mithilfe von Pull Requests.*
+
+---
+
+### Source
+
+<sub>GitHub Docs – About Forks</sub>
+
+<sub>[ HERE ](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## fstab
 
 **Full name:** File System Table
