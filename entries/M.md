@@ -35,6 +35,40 @@
 
 ---
 
+## Merge
+
+**Full name:** Merge
+
+**German<br>translation:** Zusammenführung
+
+**Category:** Version Control
+
+---
+
+### English definition
+
+*A merge is an operation in a version control system that integrates changes from different development branches. In Git, merging combines development histories and may create a merge commit. If incompatible changes occur, merge conflicts must be resolved before the merge can be completed.*
+
+### German definition
+
+*Ein Merge ist eine Operation innerhalb eines Versionskontrollsystems, die Änderungen aus unterschiedlichen Entwicklungszweigen integriert. In Git werden dabei Entwicklungsverläufe zusammengeführt, wobei ein Merge-Commit entstehen kann. Treten unvereinbare Änderungen auf, müssen Zusammenführungskonflikte gelöst werden, bevor der Merge abgeschlossen werden kann.*
+
+---
+
+### Source
+
+<sub>Git – git-merge Documentation</sub>
+
+<sub>[ HERE ](https://git-scm.com/docs/git-merge)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Mermaid
 
 **Full name:** N/A
