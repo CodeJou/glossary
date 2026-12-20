@@ -208,6 +208,40 @@
 
 ---
 
+## Branch
+
+**Full name:** Branch
+
+**German<br>translation:** Entwicklungszweig
+
+**Category:** Version Control
+
+---
+
+### English definition
+
+*A branch is an independent line of development within a version control system. In Git, a branch is a movable reference to a commit. Branches allow developers to implement features, fix errors and experiment with changes without directly modifying the main development branch.*
+
+### German definition
+
+*Ein Branch ist ein unabhängiger Entwicklungszweig innerhalb eines Versionskontrollsystems. In Git ist ein Branch ein beweglicher Verweis auf einen Commit. Branches ermöglichen es Entwicklern, Funktionen zu implementieren, Fehler zu beheben und Änderungen auszuprobieren, ohne den Hauptentwicklungszweig direkt zu verändern.*
+
+---
+
+### Source
+
+<sub>Git – Pro Git: Branches in a Nutshell</sub>
+
+<sub>[ HERE ](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Btrfs
 
 **Full name:** B-tree File System
