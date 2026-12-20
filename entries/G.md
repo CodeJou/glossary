@@ -1,5 +1,38 @@
-
 # G
+
+## GitHub Actions
+
+**Full name:** GitHub Actions
+
+**German<br>translation:** GitHub-Automatisierungsplattform
+
+**Category:** Automation & DevOps
+
+---
+
+### English definition
+
+*GitHub Actions is an automation platform integrated into GitHub that enables the automatic execution of workflows in response to repository events. Workflows are defined using YAML configuration files and can perform tasks such as building, testing and deploying software, generating documentation and updating repository content.*
+
+### German definition
+
+*GitHub Actions ist eine in GitHub integrierte Automatisierungsplattform, die die automatische Ausführung von Arbeitsabläufen als Reaktion auf Repository-Ereignisse ermöglicht. Arbeitsabläufe werden mithilfe von YAML-Konfigurationsdateien definiert und können Aufgaben wie das Erstellen, Testen und Bereitstellen von Software, die Generierung von Dokumentationen und die Aktualisierung von Repository-Inhalten übernehmen.*
+
+---
+
+### Source
+
+<sub>GitHub Docs – Understanding GitHub Actions</sub>
+
+<sub>[ HERE ](https://docs.github.com/en/actions/about-github-actions/understanding-github-actions)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 
 ## Gopher
 
