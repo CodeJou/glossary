@@ -314,3 +314,37 @@
 <br>
 
 ---
+
+## Pull Request
+
+**Full name:** Pull Request (PR)
+
+**German<br>translation:** Änderungsübernahmeanfrage
+
+**Category:** Version Control / GitHub
+
+---
+
+### English definition
+
+*A pull request is a mechanism for proposing changes to a repository. On GitHub, it allows contributors to submit changes from one branch for review, discussion and potential integration into another branch. Pull requests support collaborative software development, code reviews and automated checks before changes are merged.*
+
+### German definition
+
+*Ein Pull Request ist ein Mechanismus, um Änderungen an einem Repository vorzuschlagen. Auf GitHub ermöglicht er Mitwirkenden, Änderungen aus einem Entwicklungszweig zur Überprüfung, Diskussion und möglichen Integration in einen anderen Entwicklungszweig einzureichen. Pull Requests unterstützen die gemeinschaftliche Softwareentwicklung, Codeüberprüfungen und automatisierte Prüfungen vor der Zusammenführung von Änderungen.*
+
+---
+
+### Source
+
+<sub>GitHub Docs – About Pull Requests</sub>
+
+<sub>[ HERE ](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
