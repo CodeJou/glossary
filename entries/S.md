@@ -35,6 +35,40 @@
 
 ---
 
+## Separation of Concerns
+
+**Full name:** Separation of Concerns (SoC)
+
+**German<br>translation:** Trennung von Verantwortlichkeiten
+
+**Category:** Software Design Principles
+
+---
+
+### English definition
+
+*Separation of Concerns is a software design principle that divides a system into distinct parts, each addressing a specific concern or area of responsibility. By separating aspects such as data management, application logic and visual presentation, this principle reduces unnecessary dependencies and improves modularity, maintainability, testability and comprehensibility.*
+
+### German definition
+
+*Separation of Concerns ist ein Softwareentwurfsprinzip, das ein System in voneinander abgegrenzte Bereiche unterteilt, die jeweils einen bestimmten Aufgaben- oder Verantwortungsbereich behandeln. Durch die Trennung von Aspekten wie Datenverwaltung, Anwendungslogik und visueller Darstellung reduziert dieses Prinzip unnötige Abhängigkeiten und verbessert die Modularität, Wartbarkeit, Testbarkeit und Verständlichkeit.*
+
+---
+
+### Source
+
+<sub>Microsoft – Architectural Principles: Separation of Concerns</sub>
+
+<sub>[ HERE ](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Service
 
 **Full name:** N/A
@@ -102,6 +136,40 @@
 ### Related Learning Entries
 
 [Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
+
+<br>
+
+---
+
+## Single Responsibility Principle
+
+**Full name:** Single Responsibility Principle (SRP)
+
+**German<br>translation:** Prinzip der einzelnen Verantwortlichkeit
+
+**Category:** Software Design Principles
+
+---
+
+### English definition
+
+*The Single Responsibility Principle is a software design principle stating that a software module should have only one reason to change. Its responsibilities should be aligned with the needs of a single actor or stakeholder group. As the first of the five SOLID principles, SRP promotes maintainability, modularity and testability by reducing dependencies between unrelated responsibilities.*
+
+### German definition
+
+*Das Single Responsibility Principle ist ein Softwareentwurfsprinzip, nach dem ein Softwaremodul nur einen Grund für eine Änderung haben sollte. Seine Verantwortlichkeiten sollten an den Anforderungen eines einzelnen Akteurs oder einer Interessengruppe ausgerichtet sein. Als erstes der fünf SOLID-Prinzipien fördert SRP die Wartbarkeit, Modularität und Testbarkeit, indem Abhängigkeiten zwischen voneinander unabhängigen Verantwortlichkeiten reduziert werden.*
+
+---
+
+### Source
+
+<sub>Robert C. Martin – The Single Responsibility Principle</sub>
+
+<sub>[ HERE ](https://blog.cleancoder.com/uncle-bob/2014/05/08/SingleReponsibilityPrinciple.html)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
