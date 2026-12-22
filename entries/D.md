@@ -73,6 +73,7 @@
 <br>
 
 ---
+
 ## Data Structure
 
 **Full name:** Data Structure
@@ -106,6 +107,7 @@
 <br>
 
 ---
+
 ## Dependency
 
 **Full name:** Dependency
@@ -131,6 +133,40 @@
 <sub>ArchWiki – Pacman</sub>
 
 <sub>[ HERE ](https://wiki.archlinux.org/title/Pacman)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## Dependency Inversion Principle
+
+**Full name:** Dependency Inversion Principle (DIP)
+
+**German<br>translation:** Prinzip der Abhängigkeitsumkehr
+
+**Category:** Software Design Principles
+
+---
+
+### English definition
+
+*The Dependency Inversion Principle is a software design principle stating that high-level modules should not depend directly on low-level modules. Both should depend on abstractions. Abstractions should not depend on implementation details; implementation details should depend on abstractions. As the fifth of the five SOLID principles, DIP reduces coupling and promotes flexibility, maintainability and testability.*
+
+### German definition
+
+*Das Dependency Inversion Principle ist ein Softwareentwurfsprinzip, nach dem übergeordnete Module nicht direkt von untergeordneten Modulen abhängig sein sollten. Beide sollten von Abstraktionen abhängig sein. Abstraktionen sollten nicht von Implementierungsdetails abhängen; Implementierungsdetails sollten von Abstraktionen abhängen. Als fünftes der fünf SOLID-Prinzipien reduziert DIP die Kopplung zwischen Softwarekomponenten und fördert die Flexibilität, Wartbarkeit und Testbarkeit.*
+
+---
+
+### Source
+
+<sub>Microsoft – Architectural Principles: Dependency Inversion</sub>
+
+<sub>[ HERE ](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)</sub>
 
 ---
 
