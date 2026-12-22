@@ -1,5 +1,38 @@
-
 # L
+
+## Liskov Substitution Principle
+
+**Full name:** Liskov Substitution Principle (LSP)
+
+**German<br>translation:** Liskovsches Substitutionsprinzip
+
+**Category:** Software Design Principles
+
+---
+
+### English definition
+
+*The Liskov Substitution Principle is a software design principle stating that objects of a subtype must be substitutable for objects of their supertype without violating the expected behavior of a program. Subtypes must preserve the behavioral contracts established by their supertypes. As the third of the five SOLID principles, LSP promotes reliable inheritance, polymorphism and maintainability.*
+
+### German definition
+
+*Das Liskovsche Substitutionsprinzip ist ein Softwareentwurfsprinzip, nach dem Objekte eines Untertyps Objekte ihres Obertyps ersetzen können müssen, ohne das erwartete Verhalten eines Programms zu verletzen. Untertypen müssen die durch ihre Obertypen festgelegten Verhaltensanforderungen einhalten. Als drittes der fünf SOLID-Prinzipien fördert LSP zuverlässige Vererbung, Polymorphie und Wartbarkeit.*
+
+---
+
+### Source
+
+<sub>Barbara Liskov and Jeannette Wing – A Behavioral Notion of Subtyping (1994)</sub>
+
+<sub>[ HERE ](https://doi.org/10.1145/197320.197383)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 
 ## Live System
 
