@@ -1,4 +1,3 @@
-
 # I
 
 ## initramfs
@@ -32,6 +31,40 @@
 ### Related Learning Entries
 
 [Linux Boot Process](https://github.com/CodeJou/computer-systems-journal/blob/main/02-firmware-and-boot/linux-boot-process.md)
+
+<br>
+
+---
+
+## Interface Segregation Principle
+
+**Full name:** Interface Segregation Principle (ISP)
+
+**German<br>translation:** Prinzip der Schnittstellentrennung
+
+**Category:** Software Design Principles
+
+---
+
+### English definition
+
+*The Interface Segregation Principle is a software design principle stating that clients should not be forced to depend on interfaces they do not use. Instead of providing large, general-purpose interfaces, smaller and more specialized interfaces should be designed according to the requirements of their clients. As the fourth of the five SOLID principles, ISP reduces unnecessary dependencies and promotes flexibility, maintainability and modularity.*
+
+### German definition
+
+*Das Interface Segregation Principle ist ein Softwareentwurfsprinzip, nach dem Softwarekomponenten nicht gezwungen sein sollten, von Schnittstellen abhängig zu sein, deren Funktionen sie nicht benötigen. Anstelle großer, allgemeiner Schnittstellen sollten kleinere und stärker spezialisierte Schnittstellen entsprechend den Anforderungen ihrer Nutzer entworfen werden. Als viertes der fünf SOLID-Prinzipien reduziert ISP unnötige Abhängigkeiten und fördert die Flexibilität, Wartbarkeit und Modularität.*
+
+---
+
+### Source
+
+<sub>Microsoft – Architectural Principles</sub>
+
+<sub>[ HERE ](https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/architectural-principles)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
