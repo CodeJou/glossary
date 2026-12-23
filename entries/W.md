@@ -1,4 +1,3 @@
-
 # W
 
 ## WPA
@@ -26,6 +25,40 @@
 <sub>Wi-Fi Alliance – Wi-Fi Security</sub>
 
 <sub>[ HERE ](https://www.wi-fi.org/discover-wi-fi/security)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## Wrapper
+
+**Full name:** Wrapper
+
+**German<br>translation:** Hüllkomponente
+
+**Category:** Software Development
+
+---
+
+### English definition
+
+*A wrapper is a software component that encapsulates an existing function, class, program or interface to provide an alternative or extended interface. Wrappers can simplify access to underlying functionality, adapt incompatible interfaces or add supplementary behavior without modifying the original implementation.*
+
+### German definition
+
+*Ein Wrapper ist eine Softwarekomponente, die eine bestehende Funktion, Klasse, ein Programm oder eine Schnittstelle umschließt, um eine alternative oder erweiterte Schnittstelle bereitzustellen. Wrapper können den Zugriff auf zugrunde liegende Funktionen vereinfachen, inkompatible Schnittstellen anpassen oder zusätzliches Verhalten ergänzen, ohne die ursprüngliche Implementierung zu verändern.*
+
+---
+
+### Source
+
+<sub>MDN Web Docs – Wrapper</sub>
+
+<sub>[ HERE ](https://developer.mozilla.org/en-US/docs/Glossary/Wrapper)</sub>
 
 ---
 
