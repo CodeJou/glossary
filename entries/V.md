@@ -1,5 +1,38 @@
-
 # V
+
+## VCS
+
+**Full name:** Version Control System (VCS)
+
+**German<br>translation:** Versionskontrollsystem
+
+**Category:** Version Control
+
+---
+
+### English definition
+
+*A Version Control System (VCS) is a software system that records and manages changes to files over time. It enables users to track modifications, compare versions, restore previous states and collaborate on shared projects. Version control systems can be centralized or distributed. Git is an example of a distributed version control system.*
+
+### German definition
+
+*Ein Versionskontrollsystem (VCS) ist ein Softwaresystem, das Änderungen an Dateien im zeitlichen Verlauf erfasst und verwaltet. Es ermöglicht Nutzern, Änderungen nachzuverfolgen, Versionen zu vergleichen, frühere Zustände wiederherzustellen und gemeinsam an Projekten zu arbeiten. Versionskontrollsysteme können zentralisiert oder verteilt aufgebaut sein. Git ist ein Beispiel für ein verteiltes Versionskontrollsystem.*
+
+---
+
+### Source
+
+<sub>Git – Pro Git: About Version Control</sub>
+
+<sub>[ HERE ](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 
 ## Virtualization
 
