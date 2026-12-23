@@ -1,4 +1,3 @@
-
 # X
 
 ## X11
@@ -30,6 +29,40 @@
 <sub>X.Org Foundation – X Window System Documentation</sub>
 
 <sub>[ HERE ](https://www.x.org/wiki/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## XML
+
+**Full name:** Extensible Markup Language (XML)
+
+**German<br>translation:** Erweiterbare Auszeichnungssprache
+
+**Category:** Markup Languages
+
+---
+
+### English definition
+
+*XML is a standardized markup language designed to represent, store and exchange structured data in a format that is both human-readable and machine-readable. It allows users to define custom elements and attributes and organizes information in a hierarchical tree structure. XML is widely used in configuration files, document formats and data exchange between software systems.*
+
+### German definition
+
+*XML ist eine standardisierte Auszeichnungssprache zur Darstellung, Speicherung und zum Austausch strukturierter Daten in einem sowohl menschenlesbaren als auch maschinenlesbaren Format. Sie ermöglicht die Definition eigener Elemente und Attribute und organisiert Informationen in einer hierarchischen Baumstruktur. XML wird häufig in Konfigurationsdateien, Dokumentformaten und beim Datenaustausch zwischen Softwaresystemen verwendet.*
+
+---
+
+### Source
+
+<sub>W3C – Extensible Markup Language (XML) 1.0</sub>
+
+<sub>[ HERE ](https://www.w3.org/TR/xml/)</sub>
 
 ---
 
