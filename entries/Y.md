@@ -1,5 +1,38 @@
-
 # Y
+
+## YAGNI
+
+**Full name:** You Aren't Gonna Need It
+
+**German<br>translation:** Du wirst es nicht brauchen
+
+**Category:** Software Design Principles
+
+---
+
+### English definition
+
+*YAGNI is a software design principle originating from Extreme Programming (XP). It states that functionality should only be implemented when it is actually required, rather than in anticipation of hypothetical future needs. YAGNI helps reduce unnecessary complexity, development effort and maintenance costs by focusing on current requirements.*
+
+### German definition
+
+*YAGNI ist ein Softwareentwurfsprinzip, das aus dem Extreme Programming (XP) stammt. Es besagt, dass Funktionalitäten erst implementiert werden sollten, wenn sie tatsächlich benötigt werden, anstatt hypothetische zukünftige Anforderungen vorwegzunehmen. YAGNI hilft dabei, unnötige Komplexität, Entwicklungsaufwand und Wartungskosten durch die Konzentration auf aktuelle Anforderungen zu reduzieren.*
+
+---
+
+### Source
+
+<sub>Martin Fowler – Yagni</sub>
+
+<sub>[ HERE ](https://martinfowler.com/bliki/Yagni.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 
 ## YAML
 
