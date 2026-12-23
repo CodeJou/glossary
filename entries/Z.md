@@ -1,4 +1,3 @@
-
 # Z
 
 ## Zsh
@@ -30,6 +29,40 @@
 <sub>Zsh – Official Documentation</sub>
 
 <sub>[ HERE ](https://zsh.sourceforge.io/Doc/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## zram
+
+**Full name:** zram (Compressed RAM Block Device)
+
+**German<br>translation:** Komprimiertes Blockgerät im Arbeitsspeicher
+
+**Category:** Linux / Memory Management
+
+---
+
+### English definition
+
+*zram is a Linux kernel feature that creates compressed virtual block devices in random access memory (RAM). Data written to these devices is compressed and stored in memory. zram is commonly used as swap space to improve memory utilization and reduce access to physical storage devices. Compression and decompression require additional CPU resources.*
+
+### German definition
+
+*zram ist eine Funktion des Linux-Kernels, die komprimierte virtuelle Blockgeräte im Arbeitsspeicher (RAM) erstellt. Daten, die auf diese Geräte geschrieben werden, werden komprimiert und im Arbeitsspeicher gespeichert. zram wird häufig als Swap-Speicher eingesetzt, um die Speicherauslastung zu optimieren und Zugriffe auf physische Datenträger zu reduzieren. Die Komprimierung und Dekomprimierung erfordern zusätzliche Prozessorressourcen.*
+
+---
+
+### Source
+
+<sub>Linux Kernel Documentation – zram: Compressed RAM-based block devices</sub>
+
+<sub>[ HERE ](https://docs.kernel.org/admin-guide/blockdev/zram.html)</sub>
 
 ---
 
