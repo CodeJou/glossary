@@ -1,4 +1,3 @@
-
 # F
 
 ## Firewall
@@ -60,6 +59,40 @@
 <sub>IBM – What is firmware?</sub>
 
 <sub>[ HERE ](https://www.ibm.com/think/topics/firmware)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## Flatpak
+
+**Full name:** Flatpak
+
+**German<br>translation:** Distributionsübergreifendes Softwareverteilungssystem
+
+**Category:** Software Distribution & Package Management
+
+---
+
+### English definition
+
+*Flatpak is a software distribution and application management system for Linux. It enables applications to be installed and executed across different Linux distributions by using standardized runtimes and isolated execution environments called sandboxes. Flatpak reduces dependencies on distribution-specific system libraries and provides mechanisms for managing application permissions.*
+
+### German definition
+
+*Flatpak ist ein Softwareverteilungs- und Anwendungsverwaltungssystem für Linux. Es ermöglicht die Installation und Ausführung von Anwendungen auf unterschiedlichen Linux-Distributionen durch die Verwendung standardisierter Laufzeitumgebungen und isolierter Ausführungsumgebungen, sogenannter Sandboxes. Flatpak reduziert Abhängigkeiten von distributionsspezifischen Systembibliotheken und bietet Mechanismen zur Verwaltung von Anwendungsberechtigungen.*
+
+---
+
+### Source
+
+<sub>Flatpak Documentation – Basic Concepts</sub>
+
+<sub>[ HERE ](https://docs.flatpak.org/en/latest/basic-concepts.html)</sub>
 
 ---
 
