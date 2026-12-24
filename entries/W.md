@@ -1,5 +1,39 @@
 # W
 
+## Wine
+
+**Full name:** Wine Is Not an Emulator
+
+**German<br>translation:** Wine ist kein Emulator
+
+**Category:** Application Compatibility
+
+---
+
+### English definition
+
+*Wine is an open-source compatibility layer that enables Windows applications to run on Unix-like operating systems, including Linux. It implements Windows application programming interfaces (APIs) and translates Windows function calls into operations supported by the host system. Unlike full system virtualization, Wine does not require a separate Windows operating system.*
+
+### German definition
+
+*Wine ist eine quelloffene Kompatibilitätsschicht, die es ermöglicht, Windows-Anwendungen auf Unix-ähnlichen Betriebssystemen einschließlich Linux auszuführen. Wine implementiert Windows-Programmierschnittstellen (APIs) und übersetzt Windows-Funktionsaufrufe in Operationen, die vom Hostsystem unterstützt werden. Im Gegensatz zur vollständigen Systemvirtualisierung benötigt Wine kein separates Windows-Betriebssystem.*
+
+---
+
+### Source
+
+<sub>WineHQ – About Wine</sub>
+
+<sub>[ HERE ](https://www.winehq.org/about)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## WPA
 
 **Full name:** Wi-Fi Protected Access
