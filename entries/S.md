@@ -1,5 +1,38 @@
-
 # S
+
+## Sandbox
+
+**Full name:** Sandbox
+
+**German<br>translation:** Isolierte Ausführungsumgebung
+
+**Category:** Security & Application Isolation
+
+---
+
+### English definition
+
+*A sandbox is an isolated execution environment that restricts the access of applications or processes to system resources. It can limit access to files, devices, network connections and other processes according to defined security policies. Sandboxing reduces the potential impact of malicious or malfunctioning software but does not guarantee complete security.*
+
+### German definition
+
+*Eine Sandbox ist eine isolierte Ausführungsumgebung, die den Zugriff von Anwendungen oder Prozessen auf Systemressourcen einschränkt. Sie kann den Zugriff auf Dateien, Geräte, Netzwerkverbindungen und andere Prozesse entsprechend festgelegten Sicherheitsrichtlinien begrenzen. Sandboxing reduziert die möglichen Auswirkungen schädlicher oder fehlerhafter Software, garantiert jedoch keine vollständige Sicherheit.*
+
+---
+
+### Source
+
+<sub>Flatpak Documentation – Sandbox Permissions</sub>
+
+<sub>[ HERE ](https://docs.flatpak.org/en/latest/sandbox-permissions.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 
 ## SDDM
 
