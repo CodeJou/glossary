@@ -1,4 +1,3 @@
-
 # C
 
 ## chroot
@@ -68,6 +67,40 @@
 ### Related Learning Entries
 
 [Terminal & Shell](https://github.com/CodeJou/computer-systems-journal/blob/main/05-system-administration/terminal-and-shell.md)
+
+<br>
+
+---
+
+## Compatibility Layer
+
+**Full name:** Compatibility Layer
+
+**German<br>translation:** Kompatibilitätsschicht
+
+**Category:** System Architecture & Application Compatibility
+
+---
+
+### English definition
+
+*A compatibility layer is a software component that enables applications designed for one system environment to operate in another. It provides or translates interfaces, function calls and expected system behavior to bridge differences between the original and the host environment. Unlike full system virtualization, a compatibility layer does not necessarily require a separate guest operating system. Wine is an example of a compatibility layer that enables Windows applications to run on Unix-like operating systems.*
+
+### German definition
+
+*Eine Kompatibilitätsschicht ist eine Softwarekomponente, die es ermöglicht, Anwendungen, die für eine bestimmte Systemumgebung entwickelt wurden, in einer anderen Umgebung auszuführen. Sie stellt Schnittstellen, Funktionsaufrufe und erwartetes Systemverhalten bereit oder übersetzt diese, um Unterschiede zwischen der ursprünglichen Umgebung und dem Hostsystem zu überbrücken. Im Gegensatz zur vollständigen Systemvirtualisierung benötigt eine Kompatibilitätsschicht nicht zwingend ein separates Gastbetriebssystem. Wine ist ein Beispiel für eine Kompatibilitätsschicht, die die Ausführung von Windows-Anwendungen auf Unix-ähnlichen Betriebssystemen ermöglicht.*
+
+---
+
+### Source
+
+<sub>WineHQ – About Wine</sub>
+
+<sub>[ HERE ](https://www.winehq.org/about)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
