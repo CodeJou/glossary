@@ -1,4 +1,3 @@
-
 # P
 
 ## Package Cache
@@ -238,6 +237,40 @@
 <sub>NIST – Computer Security Resource Center – Phishing</sub>
 
 <sub>[ HERE ](https://csrc.nist.gov/glossary/term/phishing)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## PipeWire
+
+**Full name:** PipeWire
+
+**German<br>translation:** Multimedia-Framework (Projektname)
+
+**Category:** Linux / Multimedia & Audio
+
+---
+
+### English definition
+
+*PipeWire is an open-source multimedia framework for Linux designed to manage and route audio and video streams between applications and hardware devices. It provides a graph-based processing architecture that supports low-latency multimedia processing, flexible stream routing and compatibility with existing audio systems such as PulseAudio and JACK. PipeWire is suitable for both everyday multimedia applications and professional audio production.*
+
+### German definition
+
+*PipeWire ist ein quelloffenes Multimedia-Framework für Linux, das Audio- und Videodatenströme zwischen Anwendungen und Hardwaregeräten verwaltet und weiterleitet. Es stellt eine graphbasierte Verarbeitungsarchitektur bereit, die Multimedia-Verarbeitung mit geringer Latenz, flexible Datenstromweiterleitung und Kompatibilität mit bestehenden Audiosystemen wie PulseAudio und JACK unterstützt. PipeWire eignet sich sowohl für alltägliche Multimedia-Anwendungen als auch für die professionelle Audioproduktion.*
+
+---
+
+### Source
+
+<sub>PipeWire – Official Documentation</sub>
+
+<sub>[ HERE ](https://docs.pipewire.org/)</sub>
 
 ---
 
