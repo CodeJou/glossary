@@ -1,5 +1,39 @@
 # W
 
+## Window Rule
+
+**Full name:** Window Rule
+
+**German<br>translation:** Fensterregel
+
+**Category:** Window Management & Desktop Environments
+
+---
+
+### English definition
+
+*A window rule is a configuration directive that defines how a window manager or compositor handles application windows. Rules can match windows based on properties such as their class or title and determine their placement, size, appearance and behavior. Window rules enable automated and consistent window management according to predefined conditions.*
+
+### German definition
+
+*Eine Fensterregel ist eine Konfigurationsanweisung, die festlegt, wie ein Fenstermanager oder Compositor Anwendungsfenster behandelt. Regeln können Fenster anhand von Eigenschaften wie ihrer Fensterklasse oder ihrem Titel identifizieren und deren Platzierung, Größe, Erscheinungsbild und Verhalten bestimmen. Fensterregeln ermöglichen eine automatisierte und konsistente Fensterverwaltung anhand vordefinierter Bedingungen.*
+
+---
+
+### Source
+
+<sub>Hyprland Wiki – Window Rules</sub>
+
+<sub>[ HERE ](https://wiki.hypr.land/Configuring/Window-Rules/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Wine
 
 **Full name:** Wine Is Not an Emulator
