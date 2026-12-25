@@ -207,6 +207,40 @@
 
 ---
 
+## Conditional Execution
+
+**Full name:** Conditional Execution
+
+**German<br>translation:** Bedingte Ausführung
+
+**Category:** Programming & Control Flow
+
+---
+
+### English definition
+
+*Conditional execution is a programming mechanism that controls whether specific instructions or blocks of code are executed based on the evaluation of predefined conditions. It allows programs and scripts to select different execution paths depending on their current state, input values or environmental conditions.*
+
+### German definition
+
+*Die bedingte Ausführung ist ein Programmiermechanismus, der anhand der Auswertung vordefinierter Bedingungen steuert, ob bestimmte Anweisungen oder Codeblöcke ausgeführt werden. Sie ermöglicht Programmen und Skripten, abhängig von ihrem aktuellen Zustand, Eingabewerten oder Umgebungsbedingungen unterschiedliche Ausführungspfade zu wählen.*
+
+---
+
+### Source
+
+<sub>GNU Bash Reference Manual – Conditional Constructs</sub>
+
+<sub>[ HERE ](https://www.gnu.org/software/bash/manual/html_node/Conditional-Constructs.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Configuration File
 
 **Full name:** N/A
