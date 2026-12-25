@@ -1,4 +1,3 @@
-
 # R
 
 ## RAID
@@ -345,6 +344,40 @@
 <sub>Rufus - Official Project Website.</sub>
 
 <sub>[ HERE ](https://rufus.ie/en/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## Rule Precedence
+
+**Full name:** Rule Precedence
+
+**German<br>translation:** Regelvorrang
+
+**Category:** Configuration & Rule-Based Systems
+
+---
+
+### English definition
+
+*Rule precedence is the mechanism that determines which rule takes priority when multiple rules apply to the same object, event or condition. Precedence may be determined by rule order, specificity, explicit priority levels or other predefined evaluation criteria. It enables predictable conflict resolution within rule-based systems.*
+
+### German definition
+
+*Rule Precedence bezeichnet den Mechanismus, der bestimmt, welche Regel Vorrang erhält, wenn mehrere Regeln auf dasselbe Objekt, Ereignis oder dieselbe Bedingung zutreffen. Der Vorrang kann durch die Reihenfolge der Regeln, ihre Spezifität, explizite Prioritätsstufen oder andere vordefinierte Auswertungskriterien bestimmt werden. Dadurch wird eine vorhersehbare Konfliktauflösung innerhalb regelbasierter Systeme ermöglicht.*
+
+---
+
+### Source
+
+<sub>MDN Web Docs – Introduction to the CSS Cascade</sub>
+
+<sub>[ HERE ](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascade/Cascade)</sub>
 
 ---
 
