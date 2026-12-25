@@ -1,5 +1,38 @@
-
 # A
+
+## Autostart
+
+**Full name:** Autostart (Automatic Startup)
+
+**German<br>translation:** Automatischer Programmstart
+
+**Category:** System Administration & Process Management
+
+---
+
+### English definition
+
+*Autostart is a mechanism that automatically launches applications, services or scripts in response to predefined events, such as system startup or the initialization of a user session. Autostart behavior can be defined through configuration files, startup scripts or service management systems. It enables the automatic initialization of required software components without manual intervention.*
+
+### German definition
+
+*Autostart ist ein Mechanismus, der Anwendungen, Dienste oder Skripte als Reaktion auf vordefinierte Ereignisse automatisch startet, beispielsweise beim Systemstart oder bei der Initialisierung einer Benutzersitzung. Das Autostart-Verhalten kann durch Konfigurationsdateien, Startskripte oder Dienstverwaltungssysteme definiert werden. Es ermöglicht die automatische Initialisierung benötigter Softwarekomponenten ohne manuelles Eingreifen.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Autostarting</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Autostarting)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
 
 ## Abstraction
 
