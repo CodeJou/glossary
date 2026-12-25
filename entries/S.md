@@ -380,6 +380,40 @@
 
 ---
 
+## Startup Sequence
+
+**Full name:** Startup Sequence
+
+**German<br>translation:** Startreihenfolge
+
+**Category:** System Administration & Process Management
+
+---
+
+### English definition
+
+*A startup sequence is the ordered or coordinated execution of initialization procedures, services and applications during the startup of a system or software environment. It may account for dependencies, prerequisites and execution conditions to ensure that components are initialized correctly and become available when required.*
+
+### German definition
+
+*Eine Startup Sequence ist die geordnete oder koordinierte Ausführung von Initialisierungsvorgängen, Diensten und Anwendungen während des Starts eines Systems oder einer Softwareumgebung. Sie kann Abhängigkeiten, Voraussetzungen und Ausführungsbedingungen berücksichtigen, um sicherzustellen, dass Komponenten korrekt initialisiert werden und zum erforderlichen Zeitpunkt verfügbar sind.*
+
+---
+
+### Source
+
+<sub>Official systemd Documentation – bootup(7)</sub>
+
+<sub>[ HERE ](https://www.freedesktop.org/software/systemd/man/latest/bootup.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Subvolume
 
 **Full name:** N/A
