@@ -104,6 +104,40 @@
 
 ---
 
+## Pango Markup
+
+**Full name:** Pango Markup
+
+**German<br>translation:** Pango-Auszeichnungssprache
+
+**Category:** Graphical User Interfaces & Text Rendering
+
+---
+
+### English definition
+
+*Pango Markup is an XML-based markup language used to define text formatting within applications that utilize the Pango text layout and rendering library. It allows individual text segments to be formatted using attributes such as font family, font size, font weight, foreground color and background color. Pango Markup enables flexible text styling within graphical user interfaces.*
+
+### German definition
+
+*Pango Markup ist eine XML-basierte Auszeichnungssprache zur Definition von Textformatierungen innerhalb von Anwendungen, die die Pango-Bibliothek für Textlayout und Textdarstellung verwenden. Sie ermöglicht die individuelle Formatierung einzelner Textabschnitte anhand von Attributen wie Schriftfamilie, Schriftgröße, Schriftgewicht, Vordergrundfarbe und Hintergrundfarbe. Pango Markup ermöglicht eine flexible Textgestaltung innerhalb grafischer Benutzeroberflächen.*
+
+---
+
+### Source
+
+<sub>Pango – Official Documentation: Text Attribute Markup</sub>
+
+<sub>[ HERE ](https://docs.gtk.org/Pango/pango_markup.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Passphrase
 
 **Full name:** N/A
