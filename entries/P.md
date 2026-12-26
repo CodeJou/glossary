@@ -246,6 +246,40 @@
 
 ---
 
+## Pipeline
+
+**Full name:** Pipeline
+
+**German<br>translation:** Verarbeitungskette
+
+**Category:** Linux / Shell & Process Management
+
+---
+
+### English definition
+
+*A pipeline is a mechanism that connects multiple commands or processes by directing the standard output of one command to the standard input of the next. In Unix-like shells, pipelines are constructed using the pipe operator (|). They enable sequential data processing by combining individual commands without requiring intermediate files.*
+
+### German definition
+
+*Eine Pipeline ist ein Mechanismus, der mehrere Befehle oder Prozesse miteinander verbindet, indem die Standardausgabe eines Befehls an die Standardeingabe des nächsten weitergeleitet wird. In Unix-ähnlichen Shells werden Pipelines mithilfe des Pipe-Operators (|) erstellt. Sie ermöglichen eine aufeinanderfolgende Datenverarbeitung durch die Kombination einzelner Befehle, ohne dass Zwischendateien erforderlich sind.*
+
+---
+
+### Source
+
+<sub>GNU Bash Reference Manual – Pipelines</sub>
+
+<sub>[ HERE ](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## PipeWire
 
 **Full name:** PipeWire
