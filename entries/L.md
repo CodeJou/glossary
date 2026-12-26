@@ -68,6 +68,40 @@
 
 ---
 
+## Logical Resolution
+
+**Full name:** Logical Resolution
+
+**German<br>translation:** Logische Auflösung
+
+**Category:** Display Management & Graphical User Interfaces
+
+---
+
+### English definition
+
+*Logical resolution describes the dimensions of the coordinate space used by a graphical system after applying display scaling. It determines the available logical space for positioning and sizing graphical user interface elements independently of the physical pixel resolution. Logical resolution can be calculated by dividing the physical resolution by the scaling factor.*
+
+### German definition
+
+*Die logische Auflösung beschreibt die Abmessungen des Koordinatenraums, den ein grafisches System nach Anwendung der Anzeigeskalierung verwendet. Sie bestimmt den verfügbaren logischen Raum für die Positionierung und Größenberechnung von Elementen der grafischen Benutzeroberfläche unabhängig von der physischen Pixelauflösung. Die logische Auflösung kann durch Division der physischen Auflösung durch den Skalierungsfaktor berechnet werden.*
+
+---
+
+### Source
+
+<sub>Hyprland Wiki – Monitors</sub>
+
+<sub>[ HERE ](https://wiki.hypr.land/Configuring/Monitors/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## LUKS Header
 
 **Full name:** Linux Unified Key Setup Header
