@@ -139,6 +139,40 @@
 
 ---
 
+## Regular Expression (Regex)
+
+**Full name:** Regular Expression
+
+**German<br>translation:** Regulärer Ausdruck
+
+**Category:** Pattern Matching & Text Processing
+
+---
+
+### English definition
+
+*A regular expression (regex) is a pattern composed of characters and special symbols that defines a set of matching character sequences. Regular expressions are used to search, validate, extract and manipulate text according to predefined patterns. They are commonly used in programming languages, text editors and command-line utilities.*
+
+### German definition
+
+*Ein regulärer Ausdruck (Regex) ist ein aus Zeichen und Sonderzeichen bestehendes Muster, das eine Menge übereinstimmender Zeichenfolgen definiert. Reguläre Ausdrücke werden verwendet, um Texte anhand vordefinierter Muster zu durchsuchen, zu validieren, zu extrahieren und zu verändern. Sie werden häufig in Programmiersprachen, Texteditoren und Kommandozeilenwerkzeugen eingesetzt.*
+
+---
+
+### Source
+
+<sub>GNU sed Manual – Regular Expressions</sub>
+
+<sub>[ HERE ](https://www.gnu.org/software/sed/manual/html_node/Regular-Expressions.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Rendering
 
 **Full name:** N/A
