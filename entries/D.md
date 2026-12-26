@@ -1,5 +1,3 @@
-
-
 # D
 
 ## Daemon
@@ -271,6 +269,40 @@
 <sub>ArchWiki – Display Manager</sub>
 
 <sub>[ HERE ](https://wiki.archlinux.org/title/Display_manager)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## Display Scaling
+
+**Full name:** Display Scaling
+
+**German<br>translation:** Anzeigeskalierung
+
+**Category:** Display Management & Graphical User Interfaces
+
+---
+
+### English definition
+
+*Display scaling is a mechanism that adjusts the visual size of graphical user interface elements relative to the physical resolution of a display. It uses a scaling factor to establish a relationship between logical coordinates and physical pixels. Display scaling improves readability and usability across displays with different resolutions and pixel densities without changing their physical resolution.*
+
+### German definition
+
+*Die Anzeigeskalierung ist ein Mechanismus, der die visuelle Größe von Elementen einer grafischen Benutzeroberfläche relativ zur physischen Auflösung eines Bildschirms anpasst. Sie verwendet einen Skalierungsfaktor, um eine Beziehung zwischen logischen Koordinaten und physischen Pixeln herzustellen. Die Anzeigeskalierung verbessert die Lesbarkeit und Benutzerfreundlichkeit auf Bildschirmen mit unterschiedlichen Auflösungen und Pixeldichten, ohne deren physische Auflösung zu verändern.*
+
+---
+
+### Source
+
+<sub>ArchWiki – HiDPI</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/HiDPI)</sub>
 
 ---
 
