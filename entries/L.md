@@ -1,5 +1,39 @@
 # L
 
+## Latency
+
+**Full name:** Latency
+
+**German<br>translation:** Latenz
+
+**Category:** Networking & Network Performance
+
+---
+
+### English definition
+
+*Latency describes the time delay associated with data transmission or processing. In computer networks, it refers to the time required for data to travel between network endpoints. Network latency is influenced by propagation delay, transmission delay, processing delay and queuing delay. It is commonly measured in milliseconds (ms).*
+
+### German definition
+
+*Latenz beschreibt die zeitliche Verzögerung bei der Übertragung oder Verarbeitung von Daten. In Computernetzwerken bezeichnet sie die Zeit, die Daten benötigen, um zwischen Netzwerkendpunkten übertragen zu werden. Die Netzwerklatenz wird durch Ausbreitungsverzögerungen, Übertragungsverzögerungen, Verarbeitungsverzögerungen und Warteschlangenverzögerungen beeinflusst. Sie wird üblicherweise in Millisekunden (ms) gemessen.*
+
+---
+
+### Source
+
+<sub>IETF – RFC 7679: A One-Way Delay Metric for IPPM</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc7679)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Liskov Substitution Principle
 
 **Full name:** Liskov Substitution Principle (LSP)
