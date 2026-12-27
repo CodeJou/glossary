@@ -353,6 +353,40 @@
 
 ---
 
+## RTT
+
+**Full name:** Round-Trip Time
+
+**German<br>translation:** Umlaufzeit
+
+**Category:** Networking & Network Diagnostics
+
+---
+
+### English definition
+
+*Round-Trip Time (RTT) is the elapsed time between sending a request from a source system and receiving the corresponding response from a destination system. It includes transmission delays in both directions and the time required to process the response. RTT is commonly measured in milliseconds (ms) and is used to evaluate network latency and responsiveness.*
+
+### German definition
+
+*Die Round-Trip Time (RTT) bezeichnet die Zeitspanne zwischen dem Senden einer Anfrage durch ein Quellsystem und dem Empfang der zugehörigen Antwort eines Zielsystems. Sie umfasst die Übertragungsverzögerungen in beide Richtungen sowie die für die Antwortverarbeitung benötigte Zeit. Die RTT wird üblicherweise in Millisekunden (ms) gemessen und dient zur Bewertung der Netzwerklatenz und Reaktionsfähigkeit.*
+
+---
+
+### Source
+
+<sub>IETF – RFC 2681: A Round-trip Delay Metric for IPPM</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc2681)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Rufus
 
 **Full name:** N/A
