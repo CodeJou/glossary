@@ -68,6 +68,40 @@
 
 ---
 
+## Packet Loss
+
+**Full name:** Packet Loss
+
+**German<br>translation:** Paketverlust
+
+**Category:** Networking & Network Diagnostics
+
+---
+
+### English definition
+
+*Packet loss occurs when one or more data packets fail to reach their intended destination during network transmission. It can be caused by network congestion, transmission errors, interference or faulty network components. Packet loss is commonly expressed as a percentage of transmitted packets and can negatively affect network performance, reliability and communication quality.*
+
+### German definition
+
+*Paketverlust tritt auf, wenn ein oder mehrere Datenpakete während der Netzwerkübertragung ihr vorgesehenes Ziel nicht erreichen. Er kann durch Netzwerküberlastung, Übertragungsfehler, Störungen oder fehlerhafte Netzwerkkomponenten verursacht werden. Paketverlust wird üblicherweise als Prozentsatz der gesendeten Pakete angegeben und kann die Netzwerkleistung, Zuverlässigkeit und Kommunikationsqualität negativ beeinflussen.*
+
+---
+
+### Source
+
+<sub>IETF – RFC 2680: A One-way Packet Loss Metric for IPPM</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc2680)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## pacstrap
 
 **Full name:** N/A
