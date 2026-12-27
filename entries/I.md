@@ -1,5 +1,39 @@
 # I
 
+## ICMP
+
+**Full name:** Internet Control Message Protocol
+
+**German<br>translation:** Internet-Kontrollnachrichtenprotokoll
+
+**Category:** Networking
+
+---
+
+### English definition
+
+*The Internet Control Message Protocol (ICMP) is a network layer protocol used to communicate error messages, control information and diagnostic information within IP networks. It enables network devices to report communication problems and supports diagnostic utilities such as ping through Echo Request and Echo Reply messages.*
+
+### German definition
+
+*Das Internet Control Message Protocol (ICMP) ist ein Protokoll der Vermittlungsschicht, das zur Übermittlung von Fehlermeldungen, Kontrollinformationen und Diagnoseinformationen innerhalb von IP-Netzwerken verwendet wird. Es ermöglicht Netzwerkgeräten, Kommunikationsprobleme zu melden, und unterstützt Diagnosewerkzeuge wie ping durch Echo-Request- und Echo-Reply-Nachrichten.*
+
+---
+
+### Source
+
+<sub>IETF – RFC 792: Internet Control Message Protocol</sub>
+
+<sub>[ HERE ](https://www.rfc-editor.org/rfc/rfc792)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## initramfs
 
 **Full name:** Initial RAM File System
