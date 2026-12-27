@@ -106,6 +106,40 @@
 
 ---
 
+## Default Gateway
+
+**Full name:** Default Gateway
+
+**German<br>translation:** Standardgateway
+
+**Category:** Networking & Network Routing
+
+---
+
+### English definition
+
+*A default gateway is a network device or routing endpoint to which data packets are forwarded when no more specific route to their destination exists in the routing table. It typically connects a local network to external networks, such as the Internet. In home networks, a router commonly performs the function of a default gateway.*
+
+### German definition
+
+*Ein Standardgateway ist ein Netzwerkgerät oder Routing-Endpunkt, an den Datenpakete weitergeleitet werden, wenn in der Routing-Tabelle keine spezifischere Route zu ihrem Ziel vorhanden ist. Es verbindet typischerweise ein lokales Netzwerk mit externen Netzwerken, beispielsweise dem Internet. In Heimnetzwerken übernimmt üblicherweise ein Router die Funktion des Standardgateways.*
+
+---
+
+### Source
+
+<sub>ArchWiki – Network Configuration</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/Network_configuration)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Dependency
 
 **Full name:** Dependency
