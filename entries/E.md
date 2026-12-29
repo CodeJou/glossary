@@ -1,4 +1,3 @@
-
 # E
 
 ## EC Firmware
@@ -136,6 +135,40 @@
 ### Related Learning Entries
 
 [LUKS2 & Disk Encryption](https://github.com/CodeJou/computer-systems-journal/blob/main/06-security-and-recovery/luks2-and-disk-encryption.md)
+
+<br>
+
+---
+
+## Extent
+
+**Full name:** N/A
+
+**German<br>translation:** Zusammenhängender Speicherbereich
+
+**Category:** File Systems & Storage Architecture
+
+---
+
+### English definition
+
+*An extent is a contiguous range of storage blocks managed as a single allocation unit within a file system. It is typically described by a starting location and a length. Extent-based allocation reduces metadata overhead by allowing file systems to manage multiple consecutive blocks through a single reference. Modern file systems such as ext4 and Btrfs use extents for efficient storage management.*
+
+### German definition
+
+*Ein Extent ist ein zusammenhängender Bereich von Speicherblöcken, der innerhalb eines Dateisystems als eine einzelne Zuweisungseinheit verwaltet wird. Er wird typischerweise durch eine Startposition und eine Länge beschrieben. Die Extent-basierte Speicherzuweisung reduziert den Verwaltungsaufwand für Metadaten, indem mehrere aufeinanderfolgende Blöcke über eine einzige Referenz verwaltet werden können. Moderne Dateisysteme wie ext4 und Btrfs verwenden Extents zur effizienten Speicherverwaltung.*
+
+---
+
+### Source
+
+<sub>Linux Kernel Documentation – ext4: The Contents of inode.i_block</sub>
+
+<sub>[ HERE ](https://docs.kernel.org/filesystems/ext4/ifork.html)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
