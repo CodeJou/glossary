@@ -70,6 +70,40 @@
 
 ---
 
+## Inode
+
+**Full name:** Index Node
+
+**German<br>translation:** Indexknoten
+
+**Category:** File Systems & Storage Architecture
+
+---
+
+### English definition
+
+*An inode is a data structure used by many Unix-like file systems to represent a file or directory. It stores metadata such as file size, ownership, access permissions and timestamps, and may contain references to the location of file data. Each inode is identified by an inode number. File names are stored separately in directory entries that reference the corresponding inode.*
+
+### German definition
+
+*Ein Inode ist eine Datenstruktur, die von vielen Unix-artigen Dateisystemen zur Repräsentation einer Datei oder eines Verzeichnisses verwendet wird. Er speichert Metadaten wie Dateigröße, Eigentümer, Zugriffsrechte und Zeitstempel und kann Verweise auf die Speicherposition der Dateidaten enthalten. Jeder Inode wird durch eine Inode-Nummer identifiziert. Dateinamen werden separat in Verzeichniseinträgen gespeichert, die auf den entsprechenden Inode verweisen.*
+
+---
+
+### Source
+
+<sub>Linux Manual Pages – inode(7)</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man7/inode.7.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Interface Segregation Principle
 
 **Full name:** Interface Segregation Principle (ISP)
