@@ -1,4 +1,3 @@
-
 # M
 
 ## Malware
@@ -100,6 +99,40 @@
 ### Related Learning Entries
 
 [Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
+
+<br>
+
+---
+
+## Metadata
+
+**Full name:** N/A
+
+**German<br>translation:** Metadaten
+
+**Category:** File Systems & Storage Architecture
+
+---
+
+### English definition
+
+*Metadata is information that describes the properties, structure or context of other data. Within a file system, metadata includes information such as file size, ownership, access permissions, timestamps and references to storage locations. File systems use metadata to organize, manage, locate and control access to stored data independently of the actual file content.*
+
+### German definition
+
+*Metadaten sind Informationen, die Eigenschaften, Struktur oder Kontext anderer Daten beschreiben. Innerhalb eines Dateisystems umfassen Metadaten Informationen wie Dateigröße, Eigentümer, Zugriffsrechte, Zeitstempel und Verweise auf Speicherpositionen. Dateisysteme verwenden Metadaten, um gespeicherte Daten unabhängig vom eigentlichen Dateiinhalt zu organisieren, zu verwalten, zu lokalisieren und den Zugriff darauf zu kontrollieren.*
+
+---
+
+### Source
+
+<sub>Linux Manual Pages – inode(7)</sub>
+
+<sub>[ HERE ](https://man7.org/linux/man-pages/man7/inode.7.html)</sub>
+
+---
+
+### Related Learning Entries
 
 <br>
 
