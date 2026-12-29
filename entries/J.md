@@ -1,5 +1,39 @@
 # J
 
+## Journaling
+
+**Full name:** N/A
+
+**German<br>translation:** Journalführung
+
+**Category:** File Systems & Data Integrity
+
+---
+
+### English definition
+
+*Journaling is a mechanism used by file systems to record intended changes in a dedicated log called a journal before applying them to their final storage locations. In the event of a system crash or power failure, the file system can use the journal to recover a consistent state. Depending on the implementation, journaling may record metadata changes, file data changes or both.*
+
+### German definition
+
+*Journaling ist ein Mechanismus, den Dateisysteme verwenden, um beabsichtigte Änderungen in einem speziellen Protokoll, dem sogenannten Journal, festzuhalten, bevor diese an ihren endgültigen Speicherpositionen übernommen werden. Im Falle eines Systemabsturzes oder Stromausfalls kann das Dateisystem das Journal verwenden, um einen konsistenten Zustand wiederherzustellen. Abhängig von der Implementierung kann Journaling Änderungen an Metadaten, Dateidaten oder beiden protokollieren.*
+
+---
+
+### Source
+
+<sub>Linux Kernel Documentation – ext4: Journal (jbd2)</sub>
+
+<sub>[ HERE ](https://docs.kernel.org/filesystems/ext4/journal.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## JSON
 
 **Full name:** JavaScript Object Notation
