@@ -1,5 +1,39 @@
 # F
 
+## File System
+
+**Full name:** File System
+
+**German<br>translation:** Dateisystem
+
+**Category:** File Systems & Storage Architecture
+
+---
+
+### English definition
+
+*A file system is a logical structure and a set of mechanisms used by an operating system to organize, store, manage and retrieve files and directories on a storage medium. It defines how storage space is allocated, how file metadata is maintained and how stored data is accessed. Different file systems provide different features regarding performance, data integrity, reliability and storage management.*
+
+### German definition
+
+*Ein Dateisystem ist eine logische Struktur und eine Gesamtheit von Mechanismen, die ein Betriebssystem verwendet, um Dateien und Verzeichnisse auf einem Speichermedium zu organisieren, zu speichern, zu verwalten und abzurufen. Es legt fest, wie Speicherplatz zugewiesen wird, wie Dateimetadaten verwaltet werden und wie auf gespeicherte Daten zugegriffen wird. Unterschiedliche Dateisysteme bieten unterschiedliche Funktionen hinsichtlich Leistung, Datenintegrität, Zuverlässigkeit und Speicherverwaltung.*
+
+---
+
+### Source
+
+<sub>ArchWiki – File Systems</sub>
+
+<sub>[ HERE ](https://wiki.archlinux.org/title/File_systems)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Firewall
 
 **Full name:** Firewall
