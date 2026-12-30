@@ -138,6 +138,40 @@
 
 ---
 
+## Microprocessor
+
+**Full name:** N/A
+
+**German<br>translation:** Mikroprozessor
+
+**Category:** Computer Architecture & Semiconductor Technology
+
+---
+
+### English definition
+
+*A microprocessor is a programmable integrated circuit that implements the central processing functions of a computer on a semiconductor chip. It executes instructions, performs arithmetic and logical operations and controls the processing of data. The commercial introduction of the microprocessor in 1971 marked a major milestone in computer history and enabled the development of smaller, more affordable and increasingly powerful computer systems.*
+
+### German definition
+
+*Ein Mikroprozessor ist ein programmierbarer integrierter Schaltkreis, der die zentralen Verarbeitungsfunktionen eines Computers auf einem Halbleiterchip realisiert. Er führt Befehle aus, verarbeitet arithmetische und logische Operationen und steuert die Datenverarbeitung. Die kommerzielle Einführung des Mikroprozessors im Jahr 1971 stellte einen bedeutenden Meilenstein in der Computergeschichte dar und ermöglichte die Entwicklung kleinerer, kostengünstigerer und zunehmend leistungsfähiger Computersysteme.*
+
+---
+
+### Source
+
+<sub>Encyclopaedia Britannica – Microprocessor</sub>
+
+<sub>[ HERE ](https://www.britannica.com/technology/microprocessor)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Mirror
 
 **Full name:** Repository Mirror
