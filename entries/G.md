@@ -104,6 +104,40 @@
 
 ---
 
+## Graphical User Interface (GUI)
+
+**Full name:** Graphical User Interface
+
+**German<br>translation:** Grafische Benutzeroberfläche
+
+**Category:** Human-Computer Interaction
+
+---
+
+### English definition
+
+*A graphical user interface (GUI) is a type of user interface that enables interaction with a computer system through visual elements such as windows, icons, menus and buttons. Instead of relying exclusively on text-based commands, users can interact with graphical elements using input devices such as a mouse, keyboard or touchscreen. The development of graphical user interfaces significantly improved the accessibility and usability of computer systems and contributed to the widespread adoption of personal computers.*
+
+### German definition
+
+*Eine grafische Benutzeroberfläche (GUI) ist eine Art von Benutzerschnittstelle, die die Interaktion mit einem Computersystem über visuelle Elemente wie Fenster, Symbole, Menüs und Schaltflächen ermöglicht. Anstatt ausschließlich textbasierte Befehle zu verwenden, können Benutzer mithilfe von Eingabegeräten wie Maus, Tastatur oder Touchscreen mit grafischen Elementen interagieren. Die Entwicklung grafischer Benutzeroberflächen verbesserte die Zugänglichkeit und Benutzerfreundlichkeit von Computersystemen erheblich und trug zur weiten Verbreitung von Personal Computern bei.*
+
+---
+
+### Source
+
+<sub>Encyclopaedia Britannica – Graphical User Interface</sub>
+
+<sub>[ HERE ](https://www.britannica.com/technology/graphical-user-interface)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Group
 
 **Full name:** N/A
