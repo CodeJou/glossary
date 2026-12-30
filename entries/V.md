@@ -106,6 +106,40 @@
 
 ---
 
+## Von Neumann Architecture
+
+**Full name:** N/A
+
+**German<br>translation:** Von-Neumann-Architektur
+
+**Category:** Computer Architecture
+
+---
+
+### English definition
+
+*The Von Neumann architecture is a computer architecture model in which program instructions and data are stored in a shared memory. It consists of a processing unit, a control unit, memory and input/output mechanisms. Instructions are retrieved from memory, decoded and executed by the processor. Described in 1945, this architectural model established a fundamental basis for modern stored-program computers.*
+
+### German definition
+
+*Die Von-Neumann-Architektur ist ein Computerarchitekturmodell, bei dem Programmbefehle und Daten in einem gemeinsamen Speicher abgelegt werden. Sie besteht aus einem Rechenwerk, einem Steuerwerk, einem Speicher sowie Ein- und Ausgabemechanismen. Programmbefehle werden aus dem Speicher abgerufen, dekodiert und vom Prozessor ausgeführt. Dieses 1945 beschriebene Architekturmodell schuf eine wesentliche Grundlage für moderne speicherprogrammierte Computer.*
+
+---
+
+### Source
+
+<sub>Encyclopaedia Britannica – John von Neumann</sub>
+
+<sub>[ HERE ](https://www.britannica.com/biography/John-von-Neumann)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Vulnerability
 
 **Full name:** Vulnerability
