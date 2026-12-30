@@ -104,6 +104,40 @@
 
 ---
 
+## Integrated Circuit (IC)
+
+**Full name:** Integrated Circuit
+
+**German<br>translation:** Integrierter Schaltkreis
+
+**Category:** Electronics & Semiconductor Technology
+
+---
+
+### English definition
+
+*An integrated circuit (IC) is an electronic circuit in which multiple electronic components, such as transistors, resistors and capacitors, are integrated onto a single semiconductor chip. Integrated circuits enable the miniaturization of electronic systems, reduce manufacturing costs and improve performance and reliability. Their development in the late 1950s established the foundation for modern microprocessors, memory chips and digital computer systems.*
+
+### German definition
+
+*Ein integrierter Schaltkreis (IC) ist eine elektronische Schaltung, bei der mehrere elektronische Bauelemente wie Transistoren, Widerstände und Kondensatoren auf einem einzelnen Halbleiterchip integriert werden. Integrierte Schaltkreise ermöglichen die Miniaturisierung elektronischer Systeme, reduzieren Herstellungskosten und verbessern Leistung und Zuverlässigkeit. Ihre Entwicklung in den späten 1950er-Jahren schuf die Grundlage für moderne Mikroprozessoren, Speicherchips und digitale Computersysteme.*
+
+---
+
+### Source
+
+<sub>Encyclopaedia Britannica – Integrated Circuit</sub>
+
+<sub>[ HERE ](https://www.britannica.com/technology/integrated-circuit)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Interface Segregation Principle
 
 **Full name:** Interface Segregation Principle (ISP)
