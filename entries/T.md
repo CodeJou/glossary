@@ -1,4 +1,3 @@
-
 # T
 
 ## Telnet
@@ -130,6 +129,40 @@
 <sub>TOML – Official Language Specification</sub>
 
 <sub>[ HERE ](https://toml.io/en/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
+## Transistor
+
+**Full name:** N/A
+
+**German<br>translation:** Transistor
+
+**Category:** Electronics & Semiconductor Technology
+
+---
+
+### English definition
+
+*A transistor is a semiconductor device used to amplify electrical signals or control the flow of electrical current. In digital circuits, transistors function as electronic switches that enable the representation and processing of binary information. The invention of the transistor in 1947 established the foundation for modern electronics, integrated circuits and microprocessors.*
+
+### German definition
+
+*Ein Transistor ist ein Halbleiterbauelement, das zur Verstärkung elektrischer Signale oder zur Steuerung des elektrischen Stromflusses verwendet wird. In digitalen Schaltungen fungieren Transistoren als elektronische Schalter, die die Darstellung und Verarbeitung binärer Informationen ermöglichen. Die Erfindung des Transistors im Jahr 1947 schuf die Grundlage für moderne Elektronik, integrierte Schaltkreise und Mikroprozessoren.*
+
+---
+
+### Source
+
+<sub>Encyclopaedia Britannica – Transistor</sub>
+
+<sub>[ HERE ](https://www.britannica.com/technology/transistor)</sub>
 
 ---
 
