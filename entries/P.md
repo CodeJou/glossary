@@ -276,6 +276,40 @@
 
 ---
 
+## Penetration Testing
+
+**Full name:** Penetration Testing
+
+**German<br>translation:** Penetrationstest
+
+**Category:** Cybersecurity & Hacking
+
+---
+
+### English definition
+
+*Penetration testing is an authorized security assessment in which attacks against computer systems, networks or applications are simulated under controlled conditions. Its purpose is to identify vulnerabilities, evaluate their exploitability and assess their potential impact. The results are documented to support the implementation of security improvements and reduce the risk of successful cyberattacks.*
+
+### German definition
+
+*Ein Penetrationstest ist eine autorisierte Sicherheitsprüfung, bei der Angriffe auf Computersysteme, Netzwerke oder Anwendungen unter kontrollierten Bedingungen simuliert werden. Ziel ist es, Schwachstellen zu identifizieren, ihre Ausnutzbarkeit zu überprüfen und ihre potenziellen Auswirkungen zu bewerten. Die Ergebnisse werden dokumentiert, um die Umsetzung von Sicherheitsverbesserungen zu unterstützen und das Risiko erfolgreicher Cyberangriffe zu reduzieren.*
+
+---
+
+### Source
+
+<sub>NIST – SP 800-115: Technical Guide to Information Security Testing and Assessment</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/pubs/sp/800/115/final)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Permissions
 
 **Full name:** N/A
