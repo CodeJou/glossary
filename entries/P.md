@@ -242,6 +242,40 @@
 
 ---
 
+## Payload
+
+**Full name:** N/A
+
+**German<br>translation:** Nutzlast
+
+**Category:** Cybersecurity & Hacking
+
+---
+
+### English definition
+
+*A payload is the component of a cyberattack or security testing procedure that performs an intended action on a target system. While an exploit takes advantage of a vulnerability, the payload determines the resulting action. Payloads can be used for malicious purposes or within authorized security assessments to demonstrate the potential impact of a vulnerability.*
+
+### German definition
+
+*Eine Payload ist der Bestandteil eines Cyberangriffs oder eines Sicherheitsprüfungsverfahrens, der eine beabsichtigte Aktion auf einem Zielsystem ausführt. Während ein Exploit eine Schwachstelle ausnutzt, bestimmt die Payload die daraus resultierende Aktion. Payloads können für böswillige Zwecke oder im Rahmen autorisierter Sicherheitsprüfungen eingesetzt werden, um die potenziellen Auswirkungen einer Schwachstelle nachzuweisen.*
+
+---
+
+### Source
+
+<sub>Rapid7 – Metasploit Documentation</sub>
+
+<sub>[ HERE ](https://docs.metasploit.com/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Permissions
 
 **Full name:** N/A
