@@ -1,5 +1,39 @@
 # Z
 
+## Zero-Day Vulnerability
+
+**Full name:** N/A
+
+**German<br>translation:** Zero-Day-Schwachstelle
+
+**Category:** Cybersecurity & Hacking
+
+---
+
+### English definition
+
+*A zero-day vulnerability is a security weakness in software, hardware or firmware that is unknown to the responsible vendor or for which no security patch is yet available. Attackers may exploit such vulnerabilities before effective countermeasures can be implemented. Zero-day vulnerabilities represent a significant security risk because conventional software updates alone cannot provide immediate protection against them.*
+
+### German definition
+
+*Eine Zero-Day-Schwachstelle ist eine Sicherheitslücke in Software, Hardware oder Firmware, die dem zuständigen Hersteller noch nicht bekannt ist oder für die noch kein Sicherheitsupdate verfügbar ist. Angreifer können solche Schwachstellen ausnutzen, bevor wirksame Gegenmaßnahmen umgesetzt werden können. Zero-Day-Schwachstellen stellen ein erhebliches Sicherheitsrisiko dar, da herkömmliche Softwareaktualisierungen allein keinen unmittelbaren Schutz vor ihnen bieten können.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center Glossary: Zero Day Attack</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/zero_day_attack)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Zsh
 
 **Full name:** Z Shell
