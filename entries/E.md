@@ -140,6 +140,40 @@
 
 ---
 
+## Exploit
+
+**Full name:** N/A
+
+**German<br>translation:** Schwachstellenausnutzung
+
+**Category:** Cybersecurity & Hacking
+
+---
+
+### English definition
+
+*An exploit is a piece of code or a technique designed to take advantage of a vulnerability in software, hardware or a computer system. Exploits can be used to bypass security mechanisms, gain unauthorized access, execute code or disrupt system functionality. They are used in both malicious cyberattacks and authorized security testing to identify and evaluate security weaknesses.*
+
+### German definition
+
+*Ein Exploit ist ein Programmcode oder ein Verfahren, das darauf ausgelegt ist, eine Schwachstelle in Software, Hardware oder einem Computersystem auszunutzen. Exploits können verwendet werden, um Sicherheitsmechanismen zu umgehen, unbefugten Zugriff zu erlangen, Programmcode auszuführen oder die Systemfunktionalität zu beeinträchtigen. Sie werden sowohl bei böswilligen Cyberangriffen als auch bei autorisierten Sicherheitsprüfungen eingesetzt, um Sicherheitslücken zu identifizieren und zu bewerten.*
+
+---
+
+### Source
+
+<sub>NIST – Computer Security Resource Center Glossary</sub>
+
+<sub>[ HERE ](https://csrc.nist.gov/glossary/term/exploit)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Extent
 
 **Full name:** N/A
