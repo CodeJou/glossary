@@ -484,6 +484,40 @@
 
 ---
 
+## Privilege Escalation
+
+**Full name:** N/A
+
+**German<br>translation:** Rechteausweitung
+
+**Category:** Cybersecurity & Hacking
+
+---
+
+### English definition
+
+*Privilege escalation is the process of obtaining access rights or permissions beyond those originally assigned to a user or process. In cybersecurity, it typically involves exploiting vulnerabilities, configuration errors or weaknesses in access control mechanisms. Vertical privilege escalation involves gaining higher permission levels, while horizontal privilege escalation involves gaining unauthorized access to resources belonging to another user with comparable privileges.*
+
+### German definition
+
+*Rechteausweitung bezeichnet den Vorgang, Zugriffsrechte oder Berechtigungen zu erlangen, die über die ursprünglich einem Benutzer oder Prozess zugewiesenen Rechte hinausgehen. Im Bereich der Cybersicherheit erfolgt dies typischerweise durch die Ausnutzung von Schwachstellen, Konfigurationsfehlern oder Schwächen in Zugriffskontrollmechanismen. Bei der vertikalen Rechteausweitung werden höhere Berechtigungsstufen erlangt, während die horizontale Rechteausweitung den unbefugten Zugriff auf Ressourcen eines anderen Benutzers mit vergleichbaren Berechtigungen bezeichnet.*
+
+---
+
+### Source
+
+<sub>MITRE ATT&CK – Privilege Escalation (TA0004)</sub>
+
+<sub>[ HERE ](https://attack.mitre.org/tactics/TA0004/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Pull Request
 
 **Full name:** Pull Request (PR)
