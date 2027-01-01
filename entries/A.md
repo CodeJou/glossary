@@ -104,6 +104,40 @@
 
 ---
 
+## Arithmetic Logic Unit (ALU)
+
+**Full name:** Arithmetic Logic Unit
+
+**German<br>translation:** Arithmetisch-logische Einheit
+
+**Category:** Computer Architecture & Processing
+
+---
+
+### English definition
+
+*An arithmetic logic unit (ALU) is a digital circuit within a processor that performs arithmetic and logical operations on binary data. These operations include addition, subtraction, bitwise AND, OR, NOT and XOR. The ALU receives operands and control signals, processes the selected operation and produces a result. It represents a fundamental component of modern processor architectures.*
+
+### German definition
+
+*Eine arithmetisch-logische Einheit (ALU) ist eine digitale Schaltung innerhalb eines Prozessors, die arithmetische und logische Operationen mit binären Daten durchführt. Zu diesen Operationen gehören Addition, Subtraktion sowie die bitweisen Operationen AND, OR, NOT und XOR. Die ALU empfängt Operanden und Steuersignale, führt die ausgewählte Operation aus und liefert ein Ergebnis. Sie stellt eine grundlegende Komponente moderner Prozessorarchitekturen dar.*
+
+---
+
+### Source
+
+<sub>Encyclopaedia Britannica – Central Processing Unit</sub>
+
+<sub>[ HERE ](https://www.britannica.com/technology/central-processing-unit)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## ARPANET
 
 **Full name:** Advanced Research Projects Agency Network
