@@ -277,6 +277,40 @@
 
 ---
 
+## Control Unit (CU)
+
+**Full name:** Control Unit
+
+**German<br>translation:** Steuerwerk
+
+**Category:** Computer Architecture & Processing
+
+---
+
+### English definition
+
+*A control unit (CU) is a functional component of a processor responsible for coordinating the execution of machine instructions. It manages instruction fetching and decoding, generates control signals and coordinates the interaction between the arithmetic logic unit, registers, memory and other processor components. The control unit ensures that the operations required to execute program instructions are performed in the appropriate sequence.*
+
+### German definition
+
+*Ein Steuerwerk (CU) ist eine funktionale Komponente eines Prozessors, die für die Koordination der Ausführung von Maschinenbefehlen verantwortlich ist. Es steuert das Abrufen und Dekodieren von Befehlen, erzeugt Steuersignale und koordiniert das Zusammenspiel zwischen dem Rechenwerk, den Registern, dem Speicher und weiteren Prozessorkomponenten. Das Steuerwerk stellt sicher, dass die zur Ausführung von Programmbefehlen erforderlichen Operationen in der vorgesehenen Reihenfolge durchgeführt werden.*
+
+---
+
+### Source
+
+<sub>Encyclopaedia Britannica – Central Processing Unit</sub>
+
+<sub>[ HERE ](https://www.britannica.com/technology/central-processing-unit)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Copy-on-Write (CoW)
 
 **Full name:** Copy-on-Write
