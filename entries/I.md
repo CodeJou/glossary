@@ -104,6 +104,40 @@
 
 ---
 
+## Instruction Set Architecture (ISA)
+
+**Full name:** Instruction Set Architecture
+
+**German<br>translation:** Befehlssatzarchitektur
+
+**Category:** Computer Architecture & Processing
+
+---
+
+### English definition
+
+*An instruction set architecture (ISA) defines the interface between software and processor hardware. It specifies the supported machine instructions, programmer-visible registers, data types, addressing modes and memory access mechanisms. Different processor microarchitectures can implement the same ISA, allowing compatible software to run on different hardware implementations. Common instruction set architectures include x86-64, ARM and RISC-V.*
+
+### German definition
+
+*Eine Befehlssatzarchitektur (ISA) definiert die Schnittstelle zwischen Software und Prozessorhardware. Sie legt die unterstützten Maschinenbefehle, die für Programmierer sichtbaren Register, Datentypen, Adressierungsarten und Speicherzugriffsmechanismen fest. Unterschiedliche Prozessormikroarchitekturen können dieselbe ISA implementieren, wodurch kompatible Software auf unterschiedlichen Hardwareimplementierungen ausgeführt werden kann. Bekannte Befehlssatzarchitekturen sind x86-64, ARM und RISC-V.*
+
+---
+
+### Source
+
+<sub>Arm – CPU Architecture</sub>
+
+<sub>[ HERE ](https://www.arm.com/architecture/cpu)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Integrated Circuit (IC)
 
 **Full name:** Integrated Circuit
