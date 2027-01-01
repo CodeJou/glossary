@@ -36,6 +36,40 @@
 
 ---
 
+## Clock Cycle
+
+**Full name:** N/A
+
+**German<br>translation:** Taktzyklus
+
+**Category:** Computer Architecture & Processing
+
+---
+
+### English definition
+
+*A clock cycle is one complete period of a clock signal used to synchronize operations within a digital system. In a processor, clock cycles provide the timing reference for coordinating internal operations and instruction processing. The duration of a clock cycle is the reciprocal of the clock frequency. Depending on the processor architecture, an instruction may require multiple clock cycles, or multiple instructions may be completed within a single cycle.*
+
+### German definition
+
+*Ein Taktzyklus ist eine vollständige Periode eines Taktsignals, das zur Synchronisation von Operationen innerhalb eines digitalen Systems verwendet wird. In einem Prozessor dienen Taktzyklen als zeitliche Referenz zur Koordination interner Operationen und der Befehlsverarbeitung. Die Dauer eines Taktzyklus entspricht dem Kehrwert der Taktfrequenz. Abhängig von der Prozessorarchitektur kann ein Befehl mehrere Taktzyklen benötigen oder mehrere Befehle können innerhalb eines einzelnen Taktzyklus abgeschlossen werden.*
+
+---
+
+### Source
+
+<sub>Intel – What Is CPU Clock Speed?</sub>
+
+<sub>[ HERE ](https://www.intel.com/content/www/us/en/gaming/resources/cpu-clock-speed.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Command-Line Interface (CLI)
 
 **Full name:** Command-Line Interface
