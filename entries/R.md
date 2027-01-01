@@ -139,6 +139,40 @@
 
 ---
 
+## Register
+
+**Full name:** N/A
+
+**German<br>translation:** Prozessorregister
+
+**Category:** Computer Architecture & Processing
+
+---
+
+### English definition
+
+*A register is a small, high-speed storage location within a processor that holds data, addresses, instructions or status information required during instruction execution. Registers provide immediate access to information without requiring direct access to main memory. Different types of registers serve specific purposes within the processor architecture and support efficient instruction execution and data processing.*
+
+### German definition
+
+*Ein Register ist eine kleine, besonders schnelle Speichereinheit innerhalb eines Prozessors, die Daten, Adressen, Befehle oder Zustandsinformationen während der Befehlsausführung speichert. Register ermöglichen den unmittelbaren Zugriff auf Informationen, ohne direkt auf den Arbeitsspeicher zugreifen zu müssen. Unterschiedliche Registertypen erfüllen spezifische Aufgaben innerhalb der Prozessorarchitektur und unterstützen eine effiziente Befehlsausführung und Datenverarbeitung.*
+
+---
+
+### Source
+
+<sub>OpenStax – Introduction to Computer Science: Memory Hierarchy</sub>
+
+<sub>[ HERE ](https://openstax.org/books/introduction-computer-science/pages/5-5-memory-hierarchy)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Regular Expression (Regex)
 
 **Full name:** Regular Expression
