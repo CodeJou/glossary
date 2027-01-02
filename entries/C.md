@@ -70,6 +70,40 @@
 
 ---
 
+## Cohesion
+
+**Full name:** N/A
+
+**German<br>translation:** Kohäsion
+
+**Category:** Software Development
+
+---
+
+### English definition
+
+*Cohesion describes the degree to which the elements within a software component, such as a class or module, are functionally related. High cohesion occurs when the responsibilities and operations of a component contribute to a common purpose, whereas low cohesion indicates a collection of unrelated responsibilities. High cohesion generally improves readability, maintainability, testability and reusability. In software design, high cohesion is commonly pursued in combination with low coupling.*
+
+### German definition
+
+*Kohäsion beschreibt den Grad des funktionalen Zusammenhangs zwischen den Elementen innerhalb einer Softwarekomponente, beispielsweise einer Klasse oder eines Moduls. Eine hohe Kohäsion liegt vor, wenn die Verantwortlichkeiten und Operationen einer Komponente einem gemeinsamen Zweck dienen, während eine geringe Kohäsion auf eine Ansammlung nicht zusammengehöriger Verantwortlichkeiten hinweist. Eine hohe Kohäsion verbessert grundsätzlich die Lesbarkeit, Wartbarkeit, Testbarkeit und Wiederverwendbarkeit. Beim Softwareentwurf wird eine hohe Kohäsion üblicherweise in Kombination mit einer geringen Kopplung angestrebt.*
+
+---
+
+### Source
+
+<sub>Wikipedia – Cohesion (Computer Science)</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/Cohesion_(computer_science))</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Command-Line Interface (CLI)
 
 **Full name:** Command-Line Interface
