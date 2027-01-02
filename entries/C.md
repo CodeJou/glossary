@@ -381,6 +381,40 @@
 
 ---
 
+## Coupling
+
+**Full name:** N/A
+
+**German<br>translation:** Kopplung
+
+**Category:** Software Development
+
+---
+
+### English definition
+
+*Coupling describes the degree of interdependence between software components, such as classes or modules. Tight coupling occurs when components depend heavily on each other's implementation, whereas loose coupling minimizes dependencies through clearly defined interfaces. Low coupling generally improves maintainability, flexibility, testability and reusability by allowing components to be modified or replaced with minimal impact on other parts of the system.*
+
+### German definition
+
+*Kopplung beschreibt den Grad der gegenseitigen Abhängigkeit zwischen Softwarekomponenten, beispielsweise Klassen oder Modulen. Eine starke Kopplung liegt vor, wenn Komponenten stark von der jeweiligen Implementierung anderer Komponenten abhängig sind, während eine lose Kopplung Abhängigkeiten durch klar definierte Schnittstellen minimiert. Eine geringe Kopplung verbessert grundsätzlich die Wartbarkeit, Flexibilität, Testbarkeit und Wiederverwendbarkeit, indem Komponenten mit möglichst geringen Auswirkungen auf andere Systembereiche verändert oder ausgetauscht werden können.*
+
+---
+
+### Source
+
+<sub>Wikipedia – Coupling (Computer Programming)</sub>
+
+<sub>[ HERE ](https://en.wikipedia.org/wiki/Coupling_(computer_programming))</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## CPU Microcode
 
 **Full name:** Central Processing Unit Microcode
