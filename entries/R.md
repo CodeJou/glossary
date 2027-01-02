@@ -139,6 +139,40 @@
 
 ---
 
+## Refactoring
+
+**Full name:** N/A
+
+**German<br>translation:** Umstrukturierung des Quellcodes
+
+**Category:** Software Development
+
+---
+
+### English definition
+
+*Refactoring is the process of improving the internal structure of existing source code without changing its observable behaviour. It aims to improve code readability, maintainability and extensibility while reducing unnecessary complexity and duplication. Refactoring is an important practice in software development and supports the long-term quality of software systems.*
+
+### German definition
+
+*Refactoring bezeichnet den Prozess der Verbesserung der internen Struktur eines bestehenden Quellcodes, ohne dessen beobachtbares Verhalten zu verändern. Ziel ist es, die Lesbarkeit, Wartbarkeit und Erweiterbarkeit des Codes zu verbessern sowie unnötige Komplexität und Duplikationen zu reduzieren. Refactoring ist eine wichtige Praxis in der Softwareentwicklung und unterstützt die langfristige Qualität von Softwaresystemen.*
+
+---
+
+### Source
+
+<sub>Martin Fowler – Refactoring</sub>
+
+<sub>[ HERE ](https://refactoring.com/)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Register
 
 **Full name:** N/A
