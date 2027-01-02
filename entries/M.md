@@ -240,6 +240,40 @@
 
 ---
 
+## Modularization
+
+**Full name:** N/A
+
+**German<br>translation:** Modularisierung
+
+**Category:** Software Development
+
+---
+
+### English definition
+
+*Modularization is the process of dividing a software system into smaller, logically separated functional units called modules. Each module is responsible for a specific set of tasks and interacts with other modules through defined interfaces. Modularization reduces complexity and supports maintainability, reusability, testability and extensibility. It is closely related to the principle of separation of concerns.*
+
+### German definition
+
+*Modularisierung bezeichnet den Prozess der Aufteilung eines Softwaresystems in kleinere, logisch voneinander getrennte funktionale Einheiten, sogenannte Module. Jedes Modul ist für einen bestimmten Aufgabenbereich verantwortlich und interagiert über definierte Schnittstellen mit anderen Modulen. Modularisierung reduziert die Komplexität und unterstützt die Wartbarkeit, Wiederverwendbarkeit, Testbarkeit und Erweiterbarkeit. Sie steht in engem Zusammenhang mit dem Prinzip der Trennung von Verantwortungsbereichen.*
+
+---
+
+### Source
+
+<sub>Oracle – Java Platform Module System (JEP 261)</sub>
+
+<sub>[ HERE ](https://openjdk.org/jeps/261)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ## Mount Options
 
 **Full name:** N/A
