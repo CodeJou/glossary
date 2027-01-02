@@ -96,6 +96,40 @@
 
 ---
 
+## Encapsulation
+
+**Full name:** N/A
+
+**German<br>translation:** Kapselung
+
+**Category:** Software Development
+
+---
+
+### English definition
+
+*Encapsulation is a fundamental principle of object-oriented programming that combines data and associated methods within a single unit, such as a class. It restricts direct access to internal data and allows controlled interaction through defined interfaces. Encapsulation helps protect the internal state of objects, reduces dependencies and improves the maintainability and modularity of software systems.*
+
+### German definition
+
+*Kapselung ist ein grundlegendes Prinzip der objektorientierten Programmierung, bei dem Daten und zugehörige Methoden innerhalb einer einzelnen Einheit, beispielsweise einer Klasse, zusammengefasst werden. Sie beschränkt den direkten Zugriff auf interne Daten und ermöglicht eine kontrollierte Interaktion über definierte Schnittstellen. Kapselung trägt zum Schutz des internen Zustands von Objekten bei, reduziert Abhängigkeiten und verbessert die Wartbarkeit und Modularität von Softwaresystemen.*
+
+---
+
+### Source
+
+<sub>Oracle – Object-Oriented Programming Concepts: What Is an Object?</sub>
+
+<sub>[ HERE ](https://docs.oracle.com/javase/tutorial/java/concepts/object.html)</sub>
+
+---
+
+### Related Learning Entries
+
+<br>
+
+---
+
 ### Related Learning Entries
 
 [Mermaid](https://github.com/CodeJou/computer-systems-journal/blob/main/07-languages-and-syntax/mermaid.md)
